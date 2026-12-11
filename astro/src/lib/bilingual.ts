@@ -1,3 +1,5 @@
+import { whatsappUrl } from './site';
+
 function localizeInternalHrefs(html: string, prefix: '' | '/en'): string {
   const root = prefix || '';
 
@@ -43,7 +45,9 @@ function injectLanguageSwitch(html: string, isEnglish: boolean): string {
 .uvb-lang-switch a.active{opacity:1;font-weight:700}
 </style>`;
   const script = `<script>(function(){var p=window.location.pathname||'/';var isEn=${isEnglish ? 'true' : 'false'};var esPath=isEn?p.replace(/^\\/en(?=\\/|$)/,''):p;if(!esPath)esPath='/';var enPath=isEn?p:(p==='/'?'/en/':'/en'+(p.startsWith('/')?p:'/'+p));var box=document.createElement('div');box.className='uvb-lang-switch';box.innerHTML=(isEn?'<a href="'+esPath+'">ES</a><span>|</span><a class="active" href="'+enPath+'">EN</a>':'<a class="active" href="'+esPath+'">ES</a><span>|</span><a href="'+enPath+'">EN</a>');document.body.appendChild(box);})();</script>`;
-  return html.replace('</head>', `${switchCss}</head>`).replace('</body>', `${script}</body>`);
+  return html
+    .replace(/https?:\/\/(?:www\.)?wa\.me\/528332669276(?=["'])/g, whatsappUrl(isEnglish ? 'en' : 'es'))
+    .replace('</head>', `${switchCss}</head>`).replace('</body>', `${script}</body>`);
 }
 
 export function addSpanishLanguageSwitch(html: string): string {

@@ -1,0 +1,89 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import NewsCards from './NewsCards.astro';
+import content from '../data/wordpress-content.json';
+import { localizedPath, programPath, type Language } from '../lib/site';
+const { lang } = Astro.props as { lang: Language };
+const en = lang === 'en';
+const local = (href: string) => localizedPath(href, lang);
+const offers = [
+  { title: en ? 'High School' : 'Preparatoria', href: programPath('preparatoria', lang) },
+  { title: en ? 'Undergraduate programs' : 'Licenciaturas', href: local('/reynosa/licenciaturas/') },
+  { title: en ? 'Continuing education' : 'Educación continua', href: local('/reynosa/educacion-continua/') },
+];
+---
+
+<SiteLayout lang={lang} path="/reynosa/" title="Campus Reynosa" image={content.images.campus}>
+  <div class="hero">
+    <img src={content.images.campus} fetchpriority="high" alt="" />
+    <div class="shell">
+      <p class="eyebrow">Campus Reynosa</p>
+      <h1>{en ? 'We are Valle' : 'Somos la Valle'}</h1>
+      <div class="actions">
+        <a class="button button--light" href="#oferta-educativa">{en ? 'Explore our programs' : 'Descubre la UVB'}</a>
+        <a class="button button--outline" href={local('/reynosa/admisiones/#solicitud')}>{en ? 'Request information' : 'Solicita información'}</a>
+      </div>
+    </div>
+  </div>
+  <section class="section">
+    <div class="shell split">
+      <div>
+        <h2>{en ? 'Study programs' : 'Programas de estudio'}</h2>
+        {en ? <p>Build your future with academic programs designed for today’s local, national and international job markets.</p> :
+          <div class="prose" set:html={content.campusIntro}></div>}
+      </div>
+      <img class="picture" src={content.images.study} loading="lazy" alt="" />
+    </div>
+  </section>
+  <section class="section section--tone" id="oferta-educativa">
+    <div class="shell">
+      <h2>{en ? 'Academic programs' : 'Oferta educativa'}</h2>
+      {en ? <p>Explore our high school, undergraduate and continuing education programs.</p> :
+        <div class="prose" set:html={content.campusPrograms}></div>}
+      <div class="grid offers">
+        {offers.map(({ title, href }) => <a class="card" href={href}><h3>{title}</h3><span>{en ? 'Learn more' : 'Conocer más'} →</span></a>)}
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="shell">
+      <h2>{en ? 'News and events' : 'Noticias y eventos'}</h2>
+      <NewsCards lang={lang} />
+      <div class="actions"><a class="button button--outline" href={local('/reynosa/noticias/')}>{en ? 'See all news' : 'Ver todas las noticias'}</a></div>
+    </div>
+  </section>
+  <section class="section section--tone">
+    <div class="shell split">
+      <img class="picture" src={content.images.scholarships} loading="lazy" alt="" />
+      <div>
+        <h2>{en ? 'Scholarships' : 'Nuestras becas'}</h2>
+        {en ? <p>Learn about UVB’s scholarship options and ask Admissions about eligibility and tuition.</p> :
+          <div class="prose" set:html={content.campusScholarships}></div>}
+        <div class="actions"><a class="button" href={local('/reynosa/becas/')}>{en ? 'Explore scholarships' : 'Consulta las becas'}</a></div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="shell split">
+      <div>
+        <h2>{en ? 'Our campus' : 'Nuestro campus'}</h2>
+        {en ? <p>Visit our labs, classrooms, library, sports facilities and moot courtroom in Reynosa.</p> :
+          <div class="prose" set:html={content.campusFacilities}></div>}
+        {en ? <p>We train professionals who can understand and improve their communities.</p> :
+          <div class="prose" set:html={content.campusMission}></div>}
+        <div class="actions"><a class="button button--outline" href={local('/reynosa/acerca-de-nosotros/')}>{en ? 'About UVB' : 'Conoce nuestra universidad'}</a></div>
+      </div>
+      <video class="picture" controls playsinline preload="none" poster={content.images.campus} aria-label={en ? 'Reynosa campus video tour' : 'Video del campus Reynosa'}>
+        <source src="/uvb/reynosa.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </section>
+</SiteLayout>
+
+<style>
+  .offers { margin-top: 1.3rem; }
+  .offers a { text-decoration: none; }
+  .offers a:hover { border-color: var(--green); }
+  .offers span { color: var(--green); text-decoration: underline; }
+  .prose + .prose { margin-top: .85rem; }
+</style>

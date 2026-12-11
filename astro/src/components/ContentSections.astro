@@ -1,0 +1,35 @@
+---
+import { localizedPath, type ContentBlock, type Language } from '../lib/site';
+const { lang, sections } = Astro.props as { lang: Language; sections: ContentBlock[][] };
+---
+
+{sections.map((blocks, index) => (
+  <section class:list={['section', { 'section--tone': index % 2 === 1 }]} lang="es">
+    <div class="measure prose">
+      {blocks.map(block => {
+        switch (block.kind) {
+          case 'heading': return <h2>{block.text}</h2>;
+          case 'text': return <div class="body" set:html={block.html}></div>;
+          case 'image': return <img class="section-image" src={block.src} alt={block.alt} loading="lazy" />;
+          case 'link': return <p><a class="button button--outline" href={localizedPath(block.href, lang)}>{block.text}</a></p>;
+          case 'anchor': return <span id={block.id}></span>;
+          case 'timeline': return (
+            <ol class="timeline">
+              {block.items.map(item => <li><strong>{item.label}</strong><h3>{item.title}</h3><div set:html={item.html}></div></li>)}
+            </ol>
+          );
+        }
+      })}
+    </div>
+  </section>
+))}
+
+<style>
+  .body + .body { margin-top: 1rem; }
+  .body + p { margin-top: 1rem; }
+  .section-image { max-width: 560px; margin-top: 1.5rem; }
+  .section-image[src$='.svg'] { width: 110px; }
+  .timeline { list-style: none; border-left: 2px solid var(--line); padding-left: 1.5rem; }
+  .timeline li + li { margin-top: 1.4rem; }
+  .timeline strong { color: var(--green); }
+</style>

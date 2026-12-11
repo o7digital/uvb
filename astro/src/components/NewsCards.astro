@@ -1,0 +1,17 @@
+---
+import { localizedPath, news, type Language } from '../lib/site';
+const { lang } = Astro.props as { lang: Language };
+---
+
+<div class="grid" lang="es">
+  {news.map(([slug, article]) =>
+    <a class="card card--image" href={localizedPath(`/reynosa/${slug}/`, lang)}>
+      {article.image && <img src={article.image} alt="" loading="lazy" width="600" height="338" />}
+      <div class="card__body">
+        <time datetime={article.dateTime}>{article.date}</time>
+        <h3>{article.title}</h3>
+        {article.excerpt && <p>{article.excerpt}</p>}
+      </div>
+    </a>
+  )}
+</div>

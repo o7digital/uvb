@@ -1,0 +1,1126 @@
+{
+  "administracion-de-negocios-internacionales": {
+    "title": "Administración de Negocios Internacionales",
+    "fullTitle": "Licenciatura en Administración de Negocios Internacionales",
+    "group": "licenciaturas",
+    "image": "/uvb/administracion-de-negocios-internacionales.webp",
+    "overview": "<p>La <strong>Licenciatura en Administración de Negocios Internacionales</strong> en la <strong>UVB</strong> forma profesionales expertos en la gestión global de empresas. Combina conocimientos en economía, finanzas, marketing y comercio internacional para desarrollar estrategias efectivas en un mercado globalizado. Aprenderás a identificar oportunidades de negocio, gestionar operaciones internacionales y aplicar técnicas de negociación intercultural.</p>\n<p>Este programa te preparará para enfrentar los retos del comercio global y liderar empresas en mercados internacionales, impulsando su crecimiento y éxito.</p>",
+    "rvoe": null,
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "9 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Semestral / Cuatrimestral"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN SEMESTRAL",
+        "value": "Febrero / Agosto"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN CUATRIMESTRAL",
+        "value": "Enero / Mayo / Septiembre"
+      }
+    ],
+    "details": [
+      {
+        "title": "Campo laboral",
+        "html": "<ul>\n<li>Empresas de importación y exportación de productos</li>\n<li>Agencias aduanales</li>\n<li>Dependencias de gobierno relacionadas con el comercio exterior</li>\n<li>E-commerce internacional</li>\n<li>Consultoría de proyectos internacionales</li>\n</ul>",
+        "details": []
+      },
+      {
+        "title": "Perfil de egreso",
+        "html": "",
+        "details": [
+          {
+            "title": "Conocimientos",
+            "html": "<ul>\n<li>Economía y finanzas Internacionales</li>\n<li>Logística y comercio Internacional</li>\n<li>Promoción de exportaciones</li>\n<li>Legislación Aduanal</li>\n</ul>"
+          },
+          {
+            "title": "Habilidades",
+            "html": "<ul>\n<li>Evaluación de Proyectos</li>\n<li>Negociación Intercultural</li>\n<li>Análisis de Mercados Financieros</li>\n<li>Uso de tecnologías aplicadas a los negocios</li>\n</ul>"
+          },
+          {
+            "title": "Actitudes",
+            "html": "<ul>\n<li>Ética en el actuar</li>\n<li>Trabajo en equipo</li>\n<li>Resolución de problemas</li>\n<li>Respeto a la cultura y la diversidad</li>\n<li>Responsable con el medio ambiente</li>\n</ul>"
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Estrategias de Aprendizaje y Habilidades Digitales</li>\n<li>Administración Contemporánea</li>\n<li>Contabilidad Financiera</li>\n<li>Negocios Internacionales</li>\n<li>Mercadotecnia</li>\n<li>Inglés General I</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Empatía para Resolver</li>\n<li>Matemáticas Aplicadas</li>\n<li>Contabilidad de Costos</li>\n<li>Mercadotecnia Internacional</li>\n<li>Tecnologías para la Gestión</li>\n<li>Inglés General II</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Probabilidad y Estadística</li>\n<li>Contabilidad Administrativa</li>\n<li>Economía y Finanzas Internacionales</li>\n<li>Microeconomía</li>\n<li>Inglés General III</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Derecho Mercantil</li>\n<li>Matemáticas Financieras</li>\n<li>Tecnologías Aplicadas a los Negocios Internacionales</li>\n<li>Macroeconomía</li>\n<li>Inglés General IV</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 5",
+        "html": "<ul>\n<li>Diseñar para Compartir</li>\n<li>Gestión de la Calidad en los Negocios</li>\n<li>Herramientas para la Gestión Internacional</li>\n<li>Derecho Aduanero</li>\n<li>Fundamentos de la Ciencia de Datos</li>\n<li>Inglés General V</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 6",
+        "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Bases Metodológicas de la Investigación</li>\n<li>Logística y Comercio Internacional</li>\n<li>Negociación Intercultural</li>\n<li>Narrativa con Datos</li>\n<li>Análisis de Mercados Financieros</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 7",
+        "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Comercio Electrónico</li>\n<li>Empresas Trasnacionales</li>\n<li>Tratados de Comercio Internacional</li>\n<li>Operación Aduanera Empresarial</li>\n<li>Legislación Aduanal</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 8",
+        "html": "<ul>\n<li>Cultura Internacional del Trabajo</li>\n<li>Seminario de Negocios Internacionales</li>\n<li>Taller de Fortalecimiento al Egreso I</li>\n<li>Formulación y Evaluación de Proyectos de Internacionalización</li>\n<li>Promoción de Exportaciones</li>\n<li>Plan de Negocios Internacional</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 9",
+        "html": "<ul>\n<li>Taller de Fortalecimiento al Egreso II</li>\n<li>Prácticas Profesionales</li>\n</ul>"
+      }
+    ]
+  },
+  "cirujano-dentista": {
+    "title": "Cirujano Dentista",
+    "fullTitle": "Licenciatura en Cirujano Dentista",
+    "group": "licenciaturas",
+    "image": "/uvb/cirujano-dentista.webp",
+    "overview": "<p>Si te interesa una de las ramas más importantes de la salud, la <strong>Licenciatura en Cirujano Dentista</strong> de la <strong>Universidad Valle del Bravo</strong> es la opción ideal. Aprenderás de forma teórica y práctica los conocimientos necesarios para diagnosticar y tratar pacientes en el área bucal, cabeza y cuello.</p>\n<p>En la <strong>UVB</strong> contamos con todos los equipos necesarios para tu formación, incluyendo laboratorios, consultorios y el instrumental adecuado. Este programa te preparará para desempeñarte profesionalmente en el cuidado dental, abarcando desde la prevención hasta tratamientos avanzados, asegurando la salud y bienestar de tus pacientes.</p>",
+    "rvoe": null,
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "9 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Semestral"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN SEMESTRAL",
+        "value": "Febrero / Agosto"
+      }
+    ],
+    "details": [
+      {
+        "title": "Campo laboral",
+        "html": "<ul>\n<li>Hospitales privados</li>\n<li>Instituciones médicas públicas</li>\n<li>Consultorios médicos dentales privados</li>\n<li>Hospitales militares</li>\n</ul>",
+        "details": []
+      },
+      {
+        "title": "Perfil de ingreso",
+        "html": "",
+        "details": [
+          {
+            "title": "Intereses",
+            "html": "<ul>\n<li>Atención humana y profesional al paciente</li>\n<li>Ayudar y servir</li>\n<li>Desafíos</li>\n<li>Diagnosticar enfermedades buco-dentales</li>\n</ul>"
+          },
+          {
+            "title": "Habilidades",
+            "html": "<ul>\n<li>Trabajo en equipo constante</li>\n<li>Manejo de instrumentos</li>\n<li>Actuar con rapidez</li>\n<li>Analizar y diagnosticar enfermedades buco-dentales</li>\n<li>Realización de tratamientos dentales efectivos</li>\n</ul>"
+          },
+          {
+            "title": "Actitudes",
+            "html": "<ul>\n<li>Liderazgo y disciplina</li>\n<li>Empatía y respeto a la vida</li>\n<li>Actitud positiva de atención al paciente</li>\n<li>Organización</li>\n<li>Conciencia ética y moral médica</li>\n<li>Respeto por la diversidad cultural</li>\n<li>Mostrar pensamiento crítico y de interés por la atención de la salud de un paciente</li>\n</ul>"
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Morfología General</li>\n<li>Microbiología e Inmunología</li>\n<li>Procesos Biológicos</li>\n<li>Introducción a la Práctica Odontológica</li>\n<li>Introducción a la Odontología</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Fisiología General</li>\n<li>Morfología de Cabeza y Cuello</li>\n<li>Morfofisiología Dental</li>\n<li>Odontología Preventiva</li>\n<li>Materiales Dentales</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Patología General</li>\n<li>Farmacología</li>\n<li>Bases de la Nutrición</li>\n<li>Introducción a la Operatoria Dental</li>\n<li>Radiología e Imagenología</li>\n<li>Anestesia Bucodental</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Patología Bucal</li>\n<li>Emergencias Médicas</li>\n<li>Semiología y Diagnóstico</li>\n<li>Procesos de Operatoria Odontológica</li>\n<li>Técnicas Quirúrgicas</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 5",
+        "html": "<ul>\n<li>Endodoncia</li>\n<li>Periodoncia</li>\n<li>Prótesis</li>\n<li>Odontología Restauradora</li>\n<li>Oclusión</li>\n<li>Salud Pública en Odontología</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 6",
+        "html": "<ul>\n<li>Clínica de Endodoncia</li>\n<li>Clínica de Periodoncia</li>\n<li>Clínica Protésica</li>\n<li>Odontología Restauradora, Estética e Integral</li>\n<li>Metodología de la Investigación</li>\n<li>Bioética y Profesionalismo</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 7",
+        "html": "<ul>\n<li>Clínica Integral I</li>\n<li>Odontología Infantil</li>\n<li>Prostodoncia Total</li>\n<li>Exodoncia</li>\n<li>Liderazgo</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 8",
+        "html": "<ul>\n<li>Clínica Integral II</li>\n<li>Clínica de Odontología Infantil</li>\n<li>Odontología Geriátrica</li>\n<li>Cirugía Oral y Maxilofacial</li>\n<li>Ortodoncia</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 9",
+        "html": "<ul>\n<li>Clínica Integral III</li>\n<li>Odontología Legal y Forense</li>\n<li>Implantología</li>\n<li>Seminario de Casos Clínicos</li>\n<li>Seminario de Fortalecimiento al Egreso</li>\n<li>Desarrollo Emprendedor en Ciencias de la Salud</li>\n</ul>"
+      }
+    ]
+  },
+  "comercio-y-logistica-internacional": {
+    "title": "Comercio y Logística Internacional",
+    "fullTitle": "Licenciatura en Comercio y Logística Internacional",
+    "group": "licenciaturas",
+    "image": "/uvb/comercio-y-logistica-internacional.webp",
+    "overview": "<p>La <strong>Licenciatura en Comercio y Logística Internacional</strong> en la <strong>UVB</strong> es un programa diseñado para formar profesionales con una sólida base en conocimientos teóricos y prácticos esenciales en el mundo del comercio global. Esta carrera te preparará para analizar e interpretar las dinámicas de los nuevos mercados internacionales, manejar eficientemente las divisas y comprender los aspectos arancelarios críticos.</p>\n<p>Además, adquirirás habilidades clave para identificar oportunidades de inversión extranjera y desarrollar estrategias de comercio efectivas. El programa también se enfoca en la logística internacional, enseñándote a optimizar cadenas de suministro y manejar operaciones de comercio exterior.</p>",
+    "rvoe": null,
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "9 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Semestral / Cuatrimestral"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN SEMESTRAL",
+        "value": "Febrero / Agosto"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN CUATRIMESTRAL",
+        "value": "Enero / Mayo / Septiembre"
+      }
+    ],
+    "details": [
+      {
+        "title": "Campo laboral",
+        "html": "<ul>\n<li>Empresas exportadoras o importadoras</li>\n<li>Organismos gubernamentales de comercio internacional</li>\n<li>Agencias aduanales</li>\n<li>Puertos nacionales e internacionales</li>\n<li>Consultoría independiente</li>\n<li>Franquicias</li>\n</ul>",
+        "details": []
+      },
+      {
+        "title": "Perfil de ingreso",
+        "html": "",
+        "details": [
+          {
+            "title": "Intereses",
+            "html": "<ul>\n<li>Contexto económico, político y social del país</li>\n<li>Interés por el fenómeno de la globalización</li>\n<li>Interés por el emprendimiento y desarrollo de negocios</li>\n<li>Visión de internacionalidad en los procesos de negocio</li>\n<li>Conocimientos básicos de geografía política y de un tercer idioma</li>\n</ul>"
+          },
+          {
+            "title": "Habilidades",
+            "html": "<ul>\n<li>Habilidad de negociación</li>\n<li>Toma de decisiones rápida y asertiva</li>\n<li>Comunicación clara y concisa en diferentes idiomas</li>\n<li>Trabajo bajo presión</li>\n<li>Pensamiento crítico</li>\n<li>Visión de proyección internacional</li>\n</ul>"
+          },
+          {
+            "title": "Actitudes",
+            "html": "<ul>\n<li>Empático</li>\n<li>Emprendedor</li>\n<li>Actitud de liderazgo</li>\n<li>Creativo</li>\n<li>Actitud de servicio</li>\n<li>Disponibilidad para el trabajo en equipos multidisciplinarios y multiculturales</li>\n</ul>"
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Estrategias de Aprendizaje y Habilidades Digitales</li>\n<li>Administración Contemporánea</li>\n<li>Contabilidad Financiera</li>\n<li>Abastecimiento y Distribución</li>\n<li>Mercadotecnia</li>\n<li>Inglés General I</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Empatía para Resolver</li>\n<li>Matemáticas Aplicadas</li>\n<li>Contabilidad de Costos</li>\n<li>Bases Jurídicas del Comercio Internacional</li>\n<li>Tecnologías para la Gestión</li>\n<li>Inglés General II</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Probabilidad y Estadística</li>\n<li>Contabilidad Administrativa</li>\n<li>Derecho Aduanero</li>\n<li>Microeconomía</li>\n<li>Inglés General III</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Derecho Mercantil</li>\n<li>Matemáticas Financieras</li>\n<li>Herramientas para la Gestión Internacional</li>\n<li>Macroeconomía</li>\n<li>Inglés General IV</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 5",
+        "html": "<ul>\n<li>Diseñar para Compartir</li>\n<li>Gestión de la Calidad en los Negocios</li>\n<li>Tráfico y Transporte Internacional</li>\n<li>Trámites Aduanales</li>\n<li>Fundamentos de la Ciencia de Datos</li>\n<li>Inglés General V</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 6",
+        "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Bases Metodológicas de la Investigación</li>\n<li>Administración de la Cadena de Suministro</li>\n<li>Transporte y Corredores Intermodales</li>\n<li>Narrativa con Datos</li>\n<li>Gestión de Negocios Comerciales y Logísticos</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 7",
+        "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Distribución Internacional</li>\n<li>Estrategias de Precios Internacionales</li>\n<li>Financiamiento a los Negocios Internacionales</li>\n<li>Auditoría de la Seguridad en la Cadena de Suministro de Comercio Exterior</li>\n<li>Sistemas de Clasificación Arancelaria</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 8",
+        "html": "<ul>\n<li>Cultura Internacional del Trabajo</li>\n<li>Geoeconomía Aplicada al Comercio Internacional</li>\n<li>Taller de Fortalecimiento al Egreso I</li>\n<li>Comercio Electrónico</li>\n<li>Clasificación Arancelaria de Mercancías de Comercio Exterior</li>\n<li>Cultura de Internacionalización de las Empresas</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 9",
+        "html": "<ul>\n<li>Taller de Fortalecimiento al Egreso II</li>\n<li>Prácticas Profesionales</li>\n</ul>"
+      }
+    ]
+  },
+  "contaduria-publica-y-finanzas": {
+    "title": "Contaduría Pública y Finanzas",
+    "fullTitle": "Licenciatura en Contaduría Pública y Finanzas",
+    "group": "licenciaturas",
+    "image": "/uvb/contaduria-publica-y-finanzas.webp",
+    "overview": "<p>La <strong>Licenciatura en Contaduría Pública y Finanzas</strong> de la <strong>UVB</strong> es la elección perfecta si tu meta es destacar en el sector fiscal y financiero. Este programa está diseñado para aquellos que desean aprender a implementar sistemas y técnicas contables avanzadas para el control eficiente de operaciones y resultados empresariales.</p>\n<p>Además, te brindará los conocimientos necesarios para generar información financiera clave para la salud organizacional. Si te gusta la idea de poseer las herramientas para analizar y evaluar mercados financieros, esta carrera te preparará para ello, desarrollando tus habilidades en análisis financiero, auditoría y estrategia fiscal.</p>",
+    "rvoe": null,
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "9 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Semestral / Cuatrimestral"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN SEMESTRAL",
+        "value": "Febrero / Agosto"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN CUATRIMESTRAL",
+        "value": "Enero / Mayo / Septiembre"
+      }
+    ],
+    "details": [
+      {
+        "title": "Campo laboral",
+        "html": "<ul>\n<li>Empresas y organismos públicos y privados</li>\n<li>Organizaciones financieras</li>\n<li>Bancos, aseguradoras y otras empresas similares</li>\n<li>En toda clase de industrias</li>\n<li>En tu propio despacho de contabilidad</li>\n</ul>",
+        "details": []
+      },
+      {
+        "title": "Perfil de ingreso",
+        "html": "",
+        "details": [
+          {
+            "title": "Intereses",
+            "html": "<ul>\n<li>Procesos básicos contables</li>\n<li>Contexto económico del país</li>\n<li>Procesos administrativos de la empresa</li>\n</ul>"
+          },
+          {
+            "title": "Habilidades",
+            "html": "<ul>\n<li>Razonamiento lógico-matemático</li>\n<li>Pensamiento crítico</li>\n<li>Negociación</li>\n<li>Trabajo en equipos multidisciplinarios</li>\n<li>Actitud de servicio</li>\n<li>Proactividad e iniciativa</li>\n<li>Honestidad</li>\n</ul>"
+          },
+          {
+            "title": "Actitudes",
+            "html": "<ul>\n<li>Disciplinado y ordenado</li>\n<li>Emprendedor</li>\n<li>Empático</li>\n<li>Honesto con el manejo de recursos e información confidencial</li>\n<li>Preocupado por el desarrollo y proyección económica internacional del país</li>\n</ul>"
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Estrategias de Aprendizaje y Habilidades Digitales</li>\n<li>Administración Contemporánea</li>\n<li>Contabilidad Financiera</li>\n<li>Contabilidad de Activos y Pasivos</li>\n<li>Mercadotecnia</li>\n<li>Inglés General I</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Empatía para Resolver</li>\n<li>Matemáticas Aplicadas</li>\n<li>Contabilidad de Costos</li>\n<li>Estudio de los Estados Financieros</li>\n<li>Tecnologías para la Gestión</li>\n<li>Inglés General II</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Probabilidad y Estadística</li>\n<li>Contabilidad Administrativa</li>\n<li>Seguridad Social</li>\n<li>Microeconomía</li>\n<li>Inglés General III</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Derecho Mercantil</li>\n<li>Matemáticas Financieras</li>\n<li>Derecho Laboral</li>\n<li>Macroeconomía</li>\n<li>Inglés General IV</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 5",
+        "html": "<ul>\n<li>Diseñar para Compartir</li>\n<li>Gestión de la Calidad en los Negocios</li>\n<li>Contribuciones de Personas Físicas y Morales</li>\n<li>Finanzas Internacionales</li>\n<li>Fundamentos de la Ciencia de Datos</li>\n<li>Inglés General V</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 6",
+        "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Bases Metodológicas de la Investigación</li>\n<li>Administración Financiera</li>\n<li>Fundamentos de Auditoría</li>\n<li>Narrativa con Datos</li>\n<li>Dictámenes Especiales</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 7",
+        "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Formulación y Evaluación de Proyectos de Inversión</li>\n<li>Finanzas Bursátiles</li>\n<li>Pronósticos Financieros</li>\n<li>Procesos Contables en un Sistema Electrónico</li>\n<li>Estudio Contable del Entorno Fiscal</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 8",
+        "html": "<ul>\n<li>Cultura Internacional del Trabajo</li>\n<li>Taller de Fortalecimiento al Egreso I</li>\n<li>Prácticas de Auditoría</li>\n<li>Contribuciones Indirectas</li>\n<li>Procedimientos Contables en Materia Fiscal</li>\n<li>Sistemas de Costos</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 9",
+        "html": "<ul>\n<li>Taller de Fortalecimiento al Egreso II</li>\n<li>Prácticas Profesionales</li>\n</ul>"
+      }
+    ]
+  },
+  "derecho": {
+    "title": "Derecho",
+    "fullTitle": "Licenciatura en Derecho",
+    "group": "licenciaturas",
+    "image": "/uvb/derecho.webp",
+    "overview": "<p>La <strong>Licenciatura en Derecho</strong> en la <strong>UVB</strong> te prepara para iniciar y dar seguimiento a procesos jurídicos dentro del marco legal vigente, representando legalmente a tus clientes. Aprenderás a desarrollar estrategias legales, incluyendo investigación, planteamiento de casos, litigio, argumentación escrita y defensa oral.</p>\n<p>Además, estarás capacitado para emplear medios alternativos de solución de conflictos, buscando acuerdos justos en disputas civiles, laborales, familiares, penales, mercantiles y fiscales. Conviértete en un profesional del derecho y contribuye a la justicia y el bienestar social.</p>",
+    "rvoe": null,
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "9 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Semestral / Cuatrimestral"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN SEMESTRAL",
+        "value": "Febrero / Agosto"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN CUATRIMESTRAL",
+        "value": "Enero / Mayo / Septiembre"
+      }
+    ],
+    "details": [
+      {
+        "title": "Campo laboral",
+        "html": "<ul>\n<li>Abogado litigante</li>\n<li>Departamentos legales en empresas</li>\n<li>Consulta jurídica</li>\n<li>Emprendimiento</li>\n<li>Despachos de abogados</li>\n<li>Consultoría legal</li>\n<li>Fedatario público</li>\n<li>Mediador en procesos de resolución</li>\n</ul>",
+        "details": []
+      },
+      {
+        "title": "Perfil de egreso",
+        "html": "",
+        "details": [
+          {
+            "title": "Conocimientos",
+            "html": "<ul>\n<li>Normas constitucionales</li>\n<li>Procesos judiciales civiles, mercantiles y penales</li>\n<li>Etapas del procedimiento de justicia penal en México</li>\n<li>Medios de impugnación y medios de solución de conflictos</li>\n</ul>"
+          },
+          {
+            "title": "Habilidades",
+            "html": "<ul>\n<li>Argumentación jurídica</li>\n<li>Fomento de medios alternos de solución de conflictos</li>\n<li>Aplicación de la norma jurídica penal en los ámbitos federal y estatal</li>\n<li>Manejo de contratos de tipo civil</li>\n</ul>"
+          },
+          {
+            "title": "Actitudes",
+            "html": "<ul>\n<li>Alto sentido ético en el ejercicio profesional</li>\n<li>Compromiso social</li>\n<li>Defensa de los derechos humanos</li>\n<li>Respeto a la cultura y la diversidad</li>\n<li>Responsable con el medio ambiente</li>\n</ul>"
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Estrategias de Aprendizaje y Habilidades Digitales</li>\n<li>Introducción al Derecho</li>\n<li>Derecho Romano</li>\n<li>Personas y Familia</li>\n<li>Derecho Penal</li>\n<li>Inglés General I</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Empatía para Resolver</li>\n<li>Teoría General del Proceso</li>\n<li>Derecho Constitucional y Control de Convencionalidad</li>\n<li>Bienes y Derechos Reales</li>\n<li>Estudio Particular de los Delitos</li>\n<li>Inglés General II</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Derechos Humanos</li>\n<li>Teoría de las Obligaciones</li>\n<li>Derecho Sucesorio</li>\n<li>Derecho de la Administración Pública</li>\n<li>Inglés General III</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Argumentación Jurídica</li>\n<li>Métodos y Técnicas Jurídicas</li>\n<li>Derecho Procesal Civil</li>\n<li>Derecho Mercantil</li>\n<li>Inglés General IV</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 5",
+        "html": "<ul>\n<li>Diseñar para Compartir</li>\n<li>Filosofía del Derecho</li>\n<li>Contratos Civiles y Mercantiles</li>\n<li>Títulos y Operaciones de Crédito</li>\n<li>Derecho Procesal Penal</li>\n<li>Inglés General V</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 6",
+        "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Bases Metodológicas de la Investigación</li>\n<li>Derecho Fiscal</li>\n<li>Derecho Individual del Trabajo</li>\n<li>Práctica Forense del Sistema Penal Acusatorio</li>\n<li>Práctica Forense de Derecho Civil y Familiar</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 7",
+        "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Práctica Forense de Derecho Administrativo y Fiscal</li>\n<li>Derecho Colectivo y Práctica Forense de Derecho del Trabajo</li>\n<li>Amparo</li>\n<li>Transparencia y Datos Personales</li>\n<li>Práctica Forense de Derecho Mercantil</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 8",
+        "html": "<ul>\n<li>Cultura Internacional del Trabajo</li>\n<li>Derecho Procesal Constitucional</li>\n<li>Taller de Fortalecimiento al Egreso I</li>\n<li>Práctica Forense de Derecho de Amparo</li>\n<li>Medios Alternos de Solución de Conflictos</li>\n<li>Derecho Internacional Público y Privado</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 9",
+        "html": "<ul>\n<li>Taller de Fortalecimiento al Egreso II</li>\n<li>Prácticas Profesionales</li>\n</ul>"
+      }
+    ]
+  },
+  "diseno-y-comunicacion-grafica": {
+    "title": "Diseño y Comunicación Gráfica",
+    "fullTitle": "Licenciatura en Diseño y Comunicación Gráfica",
+    "group": "licenciaturas",
+    "image": "/uvb/diseno-y-comunicacion-grafica.webp",
+    "overview": "<p>La <strong>Licenciatura en Diseño y Comunicación Gráfica</strong> en la <strong>Universidad Valle del Bravo</strong> es ideal si te apasiona la fusión de diseño, comunicación y tecnología digital.</p>\n<p>Este programa te permite desarrollar tu creatividad, creando mensajes visuales impactantes mediante tecnologías de vanguardia. Aprenderás a participar en campañas de branding, promoción de productos y a dominar las tecnologías digitales más recientes para proyectos de diseño innovadores y comunicación efectiva. Es perfecta para aquellos que buscan dejar huella en el mundo del diseño digital.</p>",
+    "rvoe": null,
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "9 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Semestral / Cuatrimestral"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN SEMESTRAL",
+        "value": "Febrero / Agosto"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN CUATRIMESTRAL",
+        "value": "Enero / Mayo / Septiembre"
+      }
+    ],
+    "details": [
+      {
+        "title": "Campo laboral",
+        "html": "<ul>\n<li>Empresas productoras de medios</li>\n<li>Agencias creativas, de publicidad o digitales</li>\n<li>Despachos de diseño</li>\n<li>Desarrollo web y de apps</li>\n<li>Editoriales</li>\n<li>Profesional independiente</li>\n<li>Industria de videojuegos</li>\n<li>Casas de animación o productoras</li>\n<li>Cine y TV</li>\n</ul>",
+        "details": []
+      },
+      {
+        "title": "Perfil de egreso",
+        "html": "",
+        "details": [
+          {
+            "title": "Conocimientos",
+            "html": "<ul>\n<li>Conocimientos del área de ciencias básicas</li>\n<li>Arte</li>\n<li>Tecnología</li>\n<li>Principios de matemáticas</li>\n</ul>"
+          },
+          {
+            "title": "Habilidades",
+            "html": "<ul>\n<li>Bases de metodología de la investigación</li>\n<li>Bases de inglés</li>\n<li>Síntesis visual</li>\n<li>Conocimientos básicos en arte</li>\n</ul>"
+          },
+          {
+            "title": "Actitudes",
+            "html": "<ul>\n<li>Adaptabilidad y apertura al cambio</li>\n<li>Disposición para trabajar bajo presión</li>\n<li>Honradez en sus acciones</li>\n<li>Reflexivo ante los problemas de su entorno</li>\n</ul>"
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Estrategias de Aprendizaje y Habilidades Digitales</li>\n<li>Fundamentos del Diseño</li>\n<li>Iniciación al Dibujo</li>\n<li>Historia del Arte</li>\n<li>Teoría de la Imagen</li>\n<li>Inglés General I</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Empatía para Resolver</li>\n<li>Teoría y Manejo del Color</li>\n<li>Geometría del Diseño</li>\n<li>Dibujo Anatómico</li>\n<li>Semiótica y Comunicación Visual</li>\n<li>Inglés General II</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Fotografía Digital</li>\n<li>Mercadotecnia</li>\n<li>Diseño de Imágenes Vectoriales</li>\n<li>Sistemas de Impresión</li>\n<li>Inglés General III</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Manipulación Digital</li>\n<li>Diseño de Ediciones Digitales</li>\n<li>Diseño Tipográfico</li>\n<li>Diseño y Arte Digital</li>\n<li>Inglés General IV</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 5",
+        "html": "<ul>\n<li>Diseñar para Compartir</li>\n<li>Ilustración Digital</li>\n<li>Producción Fotográfica</li>\n<li>Historia del Diseño</li>\n<li>Diseño Publicitario</li>\n<li>Inglés General V</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 6",
+        "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Bases Metodológicas de la Investigación</li>\n<li>Técnicas de Animación Digital</li>\n<li>Señalética y Señalización</li>\n<li>Diseño Gráfico y Soportes Tridimensionales</li>\n<li>Programación en Ambiente Web</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 7",
+        "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Metodología del Diseño y Gestión de Proyectos Creativos</li>\n<li>Modelado y Animación 3D</li>\n<li>Diseño y Edición Digital de Video</li>\n<li>Diseño Aplicado al Envase</li>\n<li>Diseño Web</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 8",
+        "html": "<ul>\n<li>Cultura Internacional del Trabajo</li>\n<li>Marca Personal para Creativos</li>\n<li>Taller de Fortalecimiento al Egreso I</li>\n<li>Diseño para Redes Sociales</li>\n<li>Diseño y Comunicación de Marca</li>\n<li>Legislación para el Diseño</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 9",
+        "html": "<ul>\n<li>Taller de Fortalecimiento al Egreso II</li>\n<li>Prácticas Profesionales</li>\n</ul>"
+      }
+    ]
+  },
+  "fisioterapia": {
+    "title": "Fisioterapia",
+    "fullTitle": "Licenciatura en Fisioterapia",
+    "group": "licenciaturas",
+    "image": "/uvb/fisioterapia.webp",
+    "overview": "<p>La <strong>Licenciatura en Fisioterapia</strong> en la <strong>Universidad Valle del Bravo</strong> es ideal para quienes tienen interés en el cuerpo humano, el movimiento y la recuperación funcional de las personas. Si te motiva ayudar a otros a mejorar su calidad de vida a través de la rehabilitación física y cuentas con vocación de servicio, sensibilidad humana y compromiso, esta carrera es para ti. Te ofrece una formación integral en fisioterapia, basada en la evidencia y orientada a la prevención, tratamiento y recuperación del bienestar físico.</p>\n<p>En la <strong>UVB</strong> contamos con todo lo necesario para tu desarrollo profesional: laboratorios, salas de prácticas, áreas de evaluación y rehabilitación física, consultorios equipados y espacios diseñados para el aprendizaje práctico.</p>",
+    "rvoe": null,
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "8 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Semestral"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN SEMESTRAL",
+        "value": "Febrero / Agosto"
+      }
+    ],
+    "details": [
+      {
+        "title": "Campo laboral",
+        "html": "<ul>\n<li>Clínicas y hospitales públicos o privados</li>\n<li>Consultorios y centros de rehabilitación física</li>\n<li>Instituciones deportivas y clubes profesionales</li>\n<li>Casas de asistencia y asilos</li>\n<li>Escuelas y centros de atención a personas con discapacidad</li>\n<li>Práctica privada y emprendimiento en fisioterapia</li>\n<li>Investigación en ciencias de la salud y terapia física</li>\n</ul>",
+        "details": []
+      },
+      {
+        "title": "Perfil de ingreso",
+        "html": "",
+        "details": [
+          {
+            "title": "Intereses",
+            "html": "<ul>\n<li>Movimiento, desarrollo y funcionalidad del cuerpo humano</li>\n<li>Prevención, recuperación y rehabilitación de la salud física</li>\n<li>Ciencia aplicada al tratamiento de lesiones y disfunciones</li>\n<li>Vocación por ayudar, acompañar y mejorar la calidad de vida de las personas</li>\n</ul>"
+          },
+          {
+            "title": "Habilidades",
+            "html": "<ul>\n<li>Capacidad de expresión oral, empatía y comunicación efectiva con pacientes</li>\n<li>Habilidad para la observación clínica y evaluación física</li>\n<li>Pensamiento analítico y razonamiento lógico aplicado a la rehabilitación</li>\n<li>Dominio de técnicas y métodos terapéuticos en contextos clínicos</li>\n<li>Resolución de problemas mediante enfoques personalizados y evidencia científica</li>\n<li>Trabajo en equipo multidisciplinario en entornos de salud</li>\n<li>Disposición al aprendizaje continuo y actualización profesional constante</li>\n</ul>"
+          },
+          {
+            "title": "Actitudes",
+            "html": "<ul>\n<li>Trabajo en equipo de forma empática, participativa y colaborativa</li>\n<li>Compromiso con el aprendizaje constante y la mejora profesional continua</li>\n<li>Interés por el bienestar físico y emocional de las personas</li>\n<li>Responsabilidad ética en la atención, trato y acompañamiento al paciente</li>\n</ul>"
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Procesos Biológicos</li>\n<li>Bases del Movimiento</li>\n<li>Desarrollo Humano y Social</li>\n<li>Salud Ambiental y Estilo de Vida</li>\n<li>Estructura y Función Humana</li>\n<li>Introducción a la Fisioterapia</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Agresión y Defensa</li>\n<li>Nutrición y Metabolismo</li>\n<li>Sistema Nervioso</li>\n<li>Aparato Locomotor</li>\n<li>Sistema Tegumentario</li>\n<li>Evaluación y Diagnóstico I</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Bioética y Profesionalismo</li>\n<li>Sistema Respiratorio</li>\n<li>Sistema Circulatorio</li>\n<li>Biomecánica</li>\n<li>Desarrollo Psicomotor</li>\n<li>Ejercicio Terapéutico</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Salud Pública</li>\n<li>Interacción Clínico Patológico</li>\n<li>Fisiología del Ejercicio</li>\n<li>Evaluación Funcional</li>\n<li>Modalidades Terapéuticas Manuales</li>\n<li>Evaluación y Diagnóstico II</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 5",
+        "html": "<ul>\n<li>Bases Metodológicas de la Investigación</li>\n<li>Gestión en Salud</li>\n<li>Entrenamiento Funcional</li>\n<li>Fisioterapia Neurológica I</li>\n<li>Modalidades Terapéuticas</li>\n<li>Fisioterapia Cardiopulmonar</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 6",
+        "html": "<ul>\n<li>Epidemiología y Bioestadística</li>\n<li>Interacción Clínico Farmacológico</li>\n<li>Fisioterapia Ortopédica y Traumatológica</li>\n<li>Fisioterapia Neurológica II</li>\n<li>Fisioterapia Dermato Funcional</li>\n<li>Fisioterapia Urogineco Obstétrica</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 7",
+        "html": "<ul>\n<li>Liderazgo y Negociación</li>\n<li>Fisioterapia Comunitaria</li>\n<li>Fisioterapia Reumatológica</li>\n<li>Fisioterapia en Actividad Física y Deporte</li>\n<li>Fisioterapia Geriátrica</li>\n<li>Seminario Integrador en Fisioterapia I</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 8",
+        "html": "<ul>\n<li>Desarrollo Emprendedor</li>\n<li>Cultura Internacional del Trabajo</li>\n<li>Estancia de Práctica Profesional Hospitalaria en Fisioterapia</li>\n<li>Estancia de Práctica Profesional en Fisioterapia</li>\n<li>Seminario Integrador en Fisioterapia II</li>\n</ul>"
+      }
+    ]
+  },
+  "ingenieria-industrial-y-de-sistemas": {
+    "title": "Ingeniería Industrial y de Sistemas",
+    "fullTitle": "Licenciatura en Ingeniería Industrial y de Sistemas",
+    "group": "licenciaturas",
+    "image": "/uvb/ingenieria-industrial-y-de-sistemas.webp",
+    "overview": "<p>Si te gusta planificar actividades, mantener el orden en tu entorno y tomar decisiones basadas en probabilidades y estadísticas, la <strong>Licenciatura en Ingeniería Industrial</strong> y de Sistemas de la <strong>Universidad Valle del Bravo</strong> es para ti. Este programa te capacita en la optimización de procesos, asignación eficiente de recursos y mejora continua en entornos industriales.</p>\n<p>Desarrollarás habilidades en análisis, diseño y gestión de sistemas productivos y operativos, integrando tecnología y estrategias avanzadas para adaptarte rápidamente a los cambios y mejorar la eficiencia organizacional.</p>\n<p>Aquí aprenderás a:</p>\n<ul>\n<li>Diseñar procesos eficaces y eficientes mediante análisis con el propósito de incrementar la productividad y la optimización de recursos.</li>\n<li>Diseñar espacios de trabajo óptimos con características que permitan cuidar la integridad física de los trabajadores aplicando criterios de seguridad e higiene.</li>\n<li>Implementar y aplica normas y estándares internacionales con enfoque en la calidad en todas las áreas de una empresa.</li>\n<li>Tomar decisiones con base en el análisis de datos e investigaciones de operaciones e identificar áreas de oportunidad.</li>\n<li>Liderar, de manera proactiva y responsable, proyectos productivos.</li>\n<li>Identificar y resolver problemas aplicando las ciencias exactas y los principios de la ingeniería.</li>\n</ul>",
+    "rvoe": null,
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "9 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Semestral / Cuatrimestral"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN SEMESTRAL",
+        "value": "Febrero / Agosto"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN CUATRIMESTRAL",
+        "value": "Enero / Mayo / Septiembre"
+      }
+    ],
+    "details": [
+      {
+        "title": "Campo laboral",
+        "html": "<ul>\n<li>Empresas industriales, comerciales o de servicio</li>\n<li>Consultoría</li>\n<li>Calidad</li>\n<li>Emprendimiento propio</li>\n<li>Logística</li>\n</ul>",
+        "details": []
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Estrategias de Aprendizaje y Habilidades Digitales</li>\n<li>Física</li>\n<li>Algebra</li>\n<li>Estadística Inferencial</li>\n<li>Metrología</li>\n<li>Inglés General I</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Empatía para Resolver</li>\n<li>Química</li>\n<li>Cálculo</li>\n<li>Relaciones Industriales</li>\n<li>Estadística Descriptiva</li>\n<li>Inglés General II</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Dibujo y Diseño Asistido por Computadora</li>\n<li>Calculo Vectorial</li>\n<li>Derecho Laboral</li>\n<li>Enfoque Sistémico</li>\n<li>Inglés General III</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Métodos Numéricos</li>\n<li>Ecuaciones Diferenciales y Series</li>\n<li>Cadena de Suministro</li>\n<li>Estudio del Trabajo</li>\n<li>Inglés General IV</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 5",
+        "html": "<ul>\n<li>Diseñar para Compartir</li>\n<li>Contabilidad y Finanzas para Ingeniería</li>\n<li>Administración de Operaciones</li>\n<li>Distribución de Planta</li>\n<li>Gestión de la Calidad</li>\n<li>Inglés General V</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 6",
+        "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Bases Metodológicas de la Investigación</li>\n<li>Teoría de Decisiones</li>\n<li>Análisis de Datos</li>\n<li>Control de Calidad</li>\n<li>Optimización de Procesos</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 7",
+        "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Control de la Actividad de Producción</li>\n<li>Ingeniería de Servicios</li>\n<li>Administración de Materiales</li>\n<li>Ingeniería de Calidad Avanzada</li>\n<li>Procesos de Manufactura</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 8",
+        "html": "<ul>\n<li>Cultura Internacional del Trabajo</li>\n<li>Taller de Fortalecimiento al Egreso</li>\n<li>Ergonomía y Seguridad Industrial</li>\n<li>Modelación y Simulación de Sistemas</li>\n<li>Administración y Evaluación de Proyectos</li>\n<li>Investigación de Operaciones</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 9",
+        "html": "<ul>\n<li>Taller de Fortalecimiento al Egreso II</li>\n<li>Prácticas Profesionales</li>\n</ul>"
+      }
+    ]
+  },
+  "logistica-y-transporte-de-mercancias": {
+    "title": "Logística y Transporte de Mercancías",
+    "fullTitle": "Especialidad en Logística y Transporte de Mercancías",
+    "group": "posgrados",
+    "image": "/uvb/logistica-y-transporte-de-mercancias.webp",
+    "overview": "<p>Prepárate para optimizar la cadena de suministros y el transporte de mercancías.</p>\n<p>Fortalece tus conocimientos para mejorar la planeación, el abastecimiento y la gestión de almacenes, resolver problemas logísticos y evaluar operaciones con apego a la normativa nacional e internacional.</p>",
+    "rvoe": "RVOE 20261552",
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "4 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Cuatrimestral"
+      },
+      {
+        "label": "HORARIOS",
+        "value": "Sábados de 8:00 a 14:00 hrs"
+      },
+      {
+        "label": "MATERIAS",
+        "value": "8"
+      },
+      {
+        "label": "CRÉDITOS",
+        "value": "70"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN CUATRIMESTRAL",
+        "value": "Enero / Mayo / Septiembre"
+      }
+    ],
+    "details": [
+      {
+        "title": "Áreas de formación",
+        "html": "<ul>\n<li>Logística</li>\n<li>Economía</li>\n<li>Administración</li>\n</ul>",
+        "details": []
+      },
+      {
+        "title": "Perfil de egreso",
+        "html": "<ul>\n<li>Optimización de la cadena de suministros y el transporte de mercancías</li>\n<li>Planeación</li>\n<li>Abastecimiento</li>\n<li>Gestión de almacenes</li>\n<li>Cumplimiento de normativa nacional e internacional</li>\n</ul>",
+        "details": []
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Introducción a la Ingeniería Logística</li>\n<li>Gestión de la Cadena de Suministro</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Logística Internacional</li>\n<li>Economía del Transporte</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Logística Inversa</li>\n<li>Logística del Transporte</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Tendencias Logísticas</li>\n<li>Planeación Logística</li>\n</ul>"
+      }
+    ]
+  },
+  "medicina": {
+    "title": "Medicina",
+    "fullTitle": "Licenciatura en Medicina",
+    "group": "licenciaturas",
+    "image": "/uvb/medicina.webp",
+    "overview": "<p>La <strong>Licenciatura en Medicina</strong> en la <strong>Universidad Valle del Bravo</strong> es ideal para aquellos con pasión por las ciencias y un profundo interés en el cuerpo humano y su funcionamiento. Si posees un fuerte sentido humanístico y de responsabilidad, y tu objetivo es mejorar la salud física, mental y psicosocial de las personas, esta carrera es para ti. Te ofrece una educación integral en medicina, enfocada en la investigación para contribuir a avances significativos en la salud de la población.</p>\n<p>En la <strong>UVB</strong> contamos con todo el equipo e instalaciones necesarias para el desarrollo de la carrera: laboratorios, aulas, simuladores de quirófanos y consultorios, salas de prácticas y mucho más.</p>",
+    "rvoe": null,
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "11 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Semestral"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN SEMESTRAL",
+        "value": "Febrero / Agosto"
+      }
+    ],
+    "details": [
+      {
+        "title": "Campo laboral",
+        "html": "<ul>\n<li>Clínicas y hospitales públicos y privados</li>\n<li>Consultorios particulares</li>\n<li>Área industrial y laboral</li>\n<li>Docencia e investigación</li>\n<li>Área administrativa de instituciones de salud públicas y privadas</li>\n</ul>",
+        "details": []
+      },
+      {
+        "title": "Perfil de ingreso",
+        "html": "",
+        "details": [
+          {
+            "title": "Intereses",
+            "html": "<ul>\n<li>Desarrollo y función del cuerpo humano</li>\n<li>Preservar y restaurar la salud</li>\n<li>Investigación como disciplina de aprendizaje constante</li>\n<li>Vocación por ayudar, servir y contribuir</li>\n</ul>"
+          },
+          {
+            "title": "Habilidades",
+            "html": "<ul>\n<li>Capacidad de expresión oral y escrita</li>\n<li>Capacidad de observación, selección, análisis, clasificación y síntesis de la información</li>\n<li>Desarrollo del pensamiento lógico-matemático, abstracto, analítico y crítico</li>\n<li>Manejo de métodos de investigación y de trabajo acordes a su contexto formativo</li>\n<li>Capacidad para abordar y resolver problemas a partir de métodos establecidos</li>\n<li>Trabajo en equipo</li>\n<li>Aprendizaje independiente, permanente y con alto compromiso para su actualización</li>\n</ul>"
+          },
+          {
+            "title": "Actitudes",
+            "html": "<ul>\n<li>Trabajo en equipo de manera participativa y colaborativa</li>\n<li>Aprendizaje independiente, permanente y con alto compromiso para su actualización y formación constantes</li>\n<li>Interés por el ámbito clínico</li>\n</ul>"
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Biología Celular</li>\n<li>Estructura y Función Humana</li>\n<li>Desarrollo Humano y Social</li>\n<li>Inglés Científico</li>\n<li>Salud Pública</li>\n<li>Práctica Médica I</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Procesos Biológicos</li>\n<li>Sistema Circulatorio</li>\n<li>Sistema Respiratorio</li>\n<li>Sistema Hematopoyético</li>\n<li>Salud Ambiental y Estilo de Vida</li>\n<li>Práctica Médica II</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Agresión y Defensa en Medicina Humana</li>\n<li>Sistema Gastrointestinal</li>\n<li>Piel y Anexos</li>\n<li>Sistema Genitourinario</li>\n<li>Medicina Comunitaria</li>\n<li>Práctica Médica III</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Biología Molecular y Genética</li>\n<li>Sistema Nervioso y Conducta</li>\n<li>Sistema Osteomioarticular</li>\n<li>Sistema Endocrino y Reproductivo</li>\n<li>Metodología de la Investigación</li>\n<li>Práctica Médica IV</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 5",
+        "html": "<ul>\n<li>Farmacología</li>\n<li>Nutrición y Metabolismo</li>\n<li>Fisiopatología I</li>\n<li>Inglés Técnico Médico</li>\n<li>Biotecnología e Informática</li>\n<li>Clínica Integrada</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 6",
+        "html": "<ul>\n<li>Medicina Familiar</li>\n<li>Urgencias y Emergencias</li>\n<li>Fisiopatología II</li>\n<li>Bioética y Profesionalismo</li>\n<li>Medicina Legal y Forense</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 7",
+        "html": "<ul>\n<li>Medicina Interna</li>\n<li>Pediatría</li>\n<li>Fisiopatología III</li>\n<li>Administración y Economía de la Salud</li>\n<li>Epidemiología</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 8",
+        "html": "<ul>\n<li>Cirugía</li>\n<li>Ginecología y Obstetricia</li>\n<li>Seminario Integrador I</li>\n<li>Inglés de la Práctica Clínica</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 9",
+        "html": "<ul>\n<li>Electiva Médica I</li>\n<li>Electiva Médica II</li>\n<li>Seminario Integrador II</li>\n<li>Gerontología</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 10",
+        "html": "<ul>\n<li>Internado: Medicina Familiar</li>\n<li>Internado: Ginecología y Obstetricia</li>\n<li>Internado: Cirugía General</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 11",
+        "html": "<ul>\n<li>Internado: Medicina Interna</li>\n<li>Internado: Pediatría Clínica</li>\n<li>Internado: Urgencias</li>\n</ul>"
+      }
+    ]
+  },
+  "preparatoria": {
+    "title": "Preparatoria",
+    "fullTitle": "Preparatoria",
+    "group": "preparatoria",
+    "image": "/uvb/preparatoria.webp",
+    "overview": "<p>La preparatoria es una de las etapas más significativas en la vida de una persona, en ella se define gran parte de la personalidad, suceden cambios a nivel psicológico y emocional, se adquieren hábitos esenciales para la vida adulta.</p>\n<p>También puedes encontrar a tus mejores amigos, adquirir nuevas habilidades y definir gustos, en la preparatoria <strong>UVB</strong> encontrarás un ambiente sano y agradable, con maestros preparados que te guiarán para vivir esta etapa tan importante.</p>",
+    "rvoe": null,
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "PLAN",
+        "value": "Semestral (3 años) o cuatrimestral (2 años)"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN SEMESTRAL",
+        "value": "Febrero / Agosto"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN CUATRIMESTRAL",
+        "value": "Enero / Mayo / Septiembre"
+      }
+    ],
+    "details": [
+      {
+        "title": "",
+        "html": "",
+        "details": [
+          {
+            "title": "Orientación vocacional",
+            "html": "<p>¡Aprovecha nuestro modelo de orientación vocacional y prepárate para tu vida universitaria!</p>\n<p>Realizamos un test que te permitirá descubrir tus aptitudes y te recomendará aquellas profesiones en las que podrías destacar, nuestro programa comprende herramientas esenciales y el acompañamiento de profesores calificados.</p>\n<p>Además, nuestra Preparatoria tiene cuatro enfoques profesionales: <strong>matemático, biológico, socioeconómico y humanidades</strong>.</p>"
+          },
+          {
+            "title": "Formación integral",
+            "html": "<p>Desarrolla nuevas habilidades con nuestras actividades culturales, deportivas y sociales en instalaciones tecnológicas de nivel universitario en salones de clase equipados, laboratorios y talleres donde practicas lo que aprendes.</p>"
+          },
+          {
+            "title": "Ambiente sano y seguro",
+            "html": "<p>En la comunidad <strong>UVB</strong> encontrarás un ambiente incluyente, positivo y estable. Contamos con programas de seguridad y vigilancia como mochila segura, cámaras de seguridad, acceso controlado y acompañamiento académico.</p>"
+          },
+          {
+            "title": "Pase automático",
+            "html": "<p>Estudia en <strong>preparatoria UVB</strong> y ten pase automático a alguna de nuestras licenciaturas o ingenierías.</p>"
+          },
+          {
+            "title": "Idioma inglés",
+            "html": "<p>El uso de una lengua extranjera, con énfasis en inglés, ha pasado de ser un privilegio a ser una necesidad en los diferentes sectores productivos.</p>\n<p>El proceso de globalización ha sido el principal motivo por el cual el inglés ha adquirido importancia a nivel mundial, hasta el punto de considerarse hoy en día como el idioma universal.</p>\n<p>Esta materia forma parte de las asignaturas principales que deberán cursar todos los alumnos que realicen sus estudios de preparatoria o carrera profesional, en esta institución educativa.</p>"
+          },
+          {
+            "title": "Actividades extracurriculares",
+            "html": "<ul>\n<li>Culturales</li>\n<li>Deportivas</li>\n</ul>\n<p>Te ofrecemos actividades culturales y deportivas, las cuales tienen el objetivo de ofrecer a los estudiantes diferentes opciones para su desarrollo físico y recreación cultural, que contribuyan a fortalecer su formación integral así como a direccionar sus talentos e intereses. En donde se aprenden distintos valores como la disciplina, el trabajo en equipo, entre otros beneficios.</p>"
+          },
+          {
+            "title": "Financiamiento y becas",
+            "html": "<p>En la preparatoria <strong>UVB</strong>, comprometidos con nuestra sociedad y con los jóvenes talentos, ofrecemos diferentes opciones financieras para cada necesidad, impulsando el logro de tus metas académicas.</p>"
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>La Materia y sus Interacciones</li>\n<li>Ciencias Sociales I</li>\n<li>Cultura Digital I</li>\n<li>Pensamiento Matemático I</li>\n<li>Lengua y Comunicación I</li>\n<li>Inglés I</li>\n<li>Humanidades I</li>\n<li>Laboratorio de Investigación</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Conservación de la Energía y sus Interacciones con la Materia</li>\n<li>Ciencias Sociales II</li>\n<li>Cultura Digital II*</li>\n<li>Pensamiento Matemático II</li>\n<li>Lengua y Comunicación II</li>\n<li>Inglés II</li>\n<li>Humanidades II</li>\n<li>Taller de Ciencias I</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Ecosistemas: Interacciones, Energía y Dinámica</li>\n<li>Pensamiento Matemático III</li>\n<li>Lengua y Comunicación III</li>\n<li>Historia de México I</li>\n<li>Inglés III</li>\n<li>Humanidades III</li>\n<li>Taller de Ciencias II</li>\n<li>Gestión de Archivos de Texto</li>\n<li>Hoja de Cálculo Aplicado**</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Reacciones Químicas: Conservación de la Materia en la Formación de Nuevas Sustancias</li>\n<li>Conciencia Histórica I. Perspectivas del México Antiguo. Los Contextos Globales</li>\n<li>Taller de Cultura Digital</li>\n<li>Temas Selectos de Matemáticas I</li>\n<li>Pensamiento Literario</li>\n<li>Inglés IV***</li>\n<li>Espacio y Sociedad</li>\n<li>Ciencias Sociales III</li>\n<li>Comunidades Virtuales</li>\n<li>Mantenimiento y Redes de Cómputo</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 5",
+        "html": "<ul>\n<li>La Energía en los Procesos de la Vida Diaria</li>\n<li>Conciencia Histórica II. México Durante el Expansionismo Capitalista</li>\n<li>Contabilidad I</li>\n<li>Ciencias de la Salud I</li>\n<li>Cálculo Diferencial</li>\n<li>Derecho I</li>\n<li>Sistemas de Información</li>\n<li>Programación</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 6",
+        "html": "<ul>\n<li>Organismos: Estructuras y Procesos, Herencia y Evolución Biológica</li>\n<li>Conciencia Histórica III. La Realidad Actual en Perspectiva Histórica</li>\n<li>Temas Selectos de Matemáticas II</li>\n<li>Contabilidad II</li>\n<li>Ciencias de la Salud II</li>\n<li>Calculo Integral</li>\n<li>Derecho II</li>\n<li>Páginas Web</li>\n<li>Diseño Digital</li>\n</ul>"
+      }
+    ]
+  },
+  "psicologia": {
+    "title": "Psicología",
+    "fullTitle": "Licenciatura en Psicología",
+    "group": "licenciaturas",
+    "image": "/uvb/psicologia.webp",
+    "overview": "<p>La <strong>Licenciatura en Psicología</strong> en la <strong>Universidad Valle del Bravo</strong> ofrece una formación completa, teórica y práctica, en el estudio de la conducta humana.</p>\n<p>Aprenderás a analizar desde aspectos fisio-anatómicos hasta ambientales, adquiriendo conocimientos en cómo los factores externos e internos influyen en la interacción de las personas con su entorno y definen su estilo de vida. Este programa te capacitará en diversas técnicas y habilidades para entender y asistir las necesidades psicológicas de individuos y grupos.</p>",
+    "rvoe": null,
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "9 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Cuatrimestral"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN CUATRIMESTRAL",
+        "value": "Enero / Mayo / Septiembre"
+      }
+    ],
+    "details": [
+      {
+        "title": "Campo laboral",
+        "html": "<ul>\n<li>Instituciones de rehabilitación</li>\n<li>Hospitales y clínicas</li>\n<li>Centros de educación e investigación</li>\n<li>Consultorio propio</li>\n<li>Clubes deportivos</li>\n<li>Empresas maquiladoras y gubernamentales</li>\n</ul>",
+        "details": []
+      },
+      {
+        "title": "Perfil de ingreso",
+        "html": "",
+        "details": [
+          {
+            "title": "Intereses",
+            "html": "<ul>\n<li>Conocimiento, manejo y comprensión de ciencias</li>\n<li>Manejo de sistemas de información y computación</li>\n<li>Idioma básico inglés</li>\n<li>Desarrollo del pensamiento lógico, matemático, abstracto, analítico y crítico</li>\n</ul>"
+          },
+          {
+            "title": "Habilidades",
+            "html": "<ul>\n<li>Manejo de métodos de investigación y de trabajo acordes a su contexto formativo</li>\n<li>Capacidad para abordar y resolver problemas a partir de métodos establecidos, teniendo en cuenta los objetivos que persigue</li>\n<li>Trabajo en equipo de manera participativa y colaborativa</li>\n</ul>"
+          },
+          {
+            "title": "Actitudes",
+            "html": "<ul>\n<li>Atributos para la toma de decisiones, el liderazgo y la actitud emprendedora</li>\n<li>Respeto e interés por la vida y el medio ambiente</li>\n<li>Vocación de servicio, honestidad, responsabilidad, iniciativa, respeto y competitividad</li>\n</ul>"
+          }
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Bases Metodológicas de la Investigación</li>\n<li>Epistemología en Psicología</li>\n<li>Historia de la Psicología</li>\n<li>Ética en Psicología</li>\n<li>Bases Neuropsicológicas de la Conducta</li>\n<li>Funciones Psicológicas Básicas</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Métodos Descriptivos en Psicología</li>\n<li>Teorías Psicológicas de la Personalidad</li>\n<li>Entrevista en Psicología</li>\n<li>Psicodesarrollo en la Infancia</li>\n<li>Aplicaciones Neuropsicológicas al Comportamiento</li>\n<li>Funciones Psicológicas Superiores</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Diseño y Validación de Instrumentos</li>\n<li>Psicodiagnóstico en la Infancia</li>\n<li>Aplicaciones de la Entrevista</li>\n<li>Psicodesarrollo en la Adolescencia</li>\n<li>Evaluación Neuropsicológica</li>\n<li>Psicología Social</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Prácticas Experimentales en Psicología</li>\n<li>Psicodiagnóstico en la Adolescencia</li>\n<li>Psicología Clínica</li>\n<li>Psicodesarrollo en la Adultez y Senectud</li>\n<li>Psicología Organizacional</li>\n<li>Psicología Educativa</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 5",
+        "html": "<ul>\n<li>Metodología Cualitativa en Psicología</li>\n<li>Psicodiagnóstico en la Adultez y Senectud</li>\n<li>Psicopatología</li>\n<li>Técnicas de Modificación Conductual</li>\n<li>Pruebas Psicológicas en la Organización</li>\n<li>Modelos de Intervención en Grupos</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 6",
+        "html": "<ul>\n<li>Pruebas Estadísticas en Psicología</li>\n<li>Psicología Jurídica</li>\n<li>Trastornos Psicopatológicos</li>\n<li>Orientación Educativa y Profesional</li>\n<li>Diseño e Intervención de Capacitación de Personal</li>\n<li>Psicología Comunitaria</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 7",
+        "html": "<ul>\n<li>Seminario de Investigación Aplicada</li>\n<li>Psicología Ambiental</li>\n<li>Aplicaciones en Psicoterapia</li>\n<li>Intervención Psicológica en Educación Especial</li>\n<li>Desarrollo del Talento Humano</li>\n<li>Atención Psicosocial a Grupos Vulnerables</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 8",
+        "html": "<ul>\n<li>Desarrollo Emprendedor</li>\n<li>Cultura Internacional del Trabajo</li>\n<li>Intervención Profesional en Salud</li>\n<li>Intervención Profesional Social</li>\n<li>Seminario de Innovación</li>\n<li>Criminología y Victimología</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 9",
+        "html": "<ul>\n<li>Taller de Fortalecimiento al Egreso</li>\n<li>Intervención Profesional Organizacional</li>\n<li>Intervención Profesional Educativa</li>\n<li>Intervención en Adicciones y Trastornos de la Alimentación</li>\n<li>Seminario de Tendencias Disciplinarias</li>\n<li>Intervención en Psicología Familiar</li>\n</ul>"
+      }
+    ]
+  },
+  "seguridad-e-higiene-industrial": {
+    "title": "Seguridad e Higiene Industrial",
+    "fullTitle": "Especialidad en Seguridad e Higiene Industrial",
+    "group": "posgrados",
+    "image": "/uvb/seguridad-e-higiene-industrial.webp",
+    "overview": "<p>Prepárate para prevenir, diagnosticar y solucionar problemas de seguridad e higiene en diferentes centros de trabajo.</p>\n<p>Fortalece tus conocimientos en seguridad industrial, ergonomía, salud ocupacional, análisis de riesgos, planes de emergencia, protección ambiental y normatividad para contribuir al bienestar laboral y a una cultura de prevención.</p>",
+    "rvoe": "RVOE 20261551",
+    "facts": [
+      {
+        "label": "MODALIDAD",
+        "value": "Escolarizada"
+      },
+      {
+        "label": "DURACIÓN",
+        "value": "4 ciclos"
+      },
+      {
+        "label": "PLAN",
+        "value": "Cuatrimestral"
+      },
+      {
+        "label": "HORARIOS",
+        "value": "Sábados de 8:00 a 14:00 hrs"
+      },
+      {
+        "label": "MATERIAS",
+        "value": "8"
+      },
+      {
+        "label": "CRÉDITOS",
+        "value": "70"
+      },
+      {
+        "label": "INICIO DE CLASES PLAN CUATRIMESTRAL",
+        "value": "Enero / Mayo / Septiembre"
+      }
+    ],
+    "details": [
+      {
+        "title": "Áreas de formación",
+        "html": "<ul>\n<li>Seguridad e higiene industrial</li>\n<li>Salud ocupacional</li>\n<li>Estadística</li>\n<li>Análisis de riesgos</li>\n</ul>",
+        "details": []
+      },
+      {
+        "title": "Perfil de egreso",
+        "html": "<ul>\n<li>Seguridad industrial</li>\n<li>Psicología laboral</li>\n<li>Ergonomía</li>\n<li>Análisis de riesgos</li>\n<li>Salud ocupacional</li>\n<li>Planes de emergencia</li>\n<li>Primeros auxilios</li>\n<li>Protección ambiental</li>\n</ul>",
+        "details": []
+      }
+    ],
+    "plan": [
+      {
+        "label": "Ciclo 1",
+        "html": "<ul>\n<li>Seguridad Industrial, Ergonomía y Productividad</li>\n<li>Salud Ocupacional y Ambientes de Trabajo</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 2",
+        "html": "<ul>\n<li>Gestión de Programas de Seguridad y Protección Ambiental</li>\n<li>Herramientas Estadísticas Aplicadas a la Prevención</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 3",
+        "html": "<ul>\n<li>Diseño y Evaluación de Programas de Prevención</li>\n<li>Seguridad contra Incendios</li>\n</ul>"
+      },
+      {
+        "label": "Ciclo 4",
+        "html": "<ul>\n<li>Investigación y Análisis de Riesgos Laborales</li>\n<li>Cultura y Normativa en Seguridad e Higiene Industrial</li>\n</ul>"
+      }
+    ]
+  }
+}

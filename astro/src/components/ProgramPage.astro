@@ -1,0 +1,79 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import InfoRequest from './InfoRequest.astro';
+import { localizedPath, programName, programs, type Language } from '../lib/site';
+const { lang, path, slug } = Astro.props as { lang: Language; path: string; slug: string };
+const en = lang === 'en';
+const program = programs[slug];
+const title = programName(slug, lang);
+const groupLabel = program.group === 'posgrados'
+  ? (en ? 'Postgraduate studies' : 'Posgrado')
+  : program.group === 'preparatoria' ? null : (en ? 'Undergraduate studies' : 'Licenciatura');
+const translations: Record<string, string> = {
+  'MODALIDAD': 'Format', 'DURACIÓN': 'Duration', 'PLAN': 'Schedule', 'HORARIOS': 'Hours',
+  'MATERIAS': 'Courses', 'CRÉDITOS': 'Credits',
+  'INICIO DE CLASES PLAN SEMESTRAL': 'Semester start dates',
+  'INICIO DE CLASES PLAN CUATRIMESTRAL': 'Four-month term start dates',
+  'Escolarizada': 'On campus', 'Semestral': 'Semesters', 'Cuatrimestral': 'Four-month terms',
+  'Semestral / Cuatrimestral': 'Semesters / four-month terms',
+  'Semestral (3 años) o cuatrimestral (2 años)': 'Semesters (3 years) or four-month terms (2 years)',
+  'Sábados de 8:00 a 14:00 hrs': 'Saturdays, 8 a.m. to 2 p.m.',
+  'Febrero / Agosto': 'February / August', 'Enero / Mayo / Septiembre': 'January / May / September',
+  'Campo laboral': 'Career opportunities', 'Áreas de formación': 'Areas of study',
+  'Perfil de egreso': 'Graduate profile', 'Perfil de ingreso': 'Admission profile',
+};
+const translateFact = (text: string) => en ? translations[text] ?? text.replace(/^(\d+) ciclos?$/, '$1 terms') : text;
+---
+
+<SiteLayout lang={lang} path={path} title={title} image={program.image}>
+  <div class="hero">
+    <img src={program.image} alt="" fetchpriority="high" />
+    <div class="shell">
+      {groupLabel && <p class="eyebrow">{groupLabel}</p>}
+      <h1>{title}</h1>
+      <div class="actions">
+        <a class="button button--light" href="#solicitud">{en ? 'Request information' : 'Solicita información'}</a>
+        <a class="button button--outline" href="#plan">{en ? 'View the curriculum' : 'Ver plan de estudios'}</a>
+      </div>
+    </div>
+  </div>
+  <section class="section">
+    <div class="shell">
+      <h2>{en ? title : program.fullTitle}</h2>
+      {program.rvoe && <p class="eyebrow">{program.rvoe}</p>}
+      <div class="prose" lang="es" set:html={program.overview}></div>
+      <dl class="grid facts">
+        {program.facts.map(({ label, value }) => <div class="card"><dt>{translateFact(label)}</dt><dd>{translateFact(value)}</dd></div>)}
+      </dl>
+      <div class="program-details">
+        {program.details.map(detail => (
+          <section>
+            {detail.title && <h3>{translateFact(detail.title)}</h3>}
+            {detail.html && <div class="prose" lang="es" set:html={detail.html}></div>}
+            {detail.details.map(({ title, html }) => <details class="panel" lang="es"><summary>{title}</summary><div class="prose" set:html={html}></div></details>)}
+          </section>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="section section--tone" id="plan">
+    <div class="measure">
+      <h2>{en ? 'Curriculum' : 'Plan de estudios'}</h2>
+      {program.plan.map(({ label, html }) => (
+        <details class="panel">
+          <summary>{en ? label.replace(/^Ciclo\b/i, 'Term') : label}</summary>
+          <div class="prose" lang="es" set:html={html}></div>
+        </details>
+      ))}
+    </div>
+  </section>
+  <InfoRequest lang={lang} programSlug={slug} />
+  <div class="section measure"><a href={localizedPath('/reynosa/admisiones/', lang)}>{en ? 'See the admissions process' : 'Consulta el proceso de admisión'} →</a></div>
+</SiteLayout>
+
+<style>
+  .facts { margin: 1.7rem 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); }
+  dt { font-size: .8rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--green); }
+  dd { margin: 0; font-weight: 700; }
+  .program-details { display: grid; gap: 1.5rem; }
+</style>

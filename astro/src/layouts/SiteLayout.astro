@@ -1,0 +1,135 @@
+---
+import '../styles/site.css';
+import content from '../data/wordpress-content.json';
+import {
+  admissionsEmail, localizedPath, productionOrigin, reynosaPhone, socialLinks, tampicoUrl, whatsappUrl,
+  type Language,
+} from '../lib/site';
+
+interface Props {
+  lang: Language;
+  path: string;
+  title: string;
+  description?: string;
+  image?: string;
+  campus?: boolean;
+}
+
+const { lang, path, title, description, image, campus = path.startsWith('/reynosa/') } = Astro.props;
+const en = lang === 'en';
+const currentPath = localizedPath(path, lang);
+const canonical = productionOrigin + currentPath;
+const siteTitle = en ? 'Valle del Bravo University' : 'Universidad Valle del Bravo';
+const local = (href: string) => localizedPath(href, lang);
+const menu = campus
+  ? [
+      [en ? 'Academic programs' : 'Oferta educativa', '/reynosa/oferta-educativa/'],
+      [en ? 'Admissions' : 'Admisiones', '/reynosa/admisiones/'],
+      [en ? 'Scholarships' : 'Becas', '/reynosa/becas/'],
+      [en ? 'Library' : 'Biblioteca', '/reynosa/login/'],
+      [en ? 'News' : 'Noticias', '/reynosa/noticias/'],
+      [en ? 'Contact' : 'Contacto', '/reynosa/contacto/'],
+    ]
+  : [
+      ['Campus Reynosa', '/reynosa/'],
+      ['Campus Tampico', tampicoUrl],
+      [en ? 'Alumni' : 'Exalumnos', '/exalumnos/'],
+    ];
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title === siteTitle ? title : `${title} | ${siteTitle}`}</title>
+    <meta name="description" content={description ?? (en ? 'Academic programs and student services at Valle del Bravo University.' : 'Oferta educativa y servicios para estudiantes en la Universidad Valle del Bravo.')} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" hreflang="es" href={productionOrigin + path} />
+    <link rel="alternate" hreflang="en" href={productionOrigin + localizedPath(path, 'en')} />
+    <meta property="og:title" content={title} />
+    <meta property="og:url" content={canonical} />
+    {image && <meta property="og:image" content={productionOrigin + image} />}
+    <link rel="icon" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip" href="#contenido">{en ? 'Skip to content' : 'Saltar al contenido'}</a>
+    <header>
+      <div class="shell header-row">
+        <a class="brand" href={local(campus ? '/reynosa/' : '/')} aria-label={siteTitle + (campus ? ' Campus Reynosa' : '')}>
+          <img src={content.images.brand} width="156" height="47" alt="" />
+          {campus && <span>Campus Reynosa</span>}
+        </a>
+        <nav class="desktop-menu" aria-label={en ? 'Main navigation' : 'Navegación principal'}>
+          {menu.map(([label, href]) => <a href={local(href)} aria-current={local(href) === currentPath ? 'page' : undefined}>{label}</a>)}
+        </nav>
+        <nav class="languages" aria-label={en ? 'Language' : 'Idioma'}>
+          <a href={path} lang="es" hreflang="es" aria-current={en ? undefined : 'page'}>ES</a>
+          <a href={localizedPath(path, 'en')} lang="en" hreflang="en" aria-current={en ? 'page' : undefined}>EN</a>
+        </nav>
+      </div>
+      <details class="mobile-menu shell">
+        <summary>{en ? 'Menu' : 'Menú'}</summary>
+        <nav aria-label={en ? 'Main navigation' : 'Navegación principal'}>
+          {menu.map(([label, href]) => <a href={local(href)} aria-current={local(href) === currentPath ? 'page' : undefined}>{label}</a>)}
+        </nav>
+      </details>
+    </header>
+    <main id="contenido"><slot /></main>
+    <footer>
+      <div class="shell grid footer-main">
+        <div>
+          <a class="footer-title" href={local('/')}>{siteTitle}</a>
+          <p><a href={local('/reynosa/')}>Campus Reynosa</a><br /><a href={tampicoUrl}>Campus Tampico</a></p>
+        </div>
+        <div>
+          <h2>{en ? 'Contact' : 'Contacto'}</h2>
+          <p><a href={`tel:${reynosaPhone}`}>(899) 293 0090</a><br /><a href={`mailto:${admissionsEmail}`}>{admissionsEmail}</a></p>
+          <p>Laredo 1107, Col. La Laguna<br />Reynosa, Tamaulipas, C.P. 88760</p>
+        </div>
+        <div>
+          <h2>{en ? 'Resources' : 'Recursos'}</h2>
+          <p><a href={local('/reglamento-ts/')}>{en ? 'Higher education regulations' : 'Reglamento de tipo superior'}</a><br />
+          <a href={local('/reglamento-bachillerato/')}>{en ? 'High school regulations' : 'Reglamento de bachillerato'}</a></p>
+          <p class="social">{socialLinks.map(({ title, href }) => <a href={href}>{title}</a>)}</p>
+        </div>
+      </div>
+      <div class="shell footer-end"><a href={local('/aviso-de-privacidad/')}>{en ? 'Privacy notice' : 'Aviso de privacidad'}</a></div>
+    </footer>
+    <a class="whatsapp" href={whatsappUrl(lang)} target="_blank" rel="noopener noreferrer" aria-label={en ? 'Contact UVB on WhatsApp' : 'Contactar a la UVB por WhatsApp'}>WhatsApp</a>
+  </body>
+</html>
+
+<style>
+  .skip { position: absolute; inset: .5rem auto auto 1rem; z-index: 5; background: white; padding: .6rem; transform: translateY(-200%); }
+  .skip:focus { transform: none; }
+  header { background: white; border-bottom: 1px solid var(--line); }
+  .header-row, .brand, .desktop-menu, .languages { display: flex; align-items: center; }
+  .header-row { gap: 1rem; min-height: 76px; justify-content: space-between; }
+  .brand { color: var(--deep); text-decoration: none; gap: .65rem; flex-shrink: 0; }
+  .brand img { width: clamp(124px, 13vw, 156px); height: auto; }
+  .brand span { max-width: 8ch; border-left: 1px solid var(--line); padding-left: .62rem; font-size: .72rem; line-height: 1.2; font-weight: 700; }
+  .desktop-menu { gap: clamp(.6rem, 1.5vw, 1.5rem); justify-content: center; }
+  nav a { color: var(--ink); text-decoration: none; font-size: .84rem; font-weight: 700; }
+  nav a:hover, nav a[aria-current='page'] { color: var(--green); text-decoration: underline; }
+  .languages { gap: .6rem; }
+  .mobile-menu { display: none; padding-bottom: .6rem; }
+  footer { background: var(--deep); color: white; padding-block: 2.35rem 1.4rem; }
+  footer a { color: white; }
+  .footer-title, footer h2 { font-size: 1rem; font-weight: 700; margin-bottom: .5rem; display: block; }
+  .footer-main { gap: 2rem; }
+  .footer-end { border-top: 1px solid rgb(255 255 255 / 30%); margin-top: 1.5rem; padding-top: .8rem; padding-right: 6.5rem; }
+  .social { display: flex; flex-wrap: wrap; gap: .35rem .75rem; }
+  .whatsapp { position: fixed; right: 1rem; bottom: 1rem; z-index: 4; display: inline-flex; align-items: center; min-height: 44px; padding: .6rem .9rem; border-radius: 24px; box-shadow: 0 3px 14px rgb(0 0 0 / 18%); color: white; background: #12683b; font-weight: 700; font-size: .88rem; text-decoration: none; }
+  .whatsapp:hover { background: var(--deep); }
+  @media (max-width: 940px) {
+    .desktop-menu { display: none; }
+    .mobile-menu { display: block; }
+    .mobile-menu summary { cursor: pointer; width: fit-content; min-height: 34px; font-size: .9rem; font-weight: 700; }
+    .mobile-menu nav { display: grid; margin-bottom: .5rem; }
+    .mobile-menu nav a { padding-block: .45rem; }
+  }
+</style>

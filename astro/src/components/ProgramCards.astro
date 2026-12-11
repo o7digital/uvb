@@ -1,0 +1,13 @@
+---
+import { programEntries, programName, programPath, type Language } from '../lib/site';
+const { lang, group } = Astro.props as { lang: Language; group: string };
+---
+
+<div class="grid">
+  {programEntries.filter(([, program]) => program.group === group).map(([slug, program]) =>
+    <a class="card card--image" href={programPath(slug, lang)}>
+      <img src={program.image} alt="" loading="lazy" width="560" height="315" />
+      <div class="card__body"><h3>{programName(slug, lang)}</h3><span>{lang === 'en' ? 'Learn more' : 'Conocer más'} →</span></div>
+    </a>
+  )}
+</div>

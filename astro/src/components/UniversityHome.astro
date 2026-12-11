@@ -1,0 +1,63 @@
+---
+import CampusSelector from './CampusSelector.astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import content from '../data/wordpress-content.json';
+import { localizedPath, tampicoUrl, type Language } from '../lib/site';
+const { lang } = Astro.props as { lang: Language };
+const en = lang === 'en';
+const local = (href: string) => localizedPath(href, lang);
+---
+
+<SiteLayout lang={lang} path="/" title={en ? 'Valle del Bravo University' : 'Universidad Valle del Bravo'} image={content.images.homeDesktop} description={en ? 'High school, undergraduate programs and continuing education in Reynosa and Tampico.' : 'Preparatoria, licenciaturas y educación continua en Reynosa y Tampico.'}>
+  <h1 class="visually-hidden">{en ? 'Valle del Bravo University' : 'Universidad Valle del Bravo'}</h1>
+  <picture class="home-banner">
+    <source media="(max-width: 620px)" srcset={content.images.homeMobile} />
+    <img src={content.images.homeDesktop} alt={en ? 'We are Valle' : 'Somos La Valle'} fetchpriority="high" />
+  </picture>
+  <CampusSelector
+    title={en ? 'Select your campus' : 'Selecciona tu campus'}
+    campuses={[
+      { name: 'Campus Reynosa', href: local('/reynosa/'), image: '/images/home/campus-reynosa.webp' },
+      { name: 'Campus Tampico', href: tampicoUrl, image: '/images/home/campus-tampico.webp' },
+    ]}
+  />
+  <section class="section section--tone">
+    <div class="shell split">
+      <img class="picture" src={content.images.homeWelcome} alt="" loading="lazy" />
+      <div>
+        <h2>{en ? 'Welcome to UVB' : 'Te damos la bienvenida a la UVB'}</h2>
+        {en ? (
+          <>
+            <p>At <strong>Valle del Bravo University</strong>, we train professionals ready to face today’s challenges with knowledge, ethics and leadership. With more than 45 years of experience in private education, we offer high-quality programs at our Tampico and Reynosa campuses.</p>
+            <p>Our <strong>high school, undergraduate and continuing education programs</strong> combine innovation, technology and comprehensive education to support your personal and professional development.</p>
+          </>
+        ) : (
+          <>
+            <p>En la <strong>Universidad Valle del Bravo</strong> formamos profesionistas preparados para enfrentar los retos del mundo actual con conocimiento, ética y liderazgo. Con más de 45 años de trayectoria en la educación privada, nos enorgullece contar con dos campus: Tampico y Reynosa, donde ofrecemos programas educativos de alta calidad.</p>
+            <p>Nuestra oferta incluye <strong>preparatoria</strong>, una amplia variedad de <strong>licenciaturas</strong> y programas de <strong>educación continua</strong>, todos diseñados para impulsar tu desarrollo personal y profesional. En la UVB, combinamos innovación, tecnología y formación integral para que puedas alcanzar tu máximo potencial y transformar tu entorno.</p>
+          </>
+        )}
+        <div class="actions">
+          <a class="button button--outline" href={local('/reglamento-ts/')}>{en ? 'Higher education regulations' : 'Reglamento de tipo superior'}</a>
+          <a class="button button--outline" href={local('/reglamento-bachillerato/')}>{en ? 'High school regulations' : 'Reglamento de bachillerato'}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section section--dark">
+    <div class="shell split">
+      <div>
+        <h2>{en ? 'Stay part of the UVB community' : '¡Sigue siendo parte de la comunidad UVB!'}</h2>
+        <p>{en ? 'Get news, exclusive offers and alumni events.' : 'Recibe noticias, promociones exclusivas y eventos especiales para exalumnos.'}</p>
+        <div class="actions"><a class="button button--light" href={local('/exalumnos/')}>{en ? 'Register as an alum' : 'Registrarme ahora'}</a></div>
+      </div>
+      <img class="alumni-photo" src={content.images.alumni} alt="" loading="lazy" />
+    </div>
+  </section>
+</SiteLayout>
+
+<style>
+  .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .home-banner, .home-banner img { display: block; width: 100%; }
+  .alumni-photo { width: min(100%, 420px); max-height: 315px; object-fit: cover; object-position: top; border-radius: 16px; justify-self: center; }
+</style>
