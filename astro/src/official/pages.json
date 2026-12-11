@@ -1,0 +1,5112 @@
+{
+  "/": {
+    "view": "_home",
+    "title": "UVB Universidad Valle del Bravo – Somos La Valle, En la Valle Está Mejor",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/a881587222-favicon-uvb.png",
+    "bodyClass": "home wp-singular page-template-default page page-id-12 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-6 elementor-page elementor-page-12",
+    "reynosa": false,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-00f4928763e6.css"
+      },
+      {
+        "href": "/official-assets/e7784183c4-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/34ae55a767-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/80a69b8f55-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6966cf9289-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-99ecf6ae07a1.css"
+      },
+      {
+        "href": "/official-assets/daef5f4188-post-6.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26ff3b363b-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/912222eafb-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/23aaf0e312-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/055f59ab35-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/82181972b8-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/94dc85c829-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0c394eef51-post-12.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1d4c992197-base-desktop.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0a4103a7bb-base-mobile.css",
+        "media": "(max-width:666px)"
+      },
+      {
+        "href": "/official-assets/ce66060a0c-post-33.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e254c4c6e7-post-41.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7e438bc3665c.css"
+      },
+      {
+        "href": "/official-assets/inline-12604024cceb.css"
+      },
+      {
+        "href": "/official-assets/inline-de1b0bea36bd.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-6387fff70c12.css"
+      },
+      {
+        "href": "/official-assets/inline-4550e5e505da.css"
+      },
+      {
+        "href": "/official-assets/db246b11a8-pdf-smart-viewer.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/author/admin/": {
+    "view": "author__admin",
+    "title": "admin – UVB Universidad Valle del Bravo",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/a881587222-favicon-uvb.png",
+    "bodyClass": "archive author author-admin author-1 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-6",
+    "reynosa": false,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/a92c622e4f-style.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-00f4928763e6.css"
+      },
+      {
+        "href": "/official-assets/e7784183c4-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/34ae55a767-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/80a69b8f55-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6966cf9289-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-99ecf6ae07a1.css"
+      },
+      {
+        "href": "/official-assets/daef5f4188-post-6.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26ff3b363b-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/912222eafb-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/23aaf0e312-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/055f59ab35-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/82181972b8-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1d4c992197-base-desktop.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0a4103a7bb-base-mobile.css",
+        "media": "(max-width:666px)"
+      },
+      {
+        "href": "/official-assets/ce66060a0c-post-33.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e254c4c6e7-post-41.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7e438bc3665c.css"
+      },
+      {
+        "href": "/official-assets/inline-12604024cceb.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-6387fff70c12.css"
+      },
+      {
+        "href": "/official-assets/inline-4550e5e505da.css"
+      },
+      {
+        "href": "/official-assets/db246b11a8-pdf-smart-viewer.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/aviso-de-privacidad/": {
+    "view": "aviso-de-privacidad",
+    "title": "Aviso de privacidad – UVB Universidad Valle del Bravo",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/a881587222-favicon-uvb.png",
+    "bodyClass": "wp-singular page-template-default page page-id-218 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-6 elementor-page elementor-page-218",
+    "reynosa": false,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-00f4928763e6.css"
+      },
+      {
+        "href": "/official-assets/e7784183c4-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/34ae55a767-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/80a69b8f55-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6966cf9289-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-99ecf6ae07a1.css"
+      },
+      {
+        "href": "/official-assets/daef5f4188-post-6.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26ff3b363b-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/912222eafb-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/23aaf0e312-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/055f59ab35-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/82181972b8-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/94dc85c829-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/875532f215-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1d4c992197-base-desktop.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0a4103a7bb-base-mobile.css",
+        "media": "(max-width:666px)"
+      },
+      {
+        "href": "/official-assets/ce66060a0c-post-33.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e254c4c6e7-post-41.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7e438bc3665c.css"
+      },
+      {
+        "href": "/official-assets/inline-12604024cceb.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-6387fff70c12.css"
+      },
+      {
+        "href": "/official-assets/inline-4550e5e505da.css"
+      },
+      {
+        "href": "/official-assets/db246b11a8-pdf-smart-viewer.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/category/uncategorized/": {
+    "view": "category__uncategorized",
+    "title": "Uncategorized – UVB Universidad Valle del Bravo",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/a881587222-favicon-uvb.png",
+    "bodyClass": "archive category category-uncategorized category-1 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-6",
+    "reynosa": false,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/a92c622e4f-style.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-00f4928763e6.css"
+      },
+      {
+        "href": "/official-assets/e7784183c4-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/34ae55a767-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/80a69b8f55-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6966cf9289-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-99ecf6ae07a1.css"
+      },
+      {
+        "href": "/official-assets/daef5f4188-post-6.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26ff3b363b-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/912222eafb-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/23aaf0e312-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/055f59ab35-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/82181972b8-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1d4c992197-base-desktop.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0a4103a7bb-base-mobile.css",
+        "media": "(max-width:666px)"
+      },
+      {
+        "href": "/official-assets/ce66060a0c-post-33.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e254c4c6e7-post-41.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7e438bc3665c.css"
+      },
+      {
+        "href": "/official-assets/inline-12604024cceb.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-6387fff70c12.css"
+      },
+      {
+        "href": "/official-assets/inline-4550e5e505da.css"
+      },
+      {
+        "href": "/official-assets/db246b11a8-pdf-smart-viewer.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/exalumnos/": {
+    "view": "exalumnos",
+    "title": "Exalumnos UVB – UVB Universidad Valle del Bravo",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/a881587222-favicon-uvb.png",
+    "bodyClass": "wp-singular page-template-default page page-id-72 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-6 elementor-page elementor-page-72",
+    "reynosa": false,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-00f4928763e6.css"
+      },
+      {
+        "href": "/official-assets/e7784183c4-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/34ae55a767-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/80a69b8f55-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6966cf9289-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-99ecf6ae07a1.css"
+      },
+      {
+        "href": "/official-assets/daef5f4188-post-6.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26ff3b363b-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/912222eafb-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/23aaf0e312-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/055f59ab35-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/82181972b8-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/94dc85c829-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0559416a68-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/767f1640d6-post-72.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1d4c992197-base-desktop.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0a4103a7bb-base-mobile.css",
+        "media": "(max-width:666px)"
+      },
+      {
+        "href": "/official-assets/ce66060a0c-post-33.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e254c4c6e7-post-41.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7e438bc3665c.css"
+      },
+      {
+        "href": "/official-assets/inline-12604024cceb.css"
+      },
+      {
+        "href": "/official-assets/inline-de1b0bea36bd.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-6387fff70c12.css"
+      },
+      {
+        "href": "/official-assets/inline-4550e5e505da.css"
+      },
+      {
+        "href": "/official-assets/db246b11a8-pdf-smart-viewer.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/gracias/": {
+    "view": "gracias",
+    "title": "Gracias – UVB Universidad Valle del Bravo",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/a881587222-favicon-uvb.png",
+    "bodyClass": "wp-singular page-template page-template-elementor_canvas page page-id-235 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-template-canvas elementor-kit-6 elementor-page elementor-page-235",
+    "reynosa": false,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-00f4928763e6.css"
+      },
+      {
+        "href": "/official-assets/e7784183c4-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/34ae55a767-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/80a69b8f55-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6966cf9289-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-99ecf6ae07a1.css"
+      },
+      {
+        "href": "/official-assets/daef5f4188-post-6.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/94dc85c829-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/055f59ab35-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/82181972b8-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/3992ac5367-post-235.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1d4c992197-base-desktop.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0a4103a7bb-base-mobile.css",
+        "media": "(max-width:666px)"
+      },
+      {
+        "href": "/official-assets/inline-7e438bc3665c.css"
+      },
+      {
+        "href": "/official-assets/inline-12604024cceb.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-6387fff70c12.css"
+      },
+      {
+        "href": "/official-assets/inline-4550e5e505da.css"
+      },
+      {
+        "href": "/official-assets/db246b11a8-pdf-smart-viewer.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reglamento-bachillerato/": {
+    "view": "reglamento-bachillerato",
+    "title": "Reglamento bachillerato – UVB Universidad Valle del Bravo",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/a881587222-favicon-uvb.png",
+    "bodyClass": "wp-singular page-template-default page page-id-45 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-6 elementor-page elementor-page-45",
+    "reynosa": false,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-00f4928763e6.css"
+      },
+      {
+        "href": "/official-assets/e7784183c4-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/34ae55a767-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/80a69b8f55-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6966cf9289-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-99ecf6ae07a1.css"
+      },
+      {
+        "href": "/official-assets/daef5f4188-post-6.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26ff3b363b-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/912222eafb-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/23aaf0e312-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/055f59ab35-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/82181972b8-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/94dc85c829-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ea3235fd0-post-45.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1d4c992197-base-desktop.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0a4103a7bb-base-mobile.css",
+        "media": "(max-width:666px)"
+      },
+      {
+        "href": "/official-assets/ce66060a0c-post-33.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e254c4c6e7-post-41.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7e438bc3665c.css"
+      },
+      {
+        "href": "/official-assets/inline-12604024cceb.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-6387fff70c12.css"
+      },
+      {
+        "href": "/official-assets/inline-4550e5e505da.css"
+      },
+      {
+        "href": "/official-assets/db246b11a8-pdf-smart-viewer.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reglamento-ts/": {
+    "view": "reglamento-ts",
+    "title": "Reglamento General de Estudiantes de Tipo Superior – UVB Universidad Valle del Bravo",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/a881587222-favicon-uvb.png",
+    "bodyClass": "wp-singular page-template-default page page-id-48 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-6 elementor-page elementor-page-48",
+    "reynosa": false,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/a92c622e4f-style.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-00f4928763e6.css"
+      },
+      {
+        "href": "/official-assets/e7784183c4-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/34ae55a767-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/80a69b8f55-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6966cf9289-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-99ecf6ae07a1.css"
+      },
+      {
+        "href": "/official-assets/daef5f4188-post-6.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26ff3b363b-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/912222eafb-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/23aaf0e312-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/055f59ab35-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/82181972b8-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/94dc85c829-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/db246b11a8-pdf-smart-viewer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f89b82a1ad-post-48.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1d4c992197-base-desktop.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0a4103a7bb-base-mobile.css",
+        "media": "(max-width:666px)"
+      },
+      {
+        "href": "/official-assets/ce66060a0c-post-33.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e254c4c6e7-post-41.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7e438bc3665c.css"
+      },
+      {
+        "href": "/official-assets/inline-12604024cceb.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-6387fff70c12.css"
+      },
+      {
+        "href": "/official-assets/inline-4550e5e505da.css"
+      }
+    ]
+  },
+  "/reynosa/": {
+    "view": "reynosa",
+    "title": "Inicio - Universidad Valle del Bravo Reynosa",
+    "description": "https://uvb.edu.mx/reynosa/wp-content/uploads/UVB-26-ReynosaBackWeb.mp4",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "home wp-singular page-template-default page page-id-3427 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page elementor-page-3427",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/2f3c15420f-widget-video.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/66a2dba068-custom-widget-icon-box.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6a91b3d979-e-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/660d4b621d-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/34094c27f6-widget-loop-carousel.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/2c185c8650-post-3427.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-866f8a53bf52.css"
+      },
+      {
+        "href": "/official-assets/7e61180278-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/acerca-de-nosotros/": {
+    "view": "reynosa__acerca-de-nosotros",
+    "title": "Acerca de nosotros - Universidad Valle del Bravo Reynosa",
+    "description": "La Filosofía de la Universidad Valle del Bravo guarda una estrecha correspondencia con las aspiraciones del Artículo 3° de la Constitución Política de los",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-3406 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page elementor-page-3406",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/66a2dba068-custom-widget-icon-box.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ff2143f75-widget-menu-anchor.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/278d525086-jet-timeline.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/edfd77a383-jet-timeline.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/362cfa0c2e-post-3406.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/admisiones/": {
+    "view": "reynosa__admisiones",
+    "title": "Admisiones - Universidad Valle del Bravo Reynosa",
+    "description": "Hoja de perfilamiento de preparatoria o universidad al llegar a las instalaciones.",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-3424 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page elementor-page-3424",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/278d525086-jet-timeline.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/edfd77a383-jet-timeline.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b19f168f6e-main.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5818c661af-post-3424.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/e803e700ce-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-03d142b0c882.css"
+      },
+      {
+        "href": "/official-assets/inline-a6f8a0d61dbb.css"
+      },
+      {
+        "href": "/official-assets/inline-95ee4e02182b.css"
+      },
+      {
+        "href": "/official-assets/inline-bb45f7ed1f27.css"
+      },
+      {
+        "href": "/official-assets/inline-6b7acbf0745f.css"
+      },
+      {
+        "href": "/official-assets/inline-f6c826e0b339.css"
+      },
+      {
+        "href": "/official-assets/inline-203ff1499da8.css"
+      },
+      {
+        "href": "/official-assets/7f3c5d63ae-field.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-b0d99451f483.css"
+      },
+      {
+        "href": "/official-assets/f8b8a8e8e7-select.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/081ccdceb4-checkbox.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-1a8048181533.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/becas/": {
+    "view": "reynosa__becas",
+    "title": "Becas - Universidad Valle del Bravo Reynosa",
+    "description": "Apoyamos tu talento y te impulsamos con diferentes becas.",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-3421 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page elementor-page-3421",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b19f168f6e-main.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/649b1fec2a-post-3421.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/e803e700ce-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-03d142b0c882.css"
+      },
+      {
+        "href": "/official-assets/inline-a6f8a0d61dbb.css"
+      },
+      {
+        "href": "/official-assets/inline-95ee4e02182b.css"
+      },
+      {
+        "href": "/official-assets/inline-bb45f7ed1f27.css"
+      },
+      {
+        "href": "/official-assets/inline-6b7acbf0745f.css"
+      },
+      {
+        "href": "/official-assets/inline-f6c826e0b339.css"
+      },
+      {
+        "href": "/official-assets/inline-203ff1499da8.css"
+      },
+      {
+        "href": "/official-assets/7f3c5d63ae-field.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-b0d99451f483.css"
+      },
+      {
+        "href": "/official-assets/f8b8a8e8e7-select.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/081ccdceb4-checkbox.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-1a8048181533.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/category/noticias/": {
+    "view": "reynosa__category__noticias",
+    "title": "Noticias - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "archive category category-noticias category-16 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-page-4162 elementor-default elementor-template-full-width elementor-kit-3375",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/660d4b621d-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/98e7e38c61-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a1ab465834-post-4162.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-1e5d95ed4c01.css"
+      },
+      {
+        "href": "/official-assets/7e61180278-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/contacto/": {
+    "view": "reynosa__contacto",
+    "title": "Contacto - Universidad Valle del Bravo Reynosa",
+    "description": "Conmutador: (899) 293 0090",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-3417 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page elementor-page-3417",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/928f0139ab-widget-google_maps.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b19f168f6e-main.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/887cf8d3af-post-3417.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/e803e700ce-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-03d142b0c882.css"
+      },
+      {
+        "href": "/official-assets/inline-a6f8a0d61dbb.css"
+      },
+      {
+        "href": "/official-assets/inline-95ee4e02182b.css"
+      },
+      {
+        "href": "/official-assets/inline-bb45f7ed1f27.css"
+      },
+      {
+        "href": "/official-assets/inline-6b7acbf0745f.css"
+      },
+      {
+        "href": "/official-assets/inline-f6c826e0b339.css"
+      },
+      {
+        "href": "/official-assets/inline-203ff1499da8.css"
+      },
+      {
+        "href": "/official-assets/7f3c5d63ae-field.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-b0d99451f483.css"
+      },
+      {
+        "href": "/official-assets/f8b8a8e8e7-select.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/081ccdceb4-checkbox.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-1a8048181533.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/educacion-continua/": {
+    "view": "reynosa__educacion-continua",
+    "title": "Educación Continua - Universidad Valle del Bravo Reynosa",
+    "description": "Dirigidas a profesionistas, candidatos independientes y organizaciones interesadas en el desarrollo y fortalecimiento de competencias de su personal. Se trata",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-3403 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page elementor-page-3403",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ff2143f75-widget-menu-anchor.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0a77f6866c-post-3403.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/fd7ad368a4-post-3373.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0be2ae34b8-post-3372.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-920aa258e83f.css"
+      },
+      {
+        "href": "/official-assets/inline-a70bb1c27d03.css"
+      },
+      {
+        "href": "/official-assets/inline-56aa295f0f40.css"
+      },
+      {
+        "href": "/official-assets/inline-b721d85b1cf9.css"
+      },
+      {
+        "href": "/official-assets/inline-1a767a5ca377.css"
+      },
+      {
+        "href": "/official-assets/inline-34c68cf31531.css"
+      },
+      {
+        "href": "/official-assets/inline-ac8d28916e46.css"
+      },
+      {
+        "href": "/official-assets/inline-162331842a70.css"
+      },
+      {
+        "href": "/official-assets/inline-f591998c3c30.css"
+      },
+      {
+        "href": "/official-assets/inline-299943a7d471.css"
+      },
+      {
+        "href": "/official-assets/6a91b3d979-e-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/licenciaturas/": {
+    "view": "reynosa__licenciaturas",
+    "title": "Licenciaturas - Universidad Valle del Bravo Reynosa",
+    "description": "LICENCIATURAS Ingeniería Industrial y de Sistemas Conocer más Administración de Negocios Internacionales Conocer más Comercio y Logística Internacional",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-3400 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page elementor-page-3400",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/885971d395-post-3400.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/fd7ad368a4-post-3373.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-119621f020b7.css"
+      },
+      {
+        "href": "/official-assets/inline-50f3906b52e2.css"
+      },
+      {
+        "href": "/official-assets/inline-3e8679acd718.css"
+      },
+      {
+        "href": "/official-assets/inline-7f84ee2a5b55.css"
+      },
+      {
+        "href": "/official-assets/inline-024f8e169f6a.css"
+      },
+      {
+        "href": "/official-assets/inline-2d397e041a8e.css"
+      },
+      {
+        "href": "/official-assets/inline-22116e90fb3f.css"
+      },
+      {
+        "href": "/official-assets/inline-0717e27c10bb.css"
+      },
+      {
+        "href": "/official-assets/inline-0a726e598b86.css"
+      },
+      {
+        "href": "/official-assets/inline-f3d6d4f51298.css"
+      },
+      {
+        "href": "/official-assets/6a91b3d979-e-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/login/": {
+    "view": "reynosa__login",
+    "title": "Login Biblioteca - Universidad Valle del Bravo Reynosa",
+    "description": "BIBLIOTECA Acceso a alumnos Ver Recursos",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-3144 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page elementor-page-3144",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e04df39a88-post-3144.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/noticias/": {
+    "view": "reynosa__noticias",
+    "title": "Noticias - Universidad Valle del Bravo Reynosa",
+    "description": "NOTICIAS Y EVENTOS",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-3411 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page elementor-page-3411",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/660d4b621d-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/98e7e38c61-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/67de9cdb18-post-3411.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-1e5d95ed4c01.css"
+      },
+      {
+        "href": "/official-assets/7e61180278-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/": {
+    "view": "reynosa__oferta-educativa",
+    "title": "Oferta Educativa Archive - Universidad Valle del Bravo Reynosa",
+    "description": "Oferta Educativa Archive - Universidad Valle del Bravo Reynosa",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "archive post-type-archive post-type-archive-oferta-educativa wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/administracion-de-negocios-internacionales/": {
+    "view": "reynosa__oferta-educativa__administracion-de-negocios-internacionales",
+    "title": "Administración de Negocios Internacionales - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/264710fa28-UVB26-Reynosa-Carreras-Administracion.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3834 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-e225d7361a66.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/cirujano-dentista/": {
+    "view": "reynosa__oferta-educativa__cirujano-dentista",
+    "title": "Cirujano Dentista - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/128a86118b-UVB26-Reynosa-Carreras-Dentista.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3790 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-d9cadbddae9b.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/comercio-y-logistica-internacional/": {
+    "view": "reynosa__oferta-educativa__comercio-y-logistica-internacional",
+    "title": "Comercio y Logística Internacional - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/751cb57a92-UVB26-Reynosa-Carreras-Comercio.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3833 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-24d74d82fff5.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/contaduria-publica-y-finanzas/": {
+    "view": "reynosa__oferta-educativa__contaduria-publica-y-finanzas",
+    "title": "Contaduría Pública y Finanzas - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/aa587479fa-UVB26-Reynosa-Carreras-Contaduria.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3797 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a8779c5d3d8a.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/derecho/": {
+    "view": "reynosa__oferta-educativa__derecho",
+    "title": "Derecho - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/3972b5d13e-UVB26-Reynosa-Carreras-Derecho.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3813 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-207b4f975003.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/diseno-y-comunicacion-grafica/": {
+    "view": "reynosa__oferta-educativa__diseno-y-comunicacion-grafica",
+    "title": "Diseño y Comunicación Gráfica - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/0397236116-UVB26-Reynosa-Carreras-Diseno.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3795 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-b10bc470a9c8.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/fisioterapia/": {
+    "view": "reynosa__oferta-educativa__fisioterapia",
+    "title": "Fisioterapia - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/a457a39893-UVB26-Reynosa-Carreras-Fisioterapia.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3660 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7d21849b144b.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/ingenieria-industrial-y-de-sistemas/": {
+    "view": "reynosa__oferta-educativa__ingenieria-industrial-y-de-sistemas",
+    "title": "Ingeniería Industrial y de Sistemas - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/f8d4e14fea-UVB26-Reynosa-Carreras-Sistemas.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3836 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7eaa9d96a4d2.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/logistica-y-transporte-de-mercancias/": {
+    "view": "reynosa__oferta-educativa__logistica-y-transporte-de-mercancias",
+    "title": "Logística y Transporte de Mercancías - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/7e48c666d9-UVB26-Reynosa-Carreras-Logistica.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3844 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a088efb520cd.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/medicina/": {
+    "view": "reynosa__oferta-educativa__medicina",
+    "title": "Medicina - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/32b7bbbeee-UVB26-Reynosa-Carreras-Medicina.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3668 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-818b259b1448.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/page/2/": {
+    "view": "reynosa__oferta-educativa__page__2",
+    "title": "Oferta Educativa Archive - Página 2 de 2 - Universidad Valle del Bravo Reynosa",
+    "description": "Oferta Educativa Archive - Página 2 de 2 - Universidad Valle del Bravo Reynosa",
+    "image": "",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "archive paged post-type-archive post-type-archive-oferta-educativa wp-custom-logo wp-embed-responsive paged-2 post-type-paged-2 wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/preparatoria/": {
+    "view": "reynosa__oferta-educativa__preparatoria",
+    "title": "Preparatoria - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/c8cb981bb3-UVB26-Reynosa-Preparatoria-Hero-1.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3628 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-fa6b1cf65060.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/psicologia/": {
+    "view": "reynosa__oferta-educativa__psicologia",
+    "title": "Psicología - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/5dfaa1f947-UVB26-Reynosa-Carreras-Psicologia.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3789 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-27cad9295392.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/oferta-educativa/seguridad-e-higiene-industrial/": {
+    "view": "reynosa__oferta-educativa__seguridad-e-higiene-industrial",
+    "title": "Seguridad e Higiene Industrial - Universidad Valle del Bravo Reynosa",
+    "description": "",
+    "image": "/official-assets/6e5994bdf1-UVB26-Reynosa-Carreras-Seguridad.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-3837 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3388",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-ebf261dd85e7.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/df0d219430-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e253b48996-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c7754376d8-post-3388.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/universidad-valle-del-bravo-campus-reynosa-inaugura-la-primera-barra-we-proudly-serve-starbucks-en-una-universidad-de-tamaulipas/": {
+    "view": "reynosa__universidad-valle-del-bravo-campus-reynosa-inaugura-la-primera-barra-we-proudly-serve-starbucks-en-una-universidad-de-tamaulipas",
+    "title": "Universidad Valle del Bravo Campus Reynosa inaugura la primera barra \"We Proudly Serve Starbucks\" en una universidad de Tamaulipas - Universidad Valle del Bravo Reynosa",
+    "description": "La Universidad Valle del Bravo (UVB) Campus Reynosa continúa innovando para ofrecer una experiencia universitaria de primer nivel. Como parte de este compromiso, la institución celebró la inauguración oficial de la barra del programa \"We Proudly Serve Starbucks\" dentro de la Cafetería Águila, convirtiéndose en la primera universidad del estado de Tamaulipas en contar con este reconocido concepto.",
+    "image": "/official-assets/af5d22368a-UVB26-Blog-121026-Portada-768x576.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-3899 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3383",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-893dc37ba99c.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/660d4b621d-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/98e7e38c61-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ec209bd11-post-3383.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-1e5d95ed4c01.css"
+      },
+      {
+        "href": "/official-assets/inline-9bc5ba76f082.css"
+      },
+      {
+        "href": "/official-assets/inline-8de84d8d9afe.css"
+      },
+      {
+        "href": "/official-assets/inline-e9fefb9f2eb0.css"
+      },
+      {
+        "href": "/official-assets/inline-109c8fb34ce2.css"
+      },
+      {
+        "href": "/official-assets/inline-7d5620f94b3d.css"
+      },
+      {
+        "href": "/official-assets/7e61180278-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/inline-ae0beb0d2e76.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/reynosa/uvb-issste-tamaulipas-convenio-colaboracion-ciencias-salud/": {
+    "view": "reynosa__uvb-issste-tamaulipas-convenio-colaboracion-ciencias-salud",
+    "title": "Universidad Valle del Bravo e ISSSTE Tamaulipas fortalecen la formación de profesionales de la salud mediante convenio de colaboración - Universidad Valle del Bravo Reynosa",
+    "description": "La Universidad Valle del Bravo (UVB) Campus Reynosa y el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado (ISSSTE) en Tamaulipas formalizaron un importante Convenio General de Colaboración que permitirá fortalecer la preparación académica, clínica y profesional de los estudiantes del área de Ciencias de la Salud.",
+    "image": "/official-assets/c1c01e4f94-UVB26-Blog-150626-Portada.webp",
+    "favicon": "/official-assets/c8237f82f1-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-3268 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-3375 elementor-page-3383",
+    "reynosa": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-467bb1bc77dc.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/1b33df60c5-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/a4962c945e-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/363ea6e12d-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e13283c98c-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8836f97f0e-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-e6c747e16c3d.css"
+      },
+      {
+        "href": "/official-assets/26c84e4489-post-3375.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9227f54d5a-generic-no-float.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/5950d4de5e-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d08105acba-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/85115602e8-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ea5ee8428-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4de1d83c88-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8675f0e30d-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b91bd4b495-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/87ccb209ba-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/325b10a7a2-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/660d4b621d-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/98e7e38c61-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ea33b77a63-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/dd90cf9675-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/486b334111-post-3397.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a6d891ad47-post-3395.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1ec209bd11-post-3383.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1851db36dc-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-1e5d95ed4c01.css"
+      },
+      {
+        "href": "/official-assets/inline-9bc5ba76f082.css"
+      },
+      {
+        "href": "/official-assets/inline-8de84d8d9afe.css"
+      },
+      {
+        "href": "/official-assets/inline-e9fefb9f2eb0.css"
+      },
+      {
+        "href": "/official-assets/inline-109c8fb34ce2.css"
+      },
+      {
+        "href": "/official-assets/inline-e75766645dee.css"
+      },
+      {
+        "href": "/official-assets/7e61180278-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-cac2bbb39807.css"
+      },
+      {
+        "href": "/official-assets/236a5bba74-post-3433.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f2944c4879-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/smartpay/": {
+    "view": "smartpay",
+    "title": "UVB Smart Pay – UVB Universidad Valle del Bravo",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/a881587222-favicon-uvb.png",
+    "bodyClass": "wp-singular page-template-default page page-id-60 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-6 elementor-page elementor-page-60",
+    "reynosa": false,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-00f4928763e6.css"
+      },
+      {
+        "href": "/official-assets/e7784183c4-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/34ae55a767-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/80a69b8f55-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6966cf9289-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-99ecf6ae07a1.css"
+      },
+      {
+        "href": "/official-assets/daef5f4188-post-6.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26ff3b363b-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/912222eafb-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/23aaf0e312-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/055f59ab35-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/82181972b8-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/94dc85c829-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cb72aa0ddf-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/546dfc7037-post-60.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1d4c992197-base-desktop.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0a4103a7bb-base-mobile.css",
+        "media": "(max-width:666px)"
+      },
+      {
+        "href": "/official-assets/ce66060a0c-post-33.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e254c4c6e7-post-41.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7e438bc3665c.css"
+      },
+      {
+        "href": "/official-assets/inline-12604024cceb.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-6387fff70c12.css"
+      },
+      {
+        "href": "/official-assets/inline-4550e5e505da.css"
+      },
+      {
+        "href": "/official-assets/db246b11a8-pdf-smart-viewer.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/uncategorized/hello-world/": {
+    "view": "uncategorized__hello-world",
+    "title": "Hello world! – UVB Universidad Valle del Bravo",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/a881587222-favicon-uvb.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-1 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-kit-6",
+    "reynosa": false,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/a92c622e4f-style.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-00f4928763e6.css"
+      },
+      {
+        "href": "/official-assets/e7784183c4-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/34ae55a767-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/80a69b8f55-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6966cf9289-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-99ecf6ae07a1.css"
+      },
+      {
+        "href": "/official-assets/daef5f4188-post-6.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/26ff3b363b-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/912222eafb-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/23aaf0e312-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/055f59ab35-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/82181972b8-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1d4c992197-base-desktop.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0a4103a7bb-base-mobile.css",
+        "media": "(max-width:666px)"
+      },
+      {
+        "href": "/official-assets/ce66060a0c-post-33.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e254c4c6e7-post-41.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7e438bc3665c.css"
+      },
+      {
+        "href": "/official-assets/inline-12604024cceb.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-6387fff70c12.css"
+      },
+      {
+        "href": "/official-assets/inline-4550e5e505da.css"
+      },
+      {
+        "href": "/official-assets/db246b11a8-pdf-smart-viewer.css",
+        "media": "all"
+      }
+    ]
+  }
+}

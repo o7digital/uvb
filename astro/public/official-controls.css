@@ -1,0 +1,36 @@
+[hidden] { display: none !important; }
+
+.elementor-nav-menu--main .menu-item-has-children { position: relative; }
+.elementor-nav-menu--main .sub-menu {
+  position: absolute;
+  z-index: 20;
+  top: 100%;
+  left: 0;
+  min-width: 12rem;
+}
+.elementor-nav-menu--main .sub-menu .sub-menu { top: 0; left: 100%; }
+.elementor-nav-menu--main .menu-item-has-children:hover > .sub-menu,
+.elementor-nav-menu--main .menu-item-has-children:focus-within > .sub-menu {
+  display: block;
+}
+.elementor-nav-menu--dropdown .sub-menu.expanded { display: block; }
+
+.uvb-form-status {
+  margin: .75em 0 0;
+  width: 100%;
+}
+.jet-toggle__content[data-uvb-accordion] { display: block; opacity: 1; visibility: visible; }
+.uvb-carousel .swiper-wrapper {
+  width: auto;
+  overflow: auto hidden;
+  gap: var(--uvb-slide-gap, 15px);
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+}
+.uvb-carousel .swiper-slide {
+  flex: 0 0 calc((100% - var(--uvb-slide-gap, 15px)) / 2);
+  scroll-snap-align: start;
+}
+@media (max-width: 767px) {
+  .uvb-carousel .swiper-slide { flex-basis: 100%; }
+}

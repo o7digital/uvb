@@ -1,0 +1,24 @@
+@font-face {
+  font-family: 'Montserrat Bold Stroke';
+  src: url("/official-assets/b2919d888d-Montserrat-Bold-stroke.ttf") format('truetype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+.stroke-txt h1, .stroke-txt h2 {
+  font-family: 'Montserrat Bold Stroke', sans-serif !important;
+}
+
+.campus-footer li.elementor-icon-list-item.elementor-inline-item a{
+			flex-direction: row-reverse;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 5px;
+	}
+	.elementor-41 .elementor-element.elementor-element-65f2a48 .elementor-icon-list-icon svg{
+		width:9px;
+	}
+	span.elementor-button-icon svg{
+		width:9px;
+	}

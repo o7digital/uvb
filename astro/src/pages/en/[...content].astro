@@ -1,0 +1,221 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import ContentSections from '../../components/ContentSections.astro';
+import InfoRequest from '../../components/InfoRequest.astro';
+import CampusAccess from '../../components/CampusAccess.astro';
+import NewsCards from '../../components/NewsCards.astro';
+import ProgramCards from '../../components/ProgramCards.astro';
+import ProgramPage from '../../components/ProgramPage.astro';
+import content from '../../data/institutional.json';
+import earlierCatalogue from '../../data/earlier-catalogue.json';
+import {
+  admissionsEmail, earlierPrograms, localizedPath, news, programEntries, reynosaPhone, type ContentBlock, type Language,
+} from '../../lib/site';
+
+export function getStaticPaths() {
+  const pages = [
+    ['aviso-de-privacidad', 'Aviso de privacidad', 'Privacy Notice'],
+    ['exalumnos', 'Exalumnos UVB', 'UVB Alumni'],
+    ['gracias', 'Gracias', 'Thank you'],
+    ['smartpay', 'UVB Smart Pay', 'UVB Smart Pay'],
+    ['reglamento-bachillerato', 'Reglamento escolar bachillerato', 'High School Regulations'],
+    ['reglamento-ts', 'Reglamento general de estudiantes de tipo superior', 'Higher Education Regulations'],
+    ['reynosa/acerca-de-nosotros', 'Acerca de nosotros', 'About UVB'],
+    ['reynosa/admisiones', 'Admisiones', 'Admissions'],
+    ['reynosa/becas', 'Becas', 'Scholarships'],
+    ['reynosa/contacto', 'Contacto', 'Contact'],
+    ['reynosa/educacion-continua', 'Educación continua', 'Continuing Education'],
+    ['reynosa/licenciaturas', 'Licenciaturas', 'Undergraduate Programs'],
+    ['reynosa/login', 'Biblioteca', 'Library'],
+    ['reynosa/noticias', 'Noticias y eventos', 'News and Events'],
+    ['reynosa/oferta-educativa', 'Oferta educativa', 'Academic Programs'],
+  ].map(([route, es, en]) => ({ route, es, en, type: 'page', slug: route.split('/').at(-1)! }));
+  const programs = programEntries.map(([slug, program]) => ({
+    route: `reynosa/oferta-educativa/${slug}`, es: program.title, en: program.title, type: 'program', slug,
+  }));
+  const articles = news.map(([slug, article]) => ({
+    route: `reynosa/${slug}`, es: article.title, en: article.title, type: 'article', slug,
+  }));
+
+  const current = [...pages, ...programs, ...articles].map(page => ({
+    params: { content: page.route },
+    props: { path: `/${page.route}/`, type: page.type, title: page.en, slug: page.slug, lang: 'en' },
+  }));
+  const earlier = Object.entries(earlierPrograms).flatMap(([slug, { en }]) => {
+    if (!en) return [];
+    const route = `reynosa/ofertaeducativa/${slug}`;
+    return [{
+      params: { content: route },
+      props: { path: `/${route}/`, type: 'earlier-program', title: en.title, slug, lang: 'en' },
+    }];
+  });
+
+  return [
+    ...current,
+    ...earlier,
+    {
+      params: { content: 'reynosa/acerca-de-la-uvb' },
+      props: { path: '/reynosa/acerca-de-la-uvb/', type: 'page', title: 'About UVB', slug: 'acerca-de-la-uvb', lang: 'en' },
+    },
+  ];
+}
+
+const { path, type, title, slug, lang } = Astro.props as {
+  path: string; type: string; title: string; slug: string; lang: Language;
+};
+const en = lang === 'en';
+const local = (href: string) => localizedPath(href, lang);
+const article = news.find(([key]) => key === slug)?.[1];
+const about = content.history.slice(1) as ContentBlock[][];
+const earlierAbout = earlierCatalogue.about as ContentBlock[][];
+const privacy = [content.privacy[0].slice(1)] as ContentBlock[][];
+const smartpay = content.smartpay as ContentBlock[][];
+const admissionSteps = en
+  ? [
+    { title: 'Registration', description: 'Complete your applicant profile when you arrive at the campus.' },
+    { title: 'Information', description: 'Admissions explains your high school or undergraduate program.' },
+    { title: 'Tour', description: 'Visit the campus facilities.' },
+    { title: 'Tuition and scholarships', description: 'Use the calculator to estimate tuition and scholarship support.' },
+    { title: 'Enrollment', description: 'Complete enrollment and payment.' },
+  ]
+  : content.admissionSteps;
+const programGroups = [
+  { id: 'preparatoria', title: en ? 'High School' : 'Preparatoria' },
+  { id: 'licenciaturas', title: en ? 'Undergraduate Programs' : 'Licenciaturas' },
+  { id: 'posgrados', title: en ? 'Postgraduate Studies' : 'Posgrados' },
+];
+const heroImage = slug === 'becas' ? content.images.scholarships
+  : slug === 'exalumnos' ? content.images.alumni
+    : path.startsWith('/reynosa/') ? content.images.campus : undefined;
+const maps = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Universidad Valle del Bravo Reynosa, Laredo 1107, Reynosa');
+---
+
+{type === 'program' || type === 'earlier-program' ? (
+  <ProgramPage {lang} {path} {slug} earlierProgram={type === 'earlier-program' ? earlierPrograms[slug]?.[lang] : undefined} />
+) : (
+  <SiteLayout {lang} {path} {title} image={article?.image ?? heroImage} description={article?.excerpt ?? undefined}>
+    {article ? (
+      <>
+        <div class="hero" lang="es">
+          {article.image && <img src={article.image} alt="" fetchpriority="high" />}
+          <div class="shell"><p class="eyebrow"><time datetime={article.dateTime}>{article.date}</time></p><h1>{title}</h1></div>
+        </div>
+        <article class="section measure" lang="es">
+          <div class="prose" set:html={article.content}></div>
+          <div class="actions"><a class="button button--outline" href={local('/reynosa/noticias/')}>{en ? 'Back to the news' : 'Regresar a noticias'}</a></div>
+        </article>
+      </>
+    ) : (
+      <>
+        <div class:list={['page-hero', { hero: heroImage }]}>
+          {heroImage && <img src={heroImage} alt="" fetchpriority="high" />}
+          <div class="shell"><h1>{title}</h1></div>
+        </div>
+        {slug === 'acerca-de-nosotros' && <ContentSections {lang} sections={about} />}
+        {slug === 'acerca-de-la-uvb' && <ContentSections {lang} sections={earlierAbout} contentLanguage={lang} />}
+        {slug === 'aviso-de-privacidad' && <ContentSections {lang} sections={privacy} />}
+        {slug === 'smartpay' && <ContentSections {lang} sections={smartpay} />}
+        {slug === 'exalumnos' && (
+          <section class="section">
+            <div class="shell">
+              <h2>{en ? 'Stay part of the UVB community' : '¡Sigue siendo parte de la comunidad UVB!'}</h2>
+              <p>{en ? 'Get news, special offers and alumni events.' : 'Recibe noticias, promociones exclusivas y eventos especiales para exalumnos.'}</p>
+              <div class="grid items" lang="es">
+                {content.alumniFeatures.map(feature => <div class="card"><h3>{feature.title}</h3><p>{feature.description}</p></div>)}
+              </div>
+              <CampusAccess {lang} service="alumni" />
+            </div>
+          </section>
+        )}
+        {slug === 'gracias' && (
+          <section class="section measure">
+            <p>{en ? 'Thank you for visiting Valle del Bravo University.' : 'Gracias por visitar la Universidad Valle del Bravo.'}</p>
+            <div class="actions"><a class="button" href={local('/')}>{en ? 'Back to the homepage' : 'Regresar al inicio'}</a></div>
+          </section>
+        )}
+        {slug === 'login' && (
+          <section class="section measure">
+            <h2>{en ? 'Student access' : 'Acceso a alumnos'}</h2>
+            <CampusAccess {lang} service="library" />
+          </section>
+        )}
+        {slug === 'reglamento-ts' && (
+          <section class="section measure">
+            <div class="actions"><a class="button" href={content.rules.higher}>{en ? 'Open regulations (PDF)' : 'Abrir reglamento (PDF)'}</a></div>
+          </section>
+        )}
+        {slug === 'reglamento-bachillerato' && (
+          <section class="section measure">
+            <p>{en ? 'Request the current high school regulations from Admissions.' : 'Solicita el reglamento vigente de bachillerato a Admisiones.'}</p>
+            <div class="actions"><a class="button" href={`mailto:${admissionsEmail}?subject=Reglamento%20de%20bachillerato`}>{en ? 'Email Admissions' : 'Escribir a Admisiones'}</a></div>
+          </section>
+        )}
+        {slug === 'noticias' && <section class="section shell"><NewsCards {lang} /></section>}
+        {slug === 'oferta-educativa' && programGroups.map(group => (
+          <section class="section section--tone" id={group.id}>
+            <div class="shell"><h2>{group.title}</h2><ProgramCards {lang} group={group.id} /></div>
+          </section>
+        ))}
+        {slug === 'oferta-educativa' && (
+          <section class="section shell">
+            <h2>{en ? 'Continuing Education' : 'Educación continua'}</h2>
+            <a class="button" href={local('/reynosa/educacion-continua/#certificaciones')}>{en ? 'Browse certifications' : 'Ver certificaciones'}</a>
+          </section>
+        )}
+        {slug === 'licenciaturas' && <section class="section shell"><ProgramCards {lang} group="licenciaturas" /></section>}
+        {slug === 'educacion-continua' && (
+          <>
+            <section class="section section--tone" id="posgrados">
+              <div class="shell"><h2>{en ? 'Postgraduate Studies' : 'Posgrados'}</h2><ProgramCards {lang} group="posgrados" /></div>
+            </section>
+            <section class="section shell" id="certificaciones">
+              <h2>{en ? 'Certifications' : 'Certificaciones'}</h2>
+              <div class="prose" lang="es" set:html={content.certificationsIntro}></div>
+              <div class="grid items">{content.certifications.map(name => <div class="card"><h3>{name}</h3></div>)}</div>
+              <div class="actions"><a class="button" href={`mailto:${admissionsEmail}?subject=Certificaciones%20UVB`}>{en ? 'Request certification information' : 'Solicitar información sobre certificaciones'}</a></div>
+            </section>
+          </>
+        )}
+        {slug === 'admisiones' && (
+          <section class="section shell">
+            <h2>{en ? 'Admission process' : 'Proceso de admisión'}</h2>
+            <ol class="steps">
+              {admissionSteps.map(({ title, description }) => <li class="card"><h3>{title}</h3><p>{description}</p></li>)}
+            </ol>
+          </section>
+        )}
+        {slug === 'becas' && (
+          <section class="section measure">
+            <p>{en ? 'We support talented students with a range of scholarships.' : content.scholarshipIntro}</p>
+            <h2>{en ? 'Scholarship regulations' : 'Reglamento de becas'}</h2>
+            <p>{en ? 'See the regulations to review application requirements.' : content.scholarshipRegulations}</p>
+            <div class="actions"><a class="button button--outline" href={local('/reynosa/acerca-de-nosotros/#normatividad')}>{en ? 'See regulations' : 'Ir a normatividad'}</a></div>
+          </section>
+        )}
+        {slug === 'contacto' && (
+          <section class="section shell">
+            <h2>{en ? 'Visit our campus' : 'Visita nuestro campus'}</h2>
+            <div class="grid">
+              <div class="card"><h3>{en ? 'Location' : 'Ubicación'}</h3><p>Laredo 1107, Col. La Laguna<br />Reynosa, Tamaulipas, C.P. 88760</p><a href={maps}>{en ? 'Open in Google Maps' : 'Ver en Google Maps'}</a></div>
+              <div class="card"><h3>{en ? 'Admissions' : 'Admisiones'}</h3><a href={`tel:${reynosaPhone}`}>(899) 293 0090</a><a href={`mailto:${admissionsEmail}`}>{admissionsEmail}</a></div>
+            </div>
+          </section>
+        )}
+        {['admisiones', 'becas', 'contacto'].includes(slug) && <InfoRequest {lang} />}
+      </>
+    )}
+  </SiteLayout>
+)}
+
+<style>
+  .page-hero { background-color: var(--deep); color: white; }
+  .page-hero .shell { padding-block: clamp(2rem, 5vw, 4rem); }
+  .page-hero h1 { margin: 0; }
+  .page-hero.hero { min-height: clamp(245px, 34vw, 355px); }
+  .hero h1 { max-width: 23ch; }
+  .items { margin-top: 1.35rem; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.7rem; padding-left: 1.5rem; }
+  .steps li { display: list-item; }
+  .steps li::marker { color: var(--green); font-weight: 800; }
+  .steps h3 { margin-bottom: .55rem; }
+</style>

@@ -1,0 +1,16 @@
+.jfb-user-info,
+		.jfb-user-info input {
+			position: absolute !important;
+			top: 0 !important;
+			left: 0 !important;
+			width: 1px !important;
+			height: 1px !important;
+			overflow: hidden !important;
+			clip-path: inset(50%) !important;
+			white-space: nowrap !important;
+			user-select: none !important;
+			-webkit-user-select: none !important;
+			pointer-events: none !important;
+		}
+
+/*# sourceURL=jet-form-builder-honeypot-inline-css */

@@ -1,0 +1,37 @@
+.elementor-kit-6{--e-global-color-primary:#005427;--e-global-color-secondary:#FFFFFF;--e-global-color-text:#171717;--e-global-color-accent:#006C32;--e-global-color-862ecaa:#F2F2F2;--e-global-color-ded910a:#006C32;--e-global-color-29fc27c:#78B652;--e-global-color-3964bc1:#AACA4A;--e-global-color-6aca7a5:#EBFFCE;--e-global-color-4a038fb:#F6F6F6;--e-global-color-4cb2c28:#D7D7D7;--e-global-color-21dce60:#979797;--e-global-typography-primary-font-family:"Montserrat";--e-global-typography-primary-font-size:40px;--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Montserrat";--e-global-typography-secondary-font-size:40px;--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Montserrat";--e-global-typography-text-font-size:18px;--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Montserrat";--e-global-typography-accent-font-size:16px;--e-global-typography-accent-font-weight:500;--e-global-typography-7e986a0-font-family:"Montserrat";--e-global-typography-7e986a0-font-size:200px;--e-global-typography-7e986a0-font-weight:700;--e-global-typography-7d65389-font-family:"Montserrat";--e-global-typography-7d65389-font-size:100px;--e-global-typography-7d65389-font-weight:700;--e-global-typography-46ecd2a-font-family:"Montserrat";--e-global-typography-46ecd2a-font-size:80px;--e-global-typography-46ecd2a-font-weight:700;--e-global-typography-61e232f-font-family:"Montserrat";--e-global-typography-61e232f-font-size:60px;--e-global-typography-61e232f-font-weight:700;--e-global-typography-83d9f31-font-family:"Montserrat";--e-global-typography-83d9f31-font-size:32px;--e-global-typography-83d9f31-font-weight:700;--e-global-typography-1cd5580-font-family:"Montserrat";--e-global-typography-1cd5580-font-size:32px;--e-global-typography-1cd5580-font-weight:500;--e-global-typography-d84e1f4-font-family:"Montserrat";--e-global-typography-d84e1f4-font-size:24px;--e-global-typography-d84e1f4-font-weight:700;--e-global-typography-00d28d0-font-family:"Montserrat";--e-global-typography-00d28d0-font-size:24px;--e-global-typography-00d28d0-font-weight:400;--e-global-typography-90464d0-font-family:"Montserrat";--e-global-typography-90464d0-font-size:18px;--e-global-typography-90464d0-font-weight:700;--e-global-typography-2a62b33-font-family:"Montserrat";--e-global-typography-2a62b33-font-size:14px;--e-global-typography-2a62b33-font-weight:400;color:var( --e-global-color-text );}.elementor-kit-6 e-page-transition{background-color:#FFBC7D;}.elementor-kit-6 a{color:var( --e-global-color-secondary );}.elementor-kit-6 h1{color:var( --e-global-color-primary );}.elementor-kit-6 h2{color:var( --e-global-color-primary );}.elementor-kit-6 h3{color:var( --e-global-color-primary );}.elementor-kit-6 h4{color:var( --e-global-color-primary );}.elementor-kit-6 h5{color:var( --e-global-color-primary );}.elementor-kit-6 h6{color:var( --e-global-color-primary );}.elementor-kit-6 button,.elementor-kit-6 input[type="button"],.elementor-kit-6 input[type="submit"],.elementor-kit-6 .elementor-button{border-radius:100px 100px 100px 100px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;}.elementor-widget:not(:last-child){--kit-widget-spacing:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}.site-header .site-branding{flex-direction:column;align-items:stretch;}.site-header{padding-inline-end:0px;padding-inline-start:0px;}.site-footer .site-branding{flex-direction:column;align-items:stretch;}@media(max-width:1366px){.elementor-kit-6{--e-global-typography-7e986a0-font-size:180px;--e-global-typography-7d65389-font-size:90px;--e-global-typography-46ecd2a-font-size:70px;--e-global-typography-61e232f-font-size:55px;}}@media(max-width:1200px){.elementor-kit-6{--e-global-typography-7e986a0-font-size:140px;--e-global-typography-7d65389-font-size:80px;--e-global-typography-46ecd2a-font-size:65px;--e-global-typography-61e232f-font-size:50px;}}@media(max-width:991px){.elementor-kit-6{--e-global-typography-primary-font-size:36px;--e-global-typography-secondary-font-size:36px;--e-global-typography-7e986a0-font-size:100px;--e-global-typography-7d65389-font-size:50px;--e-global-typography-46ecd2a-font-size:45px;--e-global-typography-61e232f-font-size:40px;--e-global-typography-83d9f31-font-size:28px;--e-global-typography-1cd5580-font-size:28px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:800px){.elementor-kit-6{--e-global-typography-primary-font-size:32px;--e-global-typography-secondary-font-size:32px;--e-global-typography-text-font-size:16px;--e-global-typography-accent-font-size:14px;--e-global-typography-7e986a0-font-size:80px;--e-global-typography-7d65389-font-size:45px;--e-global-typography-46ecd2a-font-size:40px;--e-global-typography-61e232f-font-size:38px;--e-global-typography-d84e1f4-font-size:22px;--e-global-typography-00d28d0-font-size:22px;--e-global-typography-90464d0-font-size:16px;}}@media(max-width:666px){.elementor-kit-6{--e-global-typography-7e986a0-font-size:60px;--e-global-typography-7d65389-font-size:40px;--e-global-typography-46ecd2a-font-size:36px;--e-global-typography-61e232f-font-size:34px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Montserrat';
+	font-style: normal;
+	font-weight: 400;
+	font-display: auto;
+	src: url("/official-assets/1eec6447de-Montserrat-Regular.ttf") format('truetype');
+}
+@font-face {
+	font-family: 'Montserrat';
+	font-style: normal;
+	font-weight: 500;
+	font-display: auto;
+	src: url("/official-assets/b113638727-Montserrat-Medium.ttf") format('truetype');
+}
+@font-face {
+	font-family: 'Montserrat';
+	font-style: normal;
+	font-weight: 600;
+	font-display: auto;
+	src: url("/official-assets/4b265a9989-Montserrat-SemiBold.ttf") format('truetype');
+}
+@font-face {
+	font-family: 'Montserrat';
+	font-style: normal;
+	font-weight: 700;
+	font-display: auto;
+	src: url("/official-assets/c20402c9ef-Montserrat-Bold.ttf") format('truetype');
+}
+@font-face {
+	font-family: 'Montserrat';
+	font-style: normal;
+	font-weight: 700;
+	font-display: auto;
+	src: url("/official-assets/b2919d888d-Montserrat-Bold-stroke.ttf") format('truetype');
+}
+/* End Custom Fonts CSS */

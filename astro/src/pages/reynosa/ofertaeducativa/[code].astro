@@ -1,0 +1,15 @@
+---
+import ProgramPage from '../../../components/ProgramPage.astro';
+import { earlierPrograms } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return Object.entries(earlierPrograms).flatMap(([code, { es }]) => es ? [{
+    params: { code },
+    props: { slug: code, path: `/reynosa/ofertaeducativa/${code}/`, earlierProgram: es },
+  }] : []);
+}
+
+const { slug, path, earlierProgram } = Astro.props;
+---
+
+<ProgramPage lang="es" {path} {slug} {earlierProgram} />

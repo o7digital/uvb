@@ -1,0 +1,8 @@
+.elementor-33 .elementor-element.elementor-element-28f0fcb:not(.elementor-motion-effects-element-type-background), .elementor-33 .elementor-element.elementor-element-28f0fcb > .elementor-motion-effects-container > .elementor-motion-effects-layer{
+	background:transparent !important;
+	}
+	header{
+		position: absolute;
+    z-index: 100;
+    width: 100%;
+	}

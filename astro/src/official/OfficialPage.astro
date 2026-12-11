@@ -1,0 +1,51 @@
+---
+import InstitutionalHeader from './InstitutionalHeader.astro';
+import InstitutionalFooter from './InstitutionalFooter.astro';
+import ReynosaHeader from './ReynosaHeader.astro';
+import ReynosaFooter from './ReynosaFooter.astro';
+import metadata from './pages.json';
+import { productionOrigin } from '../lib/site';
+
+interface OfficialMetadata {
+  view: string;
+  title: string;
+  description: string;
+  image: string;
+  favicon: string;
+  bodyClass: string;
+  reynosa: boolean;
+  styles: Array<{ href: string; media?: string }>;
+}
+
+const views = import.meta.glob<typeof InstitutionalHeader>('./pages/*.astro', { eager: true, import: 'default' });
+const { path } = Astro.props as { path: string };
+const page = (metadata as Record<string, OfficialMetadata>)[path];
+const Content = views[`./pages/${page.view}.astro`];
+
+if (!Content) throw new Error(`Missing official UVB page: ${path}`);
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{page.title}</title>
+    {page.description && <meta name="description" content={page.description} />}
+    <link rel="canonical" href={productionOrigin + path} />
+    <link rel="icon" href={page.favicon} />
+    <meta property="og:title" content={page.title} />
+    {page.image && <meta property="og:image" content={productionOrigin + page.image} />}
+    {page.styles.map(({ href, media }) => <link rel="stylesheet" {href} {media} />)}
+    <link rel="stylesheet" href="/official-controls.css" />
+  </head>
+  <body class={page.bodyClass}>
+    <a class="skip-link screen-reader-text" href="#content">Ir al contenido</a>
+    {page.reynosa ? <ReynosaHeader /> : <InstitutionalHeader />}
+    <Content />
+    {page.reynosa ? <ReynosaFooter /> : <InstitutionalFooter />}
+    <script>
+      import './controls';
+    </script>
+  </body>
+</html>
