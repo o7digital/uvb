@@ -1,0 +1,1461 @@
+{
+  "programs": {
+    "iis": {
+      "en": {
+        "title": "Ing. Industrial y de Sistemas",
+        "fullTitle": "IIS – Industrial and Systems Engineering",
+        "group": "licenciaturas",
+        "image": "/uvb/ingenieria-industrial-y-de-sistemas.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong>CAMPUS REYNOSA</strong></p>\n<p>Si te gusta planificar actividades, mantener el orden en tu entorno y tomar decisiones basadas en probabilidades y estadísticas, la <strong>B.A. in Industrial and Systems Engineering</strong> de la Valle del Bravo University es para ti. Este programa te capacita en la optimización de procesos, asignación eficiente de recursos y mejora continua en entornos industriales. Desarrollarás habilidades en análisis, diseño y gestión de sistemas productivos y operativos, integrando tecnología y estrategias avanzadas para adaptarte rápidamente a los cambios y mejorar la eficiencia organizacional.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Semestral / Quarterly"
+          },
+          {
+            "label": "DURATION",
+            "value": "9 terms"
+          },
+          {
+            "label": "INICIO DE CURSOS SEMESTRAL",
+            "value": "Febrero / Agosto"
+          },
+          {
+            "label": "QUARTER START DATES",
+            "value": "January / May / September"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>Empresas industriales, comerciales o de servicio</li>\n<li>Consultoría</li>\n<li>Quality</li>\n<li>Emprendimiento propio</li>\n<li>Logistics</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "",
+            "html": "",
+            "details": [
+              {
+                "title": "¿Qué puedes esperar en esta carrera?",
+                "html": "<p><strong>Aquí aprenderás a:</strong></p>\n<ul>\n<li>Diseñar procesos eficaces y eficientes mediante análisis con el propósito de incrementar la productividad y la optimización de recursos.</li>\n<li>Diseñar espacios de trabajo óptimos con características que permitan cuidar la integridad física de los trabajadores aplicando criterios de seguridad e higiene.</li>\n<li>Implementar y aplica normas y estándares internacionales con enfoque en la calidad en todas las áreas de una empresa.</li>\n<li>Tomar decisiones con base en el análisis de datos e investigaciones de operaciones e identificar áreas de oportunidad.</li>\n<li>Liderar, de manera proactiva y responsable, proyectos productivos.</li>\n<li>Identificar y resolver problemas aplicando las ciencias exactas y los principios de la ingeniería.</li>\n</ul>"
+              }
+            ]
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "CONOCIMIENTOS",
+                "html": "<ul>\n<li>Evaluación y administración de proyectos</li>\n<li>Seguridad industrial</li>\n<li>Procesos de manufactura</li>\n<li>Metodologías de optimización</li>\n<li>Normas y estándares internacionales</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Análisis de datos</li>\n<li>Control de calidad</li>\n<li>Mejora de procesos</li>\n<li>Critical Thinking</li>\n<li>Optimización de recursos</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Liderazgo y disciplina</li>\n<li>Responsabilidad</li>\n<li>Ethics in Practice</li>\n<li>Trabajo en equipo</li>\n<li>Problem solving</li>\n<li>Respeto a la cultura y la diversidad</li>\n<li>Responsable con el medio ambiente</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>Learning Strategies and Digital Skills</li>\n<li>Física</li>\n<li>Algebra</li>\n<li>Estadística Inferencial</li>\n<li>Metrología</li>\n<li>General English I</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Empathy for Problem Solving</li>\n<li>Química</li>\n<li>Cálculo</li>\n<li>Relaciones Industriales</li>\n<li>Estadística Descriptiva</li>\n<li>General English II</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Dibujo y Diseño Asistido por Computadora</li>\n<li>Calculo Vectorial</li>\n<li>Labor Law</li>\n<li>Enfoque Sistémico</li>\n<li>General English III</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Métodos Numéricos</li>\n<li>Ecuaciones Diferenciales y Series</li>\n<li>Cadena de Suministro</li>\n<li>Estudio del Trabajo</li>\n<li>General English IV</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Design for Sharing</li>\n<li>Accounting and Finance for Engineering</li>\n<li>Administración de Operaciones</li>\n<li>Distribución de Planta</li>\n<li>Quality Management</li>\n<li>General English V</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Methodological Foundations of Research</li>\n<li>Teoría de Decisiones</li>\n<li>Análisis de Datos</li>\n<li>Control de Quality</li>\n<li>Optimización de Procesos</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Control de la Actividad de Producción</li>\n<li>Service Engineering</li>\n<li>Administración de Materiales</li>\n<li>Advanced Quality Engineering</li>\n<li>Procesos de Manufactura</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>International Work Culture</li>\n<li>Graduation Readiness Workshop</li>\n<li>Ergonomía y Seguridad Industrial</li>\n<li>Modelación y Simulación de Sistemas</li>\n<li>Administración y Evaluación de Proyectos</li>\n<li>Investigación de Operaciones</li>\n</ul>"
+          },
+          {
+            "label": "Term 9",
+            "html": "<ul>\n<li>Graduation Readiness Workshop II</li>\n<li>Professional Internships</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "imec": {
+      "en": {
+        "title": "B.A. in Mechatronics Engineering",
+        "fullTitle": "IMEC – B.A. in Mechatronics Engineering",
+        "group": "licenciaturas",
+        "image": "/uvb/edificio-reynosa.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong> CAMPUS REYNOSA</strong></p>\n<p>The B.A. in <strong>Mechatronics Engineering</strong> en la UVB forma expertos en combinar habilidades de mecánica, electrónica y automatización. Aprenderás a diseñar y desarrollar sistemas inteligentes como robots, sistemas de control automatizados y simulaciones. Este programa te preparará para implementar soluciones tecnológicas avanzadas en diversas industrias, optimizando procesos y creando innovaciones en diseño mecánico. Con un enfoque práctico y teórico, estarás listo para enfrentar los desafíos de la ingeniería moderna y contribuir significativamente al avance tecnológico.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Semestral / Quarterly"
+          },
+          {
+            "label": "DURATION",
+            "value": "9 terms"
+          },
+          {
+            "label": "INICIO DE CURSOS SEMESTRAL",
+            "value": "Febrero / Agosto"
+          },
+          {
+            "label": "QUARTER START DATES",
+            "value": "January / May / September"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>El sector industrial, en especial en la manufactura electrónica, automotriz y aeronáutica</li>\n<li>Empresas como: General Motors, ICA, Urbi, Festo, Siemens, etc.</li>\n<li>Laboratorios de pruebas</li>\n<li>Centros de investigación y desarrollo tecnológico</li>\n<li>Organismos de normatividad</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "CONOCIMIENTOS",
+                "html": "<ul>\n<li>Ciencias básicas y exactas</li>\n<li>Informática</li>\n<li>Temas de actualidad en ciencia y tecnología</li>\n<li>Inglés básico</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Logical-mathematical reasoning</li>\n<li>Uso de tecnologías y herramientas</li>\n<li>Problem solving desde los principios del método científico</li>\n<li>Destreza manual para resolver problemas</li>\n<li>Organization de materiales</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Adaptabilidad y apertura al cambio</li>\n<li>Interesado en los avances de la ciencia y tecnología</li>\n<li>Respetuoso de las normas y leyes</li>\n<li>Comprometido con la preservación del medio ambiente</li>\n<li>Sensible a los problemas socio-culturales</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>Learning Strategies and Digital Skills</li>\n<li>Álgebra</li>\n<li>Física</li>\n<li>Química</li>\n<li>Foundations of Data Science</li>\n<li>General English I</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Empathy for Problem Solving</li>\n<li>Cálculo</li>\n<li>Estadística Descriptiva</li>\n<li>Lógica y Programación Estructurada</li>\n<li>Estática y Dinámica</li>\n<li>General English II</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Cálculo Vectorial</li>\n<li>Electricidad y Magnetismo</li>\n<li>Dibujo y Diseño Asistido por Computadora</li>\n<li>Programación Avanzada</li>\n<li>General English III</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Ecuaciones Diferenciales y Series</li>\n<li>Métodos Numéricos</li>\n<li>Technology de Materiales</li>\n<li>Análisis y Diseño de Circuitos Eléctricos</li>\n<li>General English IV</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Design for Sharing</li>\n<li>Control Numérico por Computadora</li>\n<li>Sistemas de Lógica Combinatoria y Secuencial</li>\n<li>Electrónica</li>\n<li>Advanced Mathematics</li>\n<li>General English V</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Methodological Foundations of Research</li>\n<li>Equipos Hidráulicos y Neumáticos</li>\n<li>Electrónica Avanzada</li>\n<li>Quality Management</li>\n<li>Control Analógico</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Robótica</li>\n<li>Sensores e Instrumentación</li>\n<li>Controladores Industriales</li>\n<li>Electrical Engineering</li>\n<li>Control Digital</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>International Work Culture</li>\n<li>Graduation Readiness Workshop I</li>\n<li>Redes Industriales</li>\n<li>Automatización de Procesos</li>\n<li>Administración y Evaluación de Proyectos</li>\n<li>Procesamiento Digital de Imágenes y Visión por Computadora</li>\n</ul>"
+          },
+          {
+            "label": "Term 9",
+            "html": "<ul>\n<li>Graduation Readiness Workshop II</li>\n<li>Professional Internships</li>\n</ul>"
+          }
+        ]
+      },
+      "es": {
+        "title": "Lic. en Ingeniería en Mecatrónica",
+        "fullTitle": "IMEC – Licenciatura en Ingeniería Mecatrónica",
+        "group": "licenciaturas",
+        "image": "/uvb/edificio-reynosa.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong> CAMPUS REYNOSA</strong></p>\n<p>La Licenciatura en <strong>Ingeniería Mecatrónica</strong> en la UVB forma expertos en combinar habilidades de mecánica, electrónica y automatización. Aprenderás a diseñar y desarrollar sistemas inteligentes como robots, sistemas de control automatizados y simulaciones. Este programa te preparará para implementar soluciones tecnológicas avanzadas en diversas industrias, optimizando procesos y creando innovaciones en diseño mecánico. Con un enfoque práctico y teórico, estarás listo para enfrentar los desafíos de la ingeniería moderna y contribuir significativamente al avance tecnológico.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "MODALIDAD",
+            "value": "Semestral / Cuatrimestral"
+          },
+          {
+            "label": "DURACIÓN",
+            "value": "9 ciclos"
+          },
+          {
+            "label": "INICIO DE CURSOS SEMESTRAL",
+            "value": "Febrero / Agosto"
+          },
+          {
+            "label": "INICIO DE CURSOS CUATRIMESTRAL",
+            "value": "Enero / Mayo / Septiembre"
+          }
+        ],
+        "details": [
+          {
+            "title": "Campo Laboral",
+            "html": "<ul>\n<li>El sector industrial, en especial en la manufactura electrónica, automotriz y aeronáutica</li>\n<li>Empresas como: General Motors, ICA, Urbi, Festo, Siemens, etc.</li>\n<li>Laboratorios de pruebas</li>\n<li>Centros de investigación y desarrollo tecnológico</li>\n<li>Organismos de normatividad</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Perfil de Egreso",
+            "html": "",
+            "details": [
+              {
+                "title": "CONOCIMIENTOS",
+                "html": "<ul>\n<li>Ciencias básicas y exactas</li>\n<li>Informática</li>\n<li>Temas de actualidad en ciencia y tecnología</li>\n<li>Inglés básico</li>\n</ul>"
+              },
+              {
+                "title": "HABILIDADES",
+                "html": "<ul>\n<li>Razonamiento lógico-matemático</li>\n<li>Uso de tecnologías y herramientas</li>\n<li>Resolución de problemas desde los principios del método científico</li>\n<li>Destreza manual para resolver problemas</li>\n<li>Organización de materiales</li>\n</ul>"
+              },
+              {
+                "title": "ACTITUDES",
+                "html": "<ul>\n<li>Adaptabilidad y apertura al cambio</li>\n<li>Interesado en los avances de la ciencia y tecnología</li>\n<li>Respetuoso de las normas y leyes</li>\n<li>Comprometido con la preservación del medio ambiente</li>\n<li>Sensible a los problemas socio-culturales</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Ciclo 1",
+            "html": "<ul>\n<li>Estrategias de Aprendizaje y Habilidades Digitales</li>\n<li>Álgebra</li>\n<li>Física</li>\n<li>Química</li>\n<li>Fundamentos de la Ciencia de Datos</li>\n<li>Inglés General I</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 2",
+            "html": "<ul>\n<li>Empatía para Resolver</li>\n<li>Cálculo</li>\n<li>Estadística Descriptiva</li>\n<li>Lógica y Programación Estructurada</li>\n<li>Estática y Dinámica</li>\n<li>Inglés General II</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 3",
+            "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Cálculo Vectorial</li>\n<li>Electricidad y Magnetismo</li>\n<li>Dibujo y Diseño Asistido por Computadora</li>\n<li>Programación Avanzada</li>\n<li>Inglés General III</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 4",
+            "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Ecuaciones Diferenciales y Series</li>\n<li>Métodos Numéricos</li>\n<li>Tecnología de Materiales</li>\n<li>Análisis y Diseño de Circuitos Eléctricos</li>\n<li>Inglés General IV</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 5",
+            "html": "<ul>\n<li>Diseñar para Compartir</li>\n<li>Control Numérico por Computadora</li>\n<li>Sistemas de Lógica Combinatoria y Secuencial</li>\n<li>Electrónica</li>\n<li>Matemáticas Avanzadas</li>\n<li>Inglés General V</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 6",
+            "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Bases Metodológicas de la Investigación</li>\n<li>Equipos Hidráulicos y Neumáticos</li>\n<li>Electrónica Avanzada</li>\n<li>Gestión de la Calidad</li>\n<li>Control Analógico</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 7",
+            "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Robótica</li>\n<li>Sensores e Instrumentación</li>\n<li>Controladores Industriales</li>\n<li>Ingeniería Eléctrica</li>\n<li>Control Digital</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 8",
+            "html": "<ul>\n<li>Cultura Internacional del Trabajo</li>\n<li>Taller de Fortalecimiento al Egreso I</li>\n<li>Redes Industriales</li>\n<li>Automatización de Procesos</li>\n<li>Administración y Evaluación de Proyectos</li>\n<li>Procesamiento Digital de Imágenes y Visión por Computadora</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 9",
+            "html": "<ul>\n<li>Taller de Fortalecimiento al Egreso II</li>\n<li>Prácticas Profesionales</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "lani": {
+      "en": {
+        "title": "B.A. in International Business Administration",
+        "fullTitle": "LANI – B.A. in International Business Administration",
+        "group": "licenciaturas",
+        "image": "/uvb/administracion-de-negocios-internacionales.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong> CAMPUS REYNOSA</strong></p>\n<p>La <strong>B.A. in International Business Administration</strong> at UVB trains professionals who are experts in global business management. It combines knowledge of economics, finance, marketing, and international trade to develop effective strategies in a globalized market. You will learn to identify business opportunities, manage international operations, and apply intercultural negotiation techniques. This program will prepare you to face the challenges of global trade and lead companies in international markets, driving growth and success.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Semestral / Quarterly"
+          },
+          {
+            "label": "DURATION",
+            "value": "9 terms"
+          },
+          {
+            "label": "INICIO DE CURSOS SEMESTRAL",
+            "value": "Febrero / Agosto"
+          },
+          {
+            "label": "QUARTER START DATES",
+            "value": "January / May / September"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>Import and export companies</li>\n<li>Agencias aduanales</li>\n<li>Dependencias de gobierno relacionadas con el comercio exterior</li>\n<li>E-commerce internacional</li>\n<li>International project consulting</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "CONOCIMIENTOS",
+                "html": "<ul>\n<li>International economics and finance</li>\n<li>Logistics and International Trade</li>\n<li>Export promotion</li>\n<li>Customs legislation</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Project evaluation</li>\n<li>Intercultural negotiation</li>\n<li>Financial market analysis</li>\n<li>Use of technologies applied to business</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Ethics in Practice</li>\n<li>Trabajo en equipo</li>\n<li>Problem solving</li>\n<li>Respeto a la cultura y la diversidad</li>\n<li>Responsable con el medio ambiente</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>Learning Strategies and Digital Skills</li>\n<li>Contemporary Administration</li>\n<li>Financial Accounting</li>\n<li>Negocios Internacionales</li>\n<li>Marketing</li>\n<li>General English I</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Empathy for Problem Solving</li>\n<li>Applied Mathematics</li>\n<li>Cost Accounting</li>\n<li>Marketing Internacional</li>\n<li>Technologies for Management</li>\n<li>General English II</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Probability and Statistics</li>\n<li>Managerial Accounting</li>\n<li>International Economics and Finance</li>\n<li>Microeconomics</li>\n<li>General English III</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Commercial Law</li>\n<li>Financial Mathematics</li>\n<li>Technologys Aplicadas a los Negocios Internacionales</li>\n<li>Macroeconomics</li>\n<li>General English IV</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Design for Sharing</li>\n<li>Quality Management en los Negocios</li>\n<li>Tools for International Management</li>\n<li>Customs Law</li>\n<li>Foundations of Data Science</li>\n<li>General English V</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Methodological Foundations of Research</li>\n<li>Logistics and International Trade</li>\n<li>Intercultural Negotiation</li>\n<li>Data Storytelling</li>\n<li>Financial Market Analysis</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>E-Commerce</li>\n<li>Empresas Trasnacionales</li>\n<li>International Trade Treaties</li>\n<li>Business Customs Operations</li>\n<li>Customs Legislation</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>International Work Culture</li>\n<li>International Business Seminar</li>\n<li>Graduation Readiness Workshop I</li>\n<li>Design and Evaluation of Internationalization Projects</li>\n<li>Export Promotion</li>\n<li>Plan de Negocios Internacional</li>\n</ul>"
+          },
+          {
+            "label": "Term 9",
+            "html": "<ul>\n<li>Graduation Readiness Workshop II</li>\n<li>Professional Internships</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "lcid": {
+      "en": {
+        "title": "Dental Surgery Program",
+        "fullTitle": "LCID – Dental Surgery Program",
+        "group": "licenciaturas",
+        "image": "/uvb/cirujano-dentista.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong> CAMPUS REYNOSA</strong></p>\n<p>If you are interested in one of the most important branches of health, the  <strong>Dental Surgery Program</strong> at Valle del Bravo University is the ideal option. You will learn, both theoretically and practically, the knowledge needed to diagnose and treat patients in the oral, head, and neck areas. At UVB, we have all the equipment necessary for your training, including laboratories, clinics, and proper instruments. This program will prepare you to work professionally in dental care, covering everything from prevention to advanced treatments and ensuring the health and well-being of your patients.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Semestral"
+          },
+          {
+            "label": "DURATION",
+            "value": "9 terms"
+          },
+          {
+            "label": "INICIO DE CURSOS",
+            "value": "Febrero / Agosto"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>Hospitales privados</li>\n<li>Public medical institutions</li>\n<li>Private dental clinics</li>\n<li>Hospitales militares</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "INTERESTS",
+                "html": "<ul>\n<li>Human and Professional Patient Care</li>\n<li>Ayudar y servir</li>\n<li>Challenges</li>\n<li>Diagnosticar enfermedades buco-dentales</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Trabajo en equipo constante</li>\n<li>Manejo de instrumentos</li>\n<li>Actuar con rapidez</li>\n<li>Analizar y diagnosticar enfermedades buco-dentales</li>\n<li>Ability to perform effective dental treatments</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Liderazgo y disciplina</li>\n<li>Empathy and respect for life</li>\n<li>Positive patient-care attitude</li>\n<li>Organization</li>\n<li>Medical ethical and moral awareness</li>\n<li>Respeto por la diversidad cultural</li>\n<li>Demonstrate critical thinking and interest in patient health care</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>General Morphology</li>\n<li>Microbiology and Immunology</li>\n<li>Biological Processes</li>\n<li>Introduction to Dental Practice</li>\n<li>Introduction to Dentistry</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>General Physiology</li>\n<li>Head and Neck Morphology</li>\n<li>Dental Morphophysiology</li>\n<li>Preventive Dentistry</li>\n<li>Materiales Dentales</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>General Pathology</li>\n<li>Pharmacology</li>\n<li>Foundations of Nutrition</li>\n<li>Introduction to Dental Operative Practice</li>\n<li>Radiology and Imaging</li>\n<li>Anestesia Bucodental</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Oral Pathology</li>\n<li>Medical Emergencies</li>\n<li>Semiology and Diagnosis</li>\n<li>Dental Operative Processes</li>\n<li>Surgical Techniques</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Endodoncia</li>\n<li>Periodoncia</li>\n<li>Prosthodontics</li>\n<li>Restorative Dentistry</li>\n<li>Occlusion</li>\n<li>Public Health in Dentistry</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Endodontics Clinic</li>\n<li>Periodontics Clinic</li>\n<li>Prosthodontics Clinic</li>\n<li>Restorative, Esthetic, and Comprehensive Dentistry</li>\n<li>Research Methodology</li>\n<li>Bioethics and Professionalism</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Comprehensive Clinic I</li>\n<li>Pediatric Dentistry</li>\n<li>Prostodoncia Total</li>\n<li>Exodoncia</li>\n<li>Liderazgo</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>Comprehensive Clinic II</li>\n<li>Pediatric Dentistry Clinic</li>\n<li>Geriatric Dentistry</li>\n<li>Oral and Maxillofacial Surgery</li>\n<li>Ortodoncia</li>\n</ul>"
+          },
+          {
+            "label": "Term 9",
+            "html": "<ul>\n<li>Comprehensive Clinic III</li>\n<li>Legal and Forensic Dentistry</li>\n<li>Implantology</li>\n<li>Clinical Case Seminar</li>\n<li>Graduation Readiness Seminar</li>\n<li>Entrepreneurial Development en Ciencias de la Salud</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "lcli": {
+      "en": {
+        "title": "B.A. in International Trade and Logistics",
+        "fullTitle": "LCLI – B.A. in International Trade and Logistics",
+        "group": "licenciaturas",
+        "image": "/uvb/comercio-y-logistica-internacional.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong> CAMPUS REYNOSA</strong></p>\n<p>La <strong>B.A. in International Trade and Logistics</strong> at UVB is a program designed to prepare professionals with a strong foundation in essential theoretical and practical knowledge for the world of global trade. This degree will prepare you to analyze and interpret the dynamics of new international markets, manage currencies efficiently, and understand critical tariff issues. In addition, you will acquire key skills to identify foreign investment opportunities and develop effective trade strategies. The program also focuses on international logistics, teaching you to optimize supply chains and manage foreign trade operations.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Semestral / Quarterly"
+          },
+          {
+            "label": "DURATION",
+            "value": "9 terms"
+          },
+          {
+            "label": "INICIO DE CURSOS SEMESTRAL",
+            "value": "Febrero / Agosto"
+          },
+          {
+            "label": "QUARTER START DATES",
+            "value": "January / May / September"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>Empresas exportadoras o importadoras</li>\n<li>Organismos gubernamentales de comercio internacional</li>\n<li>Agencias aduanales</li>\n<li>Puertos nacionales e internacionales</li>\n<li>Independent consulting</li>\n<li>Franquicias</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "INTERESTS",
+                "html": "<ul>\n<li>Economic, political, and social context of the country</li>\n<li>Interest in the phenomenon of globalization</li>\n<li>Interest in entrepreneurship and business development</li>\n<li>An international outlook in business processes</li>\n<li>Basic knowledge of political geography and a third language</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Negotiation skills</li>\n<li>Quick and assertive decision-making</li>\n<li>Clear and concise communication in different languages</li>\n<li>Ability to work under pressure</li>\n<li>Critical Thinking</li>\n<li>International projection mindset</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Empathetic</li>\n<li>Emprendedor</li>\n<li>Actitud de liderazgo</li>\n<li>Creativo</li>\n<li>Actitud de servicio</li>\n<li>Disponibilidad para el trabajo en equipos multidisciplinarios y multiculturales</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>Learning Strategies and Digital Skills</li>\n<li>Contemporary Administration</li>\n<li>Financial Accounting</li>\n<li>Supply and Distribution</li>\n<li>Marketing</li>\n<li>General English I</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Empathy for Problem Solving</li>\n<li>Applied Mathematics</li>\n<li>Cost Accounting</li>\n<li>Legal Foundations of International Trade</li>\n<li>Technologies for Management</li>\n<li>General English II</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Probability and Statistics</li>\n<li>Managerial Accounting</li>\n<li>Customs Law</li>\n<li>Microeconomics</li>\n<li>General English III</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Commercial Law</li>\n<li>Financial Mathematics</li>\n<li>Tools for International Management</li>\n<li>Macroeconomics</li>\n<li>General English IV</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Design for Sharing</li>\n<li>Quality Management en los Negocios</li>\n<li>International Traffic and Transportation</li>\n<li>Customs Procedures</li>\n<li>Foundations of Data Science</li>\n<li>General English V</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Methodological Foundations of Research</li>\n<li>Supply Chain Management</li>\n<li>Transporte y Corredores Intermodales</li>\n<li>Data Storytelling</li>\n<li>Commercial and Logistics Business Management</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>International Distribution</li>\n<li>Estrategias de Precios Internacionales</li>\n<li>Financiamiento a los Negocios Internacionales</li>\n<li>Foreign Trade Supply Chain Security Auditing</li>\n<li>Tariff Classification Systems</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>International Work Culture</li>\n<li>Geoeconomics Applied to International Trade</li>\n<li>Graduation Readiness Workshop I</li>\n<li>E-Commerce</li>\n<li>Tariff Classification of Foreign Trade Goods</li>\n<li>Business Internationalization Culture</li>\n</ul>"
+          },
+          {
+            "label": "Term 9",
+            "html": "<ul>\n<li>Graduation Readiness Workshop II</li>\n<li>Professional Internships</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "lcmd": {
+      "en": {
+        "title": "B.A. in Communication and Digital Media",
+        "fullTitle": "LCMD – B.A. in Communication and Digital Media",
+        "group": "licenciaturas",
+        "image": "/uvb/edificio-reynosa.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong> CAMPUS REYNOSA</strong></p>\n<p>La <strong>B.A. in Communication and Digital Media</strong> at UVB is designed for students interested in leading the digital transformation of communication. This program trains you to create content and messages for electronic and traditional channels using advanced tools. Ideal for work in media, organizational communication, advertising, marketing, or politics, the LCMD program develops skills in audiovisual production, digital strategy, and media analysis. If you are passionate about communication in all its forms, this degree will open the door to a world of opportunities.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Semestral / Quarterly"
+          },
+          {
+            "label": "DURATION",
+            "value": "9 terms"
+          },
+          {
+            "label": "INICIO DE CURSOS SEMESTRAL",
+            "value": "Febrero / Agosto"
+          },
+          {
+            "label": "QUARTER START DATES",
+            "value": "January / May / September"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>Digital media agencies</li>\n<li>Social communication departments within government agencies</li>\n<li>Traditional and digital media outlets</li>\n<li>Communication departments in companies and corporations</li>\n<li>Advertising, marketing, or public relations agencies</li>\n<li>Your own communication and public relations agency</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "INTERESTS",
+                "html": "<ul>\n<li>Elements of information and communication technology (ICT)</li>\n<li>Dominio de lectura y escritura</li>\n<li>Foundations of social processes in the social, economic, and political spheres</li>\n<li>Historical processes of Mexico and the world</li>\n<li>Principios de arte y cultura</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Produce texts based on grammatical and spelling rules</li>\n<li>Expresar ideas y conceptos coherentes y conclusiones claras</li>\n<li>Present points of view clearly in public</li>\n<li>Assess and describe processes in art, literature, and media</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Adaptability and openness to constant change and social and political contexts</li>\n<li>Proactivo</li>\n<li>Willingness toward innovative, cutting-edge education</li>\n<li>Entusiasta hacia nuevos aprendizajes</li>\n<li>Comprometido con su proceso formativo</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>Learning Strategies and Digital Skills</li>\n<li>Marketing</li>\n<li>Guionismo y Narrativa Audiovisual</li>\n<li>Theoretical Models of Communication</li>\n<li>Writing Workshop</li>\n<li>General English I</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Empathy for Problem Solving</li>\n<li>Content Analysis and Design</li>\n<li>Media and Legislation</li>\n<li>Introduction to Journalism</li>\n<li>Publicidad</li>\n<li>General English II</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Journalistic Genres</li>\n<li>Audiovisual Production</li>\n<li>Media Expression Techniques</li>\n<li>Literary Production</li>\n<li>General English III</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Sociology of Communication</li>\n<li>Digital Animation Techniques</li>\n<li>Digital Photography</li>\n<li>Digital Manipulation</li>\n<li>General English IV</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Design for Sharing</li>\n<li>Periodismo Digital</li>\n<li>Quantitative Market Research</li>\n<li>Digital Creativity Workshop</li>\n<li>Fundamentos de la Nube</li>\n<li>General English V</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Methodological Foundations of Research</li>\n<li>Digital Design Applied to the Web</li>\n<li>Qualitative Market Research</li>\n<li>Data Storytelling</li>\n<li>Digital Culture and Society</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Political Communication</li>\n<li>Organizational Communication</li>\n<li>Campaigns and Media Planning</li>\n<li>Film Production</li>\n<li>Web Environment Programming</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>International Work Culture</li>\n<li>Graduation Readiness Workshop I</li>\n<li>Impact Measurement in Digital Media</li>\n<li>Communication Problems and Strategies</li>\n<li>Spokespersonship and Digital Communication</li>\n<li>Transmedia Communication Projects</li>\n</ul>"
+          },
+          {
+            "label": "Term 9",
+            "html": "<ul>\n<li>Graduation Readiness Workshop II</li>\n<li>Professional Internships</li>\n</ul>"
+          }
+        ]
+      },
+      "es": {
+        "title": "Lic. en Comunicación y Medios Digitales",
+        "fullTitle": "LCMD – Licenciatura en Comunicación y Medios Digitales",
+        "group": "licenciaturas",
+        "image": "/uvb/edificio-reynosa.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong> CAMPUS REYNOSA</strong></p>\n<p>La <strong>Licenciatura en Comunicación y Medios Digitales</strong> en la UVB es para aquellos interesados en liderar la transformación digital en comunicación. Este programa te capacita en la elaboración de contenidos y mensajes para canales electrónicos y tradicionales, usando herramientas avanzadas. Ideal para trabajar en medios, comunicación organizacional, publicidad, marketing o política, la carrera de LCMD desarrolla habilidades en producción audiovisual, estrategia digital y análisis de medios. Si te apasiona la comunicación en todas sus formas, esta licenciatura te abrirá puertas a un mundo de oportunidades.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "MODALIDAD",
+            "value": "Semestral / Cuatrimestral"
+          },
+          {
+            "label": "DURACIÓN",
+            "value": "9 ciclos"
+          },
+          {
+            "label": "INICIO DE CURSOS SEMESTRAL",
+            "value": "Febrero / Agosto"
+          },
+          {
+            "label": "INICIO DE CURSOS CUATRIMESTRAL",
+            "value": "Enero / Mayo / Septiembre"
+          }
+        ],
+        "details": [
+          {
+            "title": "Campo Laboral",
+            "html": "<ul>\n<li>Agencias de medios digitales</li>\n<li>Áreas de comunicación social de dependencias gubernamentales</li>\n<li>Medios de comunicación tradicionales y digitales</li>\n<li>Áreas de comunicación en empresas y corporaciones</li>\n<li>Agencias de publicidad, mercadotecnia o relaciones públicas</li>\n<li>Tu propia agencia de comunicación y relaciones públicas</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Perfil de Egreso",
+            "html": "",
+            "details": [
+              {
+                "title": "INTERESES",
+                "html": "<ul>\n<li>Elementos de la tecnología de la información y comunicación (TIC)</li>\n<li>Dominio de lectura y escritura</li>\n<li>Fundamentos de los procesos sociales en el ámbito social, económico y político</li>\n<li>Procesos históricos de México y el mundo</li>\n<li>Principios de arte y cultura</li>\n</ul>"
+              },
+              {
+                "title": "HABILIDADES",
+                "html": "<ul>\n<li>Producir textos con base en las reglas gramaticales y ortográficas</li>\n<li>Expresar ideas y conceptos coherentes y conclusiones claras</li>\n<li>Argumentar puntos de vista en público de forma precisa</li>\n<li>Valorar y describir los procesos del arte, literatura y medios de comunicación</li>\n</ul>"
+              },
+              {
+                "title": "ACTITUDES",
+                "html": "<ul>\n<li>Adaptabilidad y apertura a los cambios constantes y a los contextos sociales y políticos</li>\n<li>Proactivo</li>\n<li>Disposición hacia una formación innovadora de vanguardia</li>\n<li>Entusiasta hacia nuevos aprendizajes</li>\n<li>Comprometido con su proceso formativo</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Ciclo 1",
+            "html": "<ul>\n<li>Estrategias de Aprendizaje y Habilidades Digitales</li>\n<li>Mercadotecnia</li>\n<li>Guionismo y Narrativa Audiovisual</li>\n<li>Modelos Teóricos de Comunicación</li>\n<li>Taller de Redacción</li>\n<li>Inglés General I</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 2",
+            "html": "<ul>\n<li>Empatía para Resolver</li>\n<li>Análisis y Diseño de Contenidos</li>\n<li>Medios y Legislación</li>\n<li>Introducción al Periodismo</li>\n<li>Publicidad</li>\n<li>Inglés General II</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 3",
+            "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Géneros Periodísticos</li>\n<li>Producción Audiovisual</li>\n<li>Técnicas de Expresión en Medios</li>\n<li>Producción Literaria</li>\n<li>Inglés General III</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 4",
+            "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Sociología de la Comunicación</li>\n<li>Técnicas de Animación Digital</li>\n<li>Fotografía Digital</li>\n<li>Manipulación Digital</li>\n<li>Inglés General IV</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 5",
+            "html": "<ul>\n<li>Diseñar para Compartir</li>\n<li>Periodismo Digital</li>\n<li>Investigación Cuantitativa de Mercados</li>\n<li>Taller de Creatividad Digital</li>\n<li>Fundamentos de la Nube</li>\n<li>Inglés General V</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 6",
+            "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Bases Metodológicas de la Investigación</li>\n<li>Diseño Digital Aplicado a la Web</li>\n<li>Investigación Cualitativa de Mercados</li>\n<li>Narrativa con Datos</li>\n<li>Cultura y Sociedad Digital</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 7",
+            "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Comunicación Política</li>\n<li>Comunicación Organizacional</li>\n<li>Campañas y Plan de Medios</li>\n<li>Producción de Cine</li>\n<li>Programación en Ambiente Web</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 8",
+            "html": "<ul>\n<li>Cultura Internacional del Trabajo</li>\n<li>Taller de Fortalecimiento al Egreso I</li>\n<li>Medición de Impactos en Medios Digitales</li>\n<li>Problemas y Estrategias de Comunicación</li>\n<li>Vocería y Comunicación Digital</li>\n<li>Proyectos de Comunicación Transmedia</li>\n</ul>"
+          },
+          {
+            "label": "Ciclo 9",
+            "html": "<ul>\n<li>Taller de Fortalecimiento al Egreso II</li>\n<li>Prácticas Profesionales</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "lcpf": {
+      "en": {
+        "title": "B.A. in Public Accounting and Finance",
+        "fullTitle": "LCPF – B.A. in Public Accounting and Finance",
+        "group": "licenciaturas",
+        "image": "/uvb/contaduria-publica-y-finanzas.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong> CAMPUS REYNOSA</strong></p>\n<p>La <strong>B.A. in Public Accounting and Finance</strong> at UVB is the perfect choice if your goal is to stand out in the tax and financial sector. This program is designed for those who want to learn how to implement advanced accounting systems and techniques for the efficient control of business operations and results. It will also provide you with the knowledge necessary to generate financial information that is essential to organizational health. If you like the idea of having the tools to analyze and evaluate financial markets, this degree will prepare you for it by developing your skills in financial analysis, auditing, and tax strategy.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Semestral / Quarterly"
+          },
+          {
+            "label": "DURATION",
+            "value": "9 terms"
+          },
+          {
+            "label": "INICIO DE CURSOS SEMESTRAL",
+            "value": "Febrero / Agosto"
+          },
+          {
+            "label": "QUARTER START DATES",
+            "value": "January / May / September"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>Public and private companies and organizations</li>\n<li>Organizaciones financieras</li>\n<li>Bancos, aseguradoras y otras empresas similares</li>\n<li>En toda clase de industrias</li>\n<li>En tu propio despacho de contabilidad</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "INTERESTS",
+                "html": "<ul>\n<li>Basic accounting processes</li>\n<li>Economic context of the country</li>\n<li>Procesos administrativos de la empresa</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Logical-mathematical reasoning</li>\n<li>Critical Thinking</li>\n<li>Negotiation</li>\n<li>Trabajo en equipos multidisciplinarios</li>\n<li>Actitud de servicio</li>\n<li>Proactividad e iniciativa</li>\n<li>Honestidad</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Disciplinado y ordenado</li>\n<li>Emprendedor</li>\n<li>Empathetic</li>\n<li>Honest in handling resources and confidential information</li>\n<li>Concerned with the country's international economic development and projection</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>Learning Strategies and Digital Skills</li>\n<li>Contemporary Administration</li>\n<li>Financial Accounting</li>\n<li>Accounting for Assets and Liabilities</li>\n<li>Marketing</li>\n<li>General English I</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Empathy for Problem Solving</li>\n<li>Applied Mathematics</li>\n<li>Cost Accounting</li>\n<li>Estudio de los Estados Financieros</li>\n<li>Technologies for Management</li>\n<li>General English II</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Probability and Statistics</li>\n<li>Managerial Accounting</li>\n<li>Seguridad Social</li>\n<li>Microeconomics</li>\n<li>General English III</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Commercial Law</li>\n<li>Financial Mathematics</li>\n<li>Labor Law</li>\n<li>Macroeconomics</li>\n<li>General English IV</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Design for Sharing</li>\n<li>Quality Management en los Negocios</li>\n<li>Taxes for Individuals and Corporations</li>\n<li>Finanzas Internacionales</li>\n<li>Foundations of Data Science</li>\n<li>General English V</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Methodological Foundations of Research</li>\n<li>Financial Management</li>\n<li>Foundations of Auditing</li>\n<li>Data Storytelling</li>\n<li>Special Reports</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Design and Evaluation of Investment Projects</li>\n<li>Stock Market Finance</li>\n<li>Financial Forecasting</li>\n<li>Accounting Processes in an Electronic System</li>\n<li>Estudio Contable del Entorno Fiscal</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>International Work Culture</li>\n<li>Graduation Readiness Workshop I</li>\n<li>Auditing Practice</li>\n<li>Contribuciones Indirectas</li>\n<li>Procedimientos Contables en Materia Fiscal</li>\n<li>Sistemas de Costos</li>\n</ul>"
+          },
+          {
+            "label": "Term 9",
+            "html": "<ul>\n<li>Graduation Readiness Workshop II</li>\n<li>Professional Internships</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "ld": {
+      "en": {
+        "title": "B.A. in Law",
+        "fullTitle": "LD – B.A. in Law",
+        "group": "licenciaturas",
+        "image": "/uvb/derecho.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong>CAMPUS REYNOSA</strong></p>\n<p>La <strong>B.A. in Law</strong> en la UVB te prepara para iniciar y dar seguimiento a procesos jurídicos dentro del marco legal vigente, representando legalmente a tus clientes. Aprenderás a desarrollar estrategias legales, incluyendo investigación, planteamiento de casos, litigio, argumentación escrita y defensa oral. Además, estarás capacitado para emplear medios alternativos de solución de conflictos, buscando acuerdos justos en disputas civiles, laborales, familiares, penales, mercantiles y fiscales. Conviértete en un profesional del derecho y contribuye a la justicia y el bienestar social.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Semestral / Quarterly"
+          },
+          {
+            "label": "DURATION",
+            "value": "9 terms"
+          },
+          {
+            "label": "INICIO DE CURSOS SEMESTRAL",
+            "value": "Febrero / Agosto"
+          },
+          {
+            "label": "QUARTER START DATES",
+            "value": "January / May / September"
+          },
+          {
+            "label": "PLAN",
+            "value": "Semestral / Quarterly"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>Abogado litigante</li>\n<li>Departamentos legales en empresas</li>\n<li>Consulta jurídica</li>\n<li>Emprendimiento</li>\n<li>Despachos de abogados</li>\n<li>Consultoría legal</li>\n<li>Fedatario público</li>\n<li>Mediador en procesos de resolución</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "CONOCIMIENTOS",
+                "html": "<ul>\n<li>Normas constitucionales</li>\n<li>Procesos judiciales civiles, mercantiles y penales</li>\n<li>Etapas del procedimiento de justicia penal en México</li>\n<li>Medios de impugnación y medios de solución de conflictos</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Argumentación jurídica</li>\n<li>Fomento de medios alternos de solución de conflictos</li>\n<li>Aplicación de la norma jurídica penal en los ámbitos federal y estatal</li>\n<li>Manejo de contratos de tipo civil</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Alto sentido ético en el ejercicio profesional</li>\n<li>Compromiso social</li>\n<li>Defensa de los derechos humanos</li>\n<li>Respeto a la cultura y la diversidad</li>\n<li>Responsable con el medio ambiente</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>Learning Strategies and Digital Skills</li>\n<li>Introduction to Law</li>\n<li>Roman Law</li>\n<li>Personas y Familia</li>\n<li>Criminal Law</li>\n<li>General English I</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Empathy for Problem Solving</li>\n<li>Teoría General del Proceso</li>\n<li>Constitutional Law and Conventionality Review</li>\n<li>Property and Real Rights</li>\n<li>Estudio Particular de los Delitos</li>\n<li>General English II</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Human Rights</li>\n<li>Teoría de las Obligaciones</li>\n<li>Succession Law</li>\n<li>Public Administration Law</li>\n<li>General English III</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Argumentación Jurídica</li>\n<li>Métodos y Técnicas Jurídicas</li>\n<li>Civil Procedure Law</li>\n<li>Commercial Law</li>\n<li>General English IV</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Design for Sharing</li>\n<li>Philosophy of Law</li>\n<li>Contratos Civiles y Mercantiles</li>\n<li>Títulos y Operaciones de Crédito</li>\n<li>Criminal Procedure Law</li>\n<li>General English V</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Methodological Foundations of Research</li>\n<li>Tax Law</li>\n<li>Individual Labor Law</li>\n<li>Práctica Forense del Sistema Penal Acusatorio</li>\n<li>Forensic Practice in Civil and Family Law</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Forensic Practice in Administrative and Tax Law</li>\n<li>Collective Labor Law and Forensic Labor Law Practice</li>\n<li>Amparo</li>\n<li>Transparencia y Datos Personales</li>\n<li>Práctica Forense de Commercial Law</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>International Work Culture</li>\n<li>Constitutional Procedural Law</li>\n<li>Graduation Readiness Workshop I</li>\n<li>Forensic Constitutional Injunction Practice</li>\n<li>Medios Alternos de Solución de Conflictos</li>\n<li>Law Internacional Público y Privado</li>\n</ul>"
+          },
+          {
+            "label": "Term 9",
+            "html": "<ul>\n<li>Graduation Readiness Workshop II</li>\n<li>Professional Internships</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "ldcg": {
+      "en": {
+        "title": "B.A. in Design and Graphic Communication",
+        "fullTitle": "LDCG – B.A. in Design and Graphic Communication",
+        "group": "licenciaturas",
+        "image": "/uvb/diseno-y-comunicacion-grafica.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong>CAMPUS REYNOSA</strong></p>\n<p>La <strong>B.A. in Design and Graphic Communication</strong> at Valle del Bravo University is ideal if you are passionate about the fusion of design, communication, and digital technology. This program allows you to develop your creativity by creating powerful visual messages through cutting-edge technologies. You will learn to contribute to branding campaigns, product promotion, and master the latest digital technologies for innovative design projects and effective communication. It is perfect for those who want to leave a mark in the world of digital design.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Semestral / Quarterly"
+          },
+          {
+            "label": "DURATION",
+            "value": "9 terms"
+          },
+          {
+            "label": "INICIO DE CURSOS SEMESTRAL",
+            "value": "Febrero / Agosto"
+          },
+          {
+            "label": "QUARTER START DATES",
+            "value": "January / May / September"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>Media production companies</li>\n<li>Agencias creativas, de publicidad o digitales</li>\n<li>Design studios</li>\n<li>Web and App Development</li>\n<li>Editoriales</li>\n<li>Profesional independiente</li>\n<li>Industria de videojuegos</li>\n<li>Animation studios or production houses</li>\n<li>Cine y TV</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "CONOCIMIENTOS",
+                "html": "<ul>\n<li>Knowledge in the basic sciences area</li>\n<li>Arte</li>\n<li>Technology</li>\n<li>Principles of mathematics</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Foundations of research methodology</li>\n<li>English foundations</li>\n<li>Visual synthesis</li>\n<li>Basic knowledge of art</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Adaptabilidad y apertura al cambio</li>\n<li>Willingness to work under pressure</li>\n<li>Honradez en sus acciones</li>\n<li>Reflexivo ante los problemas de su entorno</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>Learning Strategies and Digital Skills</li>\n<li>Foundations of Design</li>\n<li>Introduction to Drawing</li>\n<li>Historia del Arte</li>\n<li>Theory of Image</li>\n<li>General English I</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Empathy for Problem Solving</li>\n<li>Color Theory and Management</li>\n<li>Design Geometry</li>\n<li>Anatomical Drawing</li>\n<li>Semiotics and Visual Communication</li>\n<li>General English II</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Solucionar para Cambiar</li>\n<li>Digital Photography</li>\n<li>Marketing</li>\n<li>Vector Image Design</li>\n<li>Printing Systems</li>\n<li>General English III</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Transformar para Impactar</li>\n<li>Digital Manipulation</li>\n<li>Digital Publishing Design</li>\n<li>Typographic Design</li>\n<li>Design and Digital Art</li>\n<li>General English IV</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Design for Sharing</li>\n<li>Digital Illustration</li>\n<li>Photographic Production</li>\n<li>History of Design</li>\n<li>Advertising Design</li>\n<li>General English V</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Integrar para Masificar</li>\n<li>Methodological Foundations of Research</li>\n<li>Digital Animation Techniques</li>\n<li>Signage and Wayfinding</li>\n<li>Graphic Design and Three-Dimensional Media</li>\n<li>Web Environment Programming</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Resolver para Escalar</li>\n<li>Design Methodology and Creative Project Management</li>\n<li>3D Modeling and Animation</li>\n<li>Digital Video Design and Editing</li>\n<li>Packaging Design</li>\n<li>Web Design</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>International Work Culture</li>\n<li>Marca Personal para Creativos</li>\n<li>Graduation Readiness Workshop I</li>\n<li>Design for Social Media</li>\n<li>Brand Design and Communication</li>\n<li>Design Legislation</li>\n</ul>"
+          },
+          {
+            "label": "Term 9",
+            "html": "<ul>\n<li>Graduation Readiness Workshop II</li>\n<li>Professional Internships</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "lf": {
+      "en": {
+        "title": "B.A. in Physical Therapy",
+        "fullTitle": "LF – B.A. in Physical Therapy",
+        "group": "licenciaturas",
+        "image": "/uvb/fisioterapia.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong>CAMPUS REYNOSA</strong></p>\n<p>La <strong>B.A. in Physical Therapy</strong> at Valle del Bravo University is ideal for those interested in the human body, movement, and people's functional recovery. If you are motivated to help others improve their quality of life through physical rehabilitation and you have a vocation for service, empathy, and commitment, this program is for you. It offers comprehensive training in physical therapy, grounded in evidence and focused on prevention, treatment, and recovery of physical well-being.</p>\n<p>At UVB, we provide everything needed for your professional development: laboratories, practice rooms, physical assessment and rehabilitation areas, fully equipped clinics, and spaces designed for hands-on learning.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Semestral"
+          },
+          {
+            "label": "DURATION",
+            "value": "8 terms"
+          },
+          {
+            "label": "INICIO DE CURSOS",
+            "value": "Febrero / Agosto"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>Public or private clinics and hospitals</li>\n<li>Clinics and physical rehabilitation centers</li>\n<li>Instituciones deportivas y clubes profesionales</li>\n<li>Casas de asistencia y asilos</li>\n<li>Schools y care centers for people with disabilities</li>\n<li>Private practice and entrepreneurship in physical therapy</li>\n<li>Research in health sciences and physical therapy</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "INTERESTS",
+                "html": "<ul>\n<li>Movement, development, and functionality of the human body</li>\n<li>Prevention, recovery, and rehabilitation of physical health</li>\n<li>Ciencia aplicada al tratamiento de lesiones y disfunciones</li>\n<li>A vocation for helping, supporting, and improving people's quality of life</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Oral expression, empathy, and effective communication with patients</li>\n<li>Skill in clinical observation and physical assessment</li>\n<li>Analytical thinking and logical reasoning applied to rehabilitation</li>\n<li>Mastery of therapeutic techniques and methods in clinical contexts</li>\n<li>Problem-solving through personalized approaches and scientific evidence</li>\n<li>Multidisciplinary teamwork in health environments</li>\n<li>Willingness toward continuous learning and constant professional updating</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Teamwork in an empathetic, participatory, and collaborative way</li>\n<li>Compromiso con el aprendizaje constante y la mejora profesional continua</li>\n<li>Interest in people's physical and emotional well-being</li>\n<li>Ethical responsibility in patient care, treatment, and support</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>Biological Processes</li>\n<li>Bases del Movimiento</li>\n<li>Human and Social Development</li>\n<li>Salud Ambiental y Estilo de Vida</li>\n<li>Human Structure and Function</li>\n<li>Introduction to Physical Therapy</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Aggression and Defense</li>\n<li>Nutrition and Metabolism</li>\n<li>Sistema Nervioso</li>\n<li>Aparato Locomotor</li>\n<li>Sistema Tegumentario</li>\n<li>Evaluation and Diagnosis I</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Bioethics and Professionalism</li>\n<li>Sistema Respiratorio</li>\n<li>Sistema Circulatorio</li>\n<li>Biomechanics</li>\n<li>Psychomotor Development</li>\n<li>Therapeutic Exercise</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Public Health</li>\n<li>Clinical-Pathological Interaction</li>\n<li>Exercise Physiology</li>\n<li>Functional Assessment</li>\n<li>Manual Therapeutic Techniques</li>\n<li>Evaluation and Diagnosis II</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Methodological Foundations of Research</li>\n<li>Health Management</li>\n<li>Entrenamiento Funcional</li>\n<li>Neurological Physical Therapy I</li>\n<li>Therapeutic Techniques</li>\n<li>Cardiopulmonary Physical Therapy</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Epidemiology and Biostatistics</li>\n<li>Clinical-Pharmacological Interaction</li>\n<li>Orthopedic and Traumatological Physical Therapy</li>\n<li>Neurological Physical Therapy II</li>\n<li>Dermatofunctional Physical Therapy</li>\n<li>Urogynecological and Obstetric Physical Therapy</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Leadership and Negotiation</li>\n<li>Community Physical Therapy</li>\n<li>Rheumatological Physical Therapy</li>\n<li>Physical Therapy in Physical Activity and Sports</li>\n<li>Geriatric Physical Therapy</li>\n<li>Integrative Seminar in Physical Therapy I</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>Entrepreneurial Development</li>\n<li>International Work Culture</li>\n<li>Hospital Professional Practice Residency in Physical Therapy</li>\n<li>Professional Practice Residency in Physical Therapy</li>\n<li>Integrative Seminar in Physical Therapy II</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "lmed": {
+      "en": {
+        "title": "M.D. Program",
+        "fullTitle": "LMED – M.D. Program",
+        "group": "licenciaturas",
+        "image": "/uvb/medicina.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong>CAMPUS REYNOSA</strong></p>\n<p>La <strong>M.D. Program</strong> at Valle del Bravo University is ideal for those with a passion for science and a deep interest in the human body and how it works. If you have a strong humanistic sense and a deep sense of responsibility, and your goal is to improve the physical, mental, and psychosocial health of people, this program is for you. It offers a comprehensive education in medicine, focused on research to contribute to significant advances in public health.</p>\n<p>At UVB, we provide all the equipment and facilities required for the program: laboratories, classrooms, operating room simulators, clinics, practice rooms, and much more.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Semestral"
+          },
+          {
+            "label": "DURATION",
+            "value": "11 ciclos"
+          },
+          {
+            "label": "INICIO DE CURSOS",
+            "value": "Febrero / Agosto"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>Public and private clinics and hospitals</li>\n<li>Consultorios particulares</li>\n<li>Industrial and labor sector</li>\n<li>Teaching and research</li>\n<li>Administrative departments of public and private health institutions</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "INTERESTS",
+                "html": "<ul>\n<li>Development and Function of the Human Body</li>\n<li>Preserve and restore health</li>\n<li>Research as a discipline of continuous learning</li>\n<li>A vocation to help, serve, and contribute</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Strong oral and written communication skills</li>\n<li>Ability to observe, select, analyze, classify, and synthesize information</li>\n<li>Development of logical-mathematical, abstract, analytical, and critical thinking</li>\n<li>Use of research and work methods appropriate to the educational context</li>\n<li>Ability to address and solve problems using established methods</li>\n<li>Trabajo en equipo</li>\n<li>Independent, ongoing learning with a strong commitment to continuous updating</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Trabajo en equipo de manera participativa y colaborativa</li>\n<li>Independent, ongoing learning with a strong commitment to constant updating and professional development</li>\n<li>Interest in the clinical field</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>Cell Biology</li>\n<li>Human Structure and Function</li>\n<li>Human and Social Development</li>\n<li>Scientific English</li>\n<li>Public Health</li>\n<li>Medical Practice I</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Biological Processes</li>\n<li>Sistema Circulatorio</li>\n<li>Sistema Respiratorio</li>\n<li>Hematopoietic System</li>\n<li>Salud Ambiental y Estilo de Vida</li>\n<li>Medical Practice II</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Aggression and Defense in Human Medicine</li>\n<li>Sistema Gastrointestinal</li>\n<li>Piel y Anexos</li>\n<li>Sistema Genitourinario</li>\n<li>Community Medicine</li>\n<li>Medical Practice III</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Molecular Biology and Genetics</li>\n<li>Sistema Nervioso y Conducta</li>\n<li>Sistema Osteomioarticular</li>\n<li>Sistema Endocrino y Reproductivo</li>\n<li>Research Methodology</li>\n<li>Medical Practice IV</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Pharmacology</li>\n<li>Nutrition and Metabolism</li>\n<li>Pathophysiology I</li>\n<li>Medical Technical English</li>\n<li>Biotechnology and Informatics</li>\n<li>Integrated Clinic</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Family Medicine</li>\n<li>Urgencias y Emergencias</li>\n<li>Pathophysiology II</li>\n<li>Bioethics and Professionalism</li>\n<li>Legal and Forensic Medicine</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Internal Medicine</li>\n<li>Pediatrics</li>\n<li>Pathophysiology III</li>\n<li>Health Administration and Economics</li>\n<li>Epidemiology</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>Cirugía</li>\n<li>Gynecology and Obstetrics</li>\n<li>Integrative Seminar I</li>\n<li>English for Clinical Practice</li>\n</ul>"
+          },
+          {
+            "label": "Term 9",
+            "html": "<ul>\n<li>Medical Elective I</li>\n<li>Medical Elective II</li>\n<li>Integrative Seminar II</li>\n<li>Gerontology</li>\n</ul>"
+          },
+          {
+            "label": "Term 10",
+            "html": "<ul>\n<li>Internado: Family Medicine</li>\n<li>Internado: Gynecology and Obstetrics</li>\n<li>Internship: General Surgery</li>\n</ul>"
+          },
+          {
+            "label": "Term 11",
+            "html": "<ul>\n<li>Internado: Internal Medicine</li>\n<li>Internship: Clinical Pediatrics</li>\n<li>Internado: Urgencias</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "lps": {
+      "en": {
+        "title": "B.A. in Psychology",
+        "fullTitle": "LPS – B.A. in Psychology",
+        "group": "licenciaturas",
+        "image": "/uvb/psicologia.webp",
+        "overview": "<p><strong>UNIVERSIDAD VALLE DEL BRAVO</strong><br/>\n<strong>CAMPUS REYNOSA</strong></p>\n<p>La <strong>B.A. in Psychology</strong> en la Valle del Bravo University offers comprehensive theoretical and practical training in the study of human behavior. You will learn to analyze everything from physio-anatomical to environmental factors, understanding how internal and external elements shape how people interact with their surroundings and define their lifestyle. This program will train you in a wide range of techniques and skills to understand and support the psychological needs of individuals and groups.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Quarterly"
+          },
+          {
+            "label": "DURATION",
+            "value": "9 terms"
+          },
+          {
+            "label": "QUARTER START DATES",
+            "value": "January / May / September"
+          }
+        ],
+        "details": [
+          {
+            "title": "Career Opportunities",
+            "html": "<ul>\n<li>Rehabilitation institutions</li>\n<li>Hospitals and clinics</li>\n<li>Education and research centers</li>\n<li>Private practice</li>\n<li>Sports clubs</li>\n<li>Manufacturing and government organizations</li>\n</ul>",
+            "details": []
+          },
+          {
+            "title": "Graduate Profile",
+            "html": "",
+            "details": [
+              {
+                "title": "INTERESTS",
+                "html": "<ul>\n<li>Knowledge, command, and understanding of the sciences</li>\n<li>Use of information systems y computación</li>\n<li>Idioma básico inglés</li>\n<li>Development of logical, mathematical, abstract, analytical, and critical thinking</li>\n</ul>"
+              },
+              {
+                "title": "SKILLS",
+                "html": "<ul>\n<li>Use of research and work methods appropriate to the educational context</li>\n<li>Ability to address and solve problems using established methods, teniendo en cuenta los objetivos que persigue</li>\n<li>Trabajo en equipo de manera participativa y colaborativa</li>\n</ul>"
+              },
+              {
+                "title": "ATTITUDES",
+                "html": "<ul>\n<li>Atributos para la toma de decisiones, el liderazgo y la actitud emprendedora</li>\n<li>Respeto e interés por la vida y el medio ambiente</li>\n<li>Vocación de servicio, honestidad, responsabilidad, iniciativa, respeto y competitividad</li>\n</ul>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>Methodological Foundations of Research</li>\n<li>Epistemology in Psychology</li>\n<li>History of Psychology</li>\n<li>Ethics in Psychology</li>\n<li>Neuropsychological Foundations of Behavior</li>\n<li>Basic Psychological Functions</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Descriptive Methods in Psychology</li>\n<li>Psychological Theories of Personality</li>\n<li>Interviewing in Psychology</li>\n<li>Psychological Development in Childhood</li>\n<li>Neuropsychological Applications to Behavior</li>\n<li>Higher Psychological Functions</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Instrument Design and Validation</li>\n<li>Psychodiagnosis in Childhood</li>\n<li>Interview Applications</li>\n<li>Psychological Development in Adolescence</li>\n<li>Neuropsychological Assessment</li>\n<li>Social Psychology</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Experimental Practices in Psychology</li>\n<li>Psychodiagnosis in Adolescence</li>\n<li>Clinical Psychology</li>\n<li>Psychological Development in Adulthood and Aging</li>\n<li>Organizational Psychology</li>\n<li>Educational Psychology</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>Qualitative Methodology in Psychology</li>\n<li>Psychodiagnosis in Adulthood and Aging</li>\n<li>Psychopathology</li>\n<li>Behavior Modification Techniques</li>\n<li>Psychological Testing in Organizations</li>\n<li>Group Intervention Models</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Statistical Testing in Psychology</li>\n<li>Forensic Psychology</li>\n<li>Psychopathological Disorders</li>\n<li>Educational and Career Guidance</li>\n<li>Design and Training Intervention for Personnel</li>\n<li>Community Psychology</li>\n</ul>"
+          },
+          {
+            "label": "Term 7",
+            "html": "<ul>\n<li>Applied Research Seminar</li>\n<li>Environmental Psychology</li>\n<li>Applications in Psychotherapy</li>\n<li>Psychological Intervention in Special Education</li>\n<li>Human Talent Development</li>\n<li>Psychosocial Support for Vulnerable Groups</li>\n</ul>"
+          },
+          {
+            "label": "Term 8",
+            "html": "<ul>\n<li>Entrepreneurial Development</li>\n<li>International Work Culture</li>\n<li>Professional Intervention in Health</li>\n<li>Professional Social Intervention</li>\n<li>Innovation Seminar</li>\n<li>Criminology and Victimology</li>\n</ul>"
+          },
+          {
+            "label": "Term 9",
+            "html": "<ul>\n<li>Graduation Readiness Workshop</li>\n<li>Professional Organizational Intervention</li>\n<li>Professional Educational Intervention</li>\n<li>Intervention in Addictions and Eating Disorders</li>\n<li>Seminar on Disciplinary Trends</li>\n<li>Intervention in Family Psychology</li>\n</ul>"
+          }
+        ]
+      }
+    },
+    "preparatoria": {
+      "en": {
+        "title": "High School Program",
+        "fullTitle": "High School",
+        "group": "preparatoria",
+        "image": "/uvb/preparatoria.webp",
+        "overview": "<p>La preparatoria es una de las etapas más significativas en la vida de una persona, en ella se define gran parte de la personalidad, suceden cambios a nivel psicológico y emocional, se adquieren hábitos esenciales para la vida adulta. También puedes encontrar a tus mejores amigos, adquirir nuevas habilidades y definir gustos, en la preparatoria UVB encontrarás un ambiente sano y agradable, con maestros preparados que te guiarán para vivir esta etapa tan importante.</p>",
+        "rvoe": null,
+        "facts": [
+          {
+            "label": "FORMAT",
+            "value": "Escolarizada"
+          },
+          {
+            "label": "PLAN",
+            "value": "Semestral (3 años) o Quarterly (2 años)"
+          },
+          {
+            "label": "INICIO DE CLASES PLAN SEMESTRAL",
+            "value": "Febrero / Agosto"
+          },
+          {
+            "label": "INICIO DE CLASES PLAN CUATRIMESTRAL",
+            "value": "January / May / September"
+          }
+        ],
+        "details": [
+          {
+            "title": "",
+            "html": "",
+            "details": [
+              {
+                "title": "ORIENTACIÓN VOCACIONAL",
+                "html": "<p>¡Aprovecha nuestro modelo de orientación vocacional y prepárate para tu vida universitaria!</p>\n<p>Realizamos un test que te permitirá descubrir tus aptitudes y te recomendará aquellas profesiones en las que podrías destacar, nuestro programa comprende herramientas esenciales y el acompañamiento de profesores calificados.</p>\n<p>Además, nuestra High School tiene cuatro enfoques profesionales: matemático, biológico, socioeconómico y humanidades.</p>"
+              },
+              {
+                "title": "FORMACIÓN INTEGRAL",
+                "html": "<p>Desarrolla nuevas habilidades con nuestras actividades culturales, deportivas y sociales en instalaciones tecnológicas de nivel universitario en salones de clase equipados, laboratorios y talleres donde practicas lo que aprendes.</p>"
+              },
+              {
+                "title": "AMBIENTE SANO Y SEGURO",
+                "html": "<p>En la comunidad UVB encontrarás un ambiente incluyente, positivo y estable. Contamos con programas de seguridad y vigilancia como mochila segura, cámaras de seguridad, acceso controlado y acompañamiento académico.</p>"
+              },
+              {
+                "title": "PASE AUTOMÁTICO",
+                "html": "<p>Study at UVB High School and receive automatic admission to one of our undergraduate or engineering programs.</p>"
+              },
+              {
+                "title": "IDIOMA INGLÉS",
+                "html": "<p>El uso de una lengua extranjera, con énfasis en inglés, ha pasado de ser un privilegio a ser una necesidad en los diferentes sectores productivos. El proceso de globalización ha sido el principal motivo por el cual el inglés ha adquirido importancia a nivel mundial, hasta el punto de considerarse hoy en día como el idioma universal . Esta materia forma parte de las asignaturas principales que deberán cursar todos los alumnos que realicen sus estudios de preparatoria o carrera profesional, en esta institución educativa.</p>"
+              },
+              {
+                "title": "ACTIVIDADES EXTRACURRICULARES",
+                "html": "<ul>\n<li>Cultural Activities</li>\n<li>Deportivas</li>\n</ul>\n<p>Te ofrecemos actividades culturales y deportivas, las cuales tienen el objetivo de ofrecer a los estudiantes diferentes opciones para su desarrollo físico y recreación cultural, que contribuyan a fortalecer su formación integral así como a direccionar sus talentos e intereses. En donde se aprenden distintos valores como la disciplina, el trabajo en equipo, entre otros beneficios.</p>"
+              },
+              {
+                "title": "FINANCIAMIENTO Y SCHOLARSHIPS",
+                "html": "<p>En la preparatoria UVB, comprometidos con nuestra sociedad y con los jóvenes talentos, ofrecemos diferentes opciones financieras para cada necesidad, impulsando el logro de tus metas académicas.</p>"
+              }
+            ]
+          }
+        ],
+        "plan": [
+          {
+            "label": "Term 1",
+            "html": "<ul>\n<li>La Materia y sus Interacciones</li>\n<li>Ciencias Sociales I</li>\n<li>Digital Culture I</li>\n<li>Pensamiento Matemático I</li>\n<li>Lengua y Comunicación I</li>\n<li>Inglés I</li>\n<li>Humanidades I</li>\n<li>Laboratorio de Investigación</li>\n</ul>"
+          },
+          {
+            "label": "Term 2",
+            "html": "<ul>\n<li>Conservación de la Energía y sus Interacciones con la Materia</li>\n<li>Ciencias Sociales II</li>\n<li>Digital Culture II*</li>\n<li>Pensamiento Matemático II</li>\n<li>Lengua y Comunicación II</li>\n<li>Inglés II</li>\n<li>Humanidades II</li>\n<li>Science Workshop I</li>\n</ul>"
+          },
+          {
+            "label": "Term 3",
+            "html": "<ul>\n<li>Ecosistemas: Interacciones, Energía y Dinámica</li>\n<li>Pensamiento Matemático III</li>\n<li>Lengua y Comunicación III</li>\n<li>Historia de México I</li>\n<li>Inglés III</li>\n<li>Humanidades III</li>\n<li>Science Workshop II</li>\n<li>Text File Management</li>\n<li>Hoja de Cálculo Aplicado**</li>\n</ul>"
+          },
+          {
+            "label": "Term 4",
+            "html": "<ul>\n<li>Reacciones Químicas: Conservación de la Materia en la Formación de Nuevas Sustancias</li>\n<li>Conciencia Histórica I. Perspectivas del México Antiguo. Los Contextos Globales</li>\n<li>Digital Culture Workshop</li>\n<li>Selected Topics in Mathematics I</li>\n<li>Pensamiento Literario</li>\n<li>Inglés IV***</li>\n<li>Espacio y Sociedad</li>\n<li>Ciencias Sociales III</li>\n<li>Comunidades Virtuales</li>\n<li>Mantenimiento y Redes de Cómputo</li>\n</ul>"
+          },
+          {
+            "label": "Term 5",
+            "html": "<ul>\n<li>La Energía en los Procesos de la Vida Diaria</li>\n<li>Conciencia Histórica II. México Durante el Expansionismo Capitalista</li>\n<li>Accounting I</li>\n<li>Ciencias de la Salud I</li>\n<li>Cálculo Diferencial</li>\n<li>Law I</li>\n<li>Sistemas de Información</li>\n<li>Programación</li>\n</ul>"
+          },
+          {
+            "label": "Term 6",
+            "html": "<ul>\n<li>Organismos: Estructuras y Procesos, Herencia y Evolución Biológica</li>\n<li>Conciencia Histórica III. La Realidad Actual en Perspectiva Histórica</li>\n<li>Selected Topics in Mathematics II</li>\n<li>Accounting II</li>\n<li>Ciencias de la Salud II</li>\n<li>Calculo Integral</li>\n<li>Law II</li>\n<li>Páginas Web</li>\n<li>Diseño Digital</li>\n</ul>"
+          },
+          {
+            "label": "Certificaciones",
+            "html": "<p>IC3: Viviendo en línea* | Microsoft Office Specialist: Excel** | TOEFL Jr.***</p>"
+          }
+        ]
+      }
+    }
+  },
+  "about": [
+    [
+      {
+        "kind": "text",
+        "html": "<p>We Are Valle People!</p>"
+      }
+    ],
+    [
+      {
+        "kind": "heading",
+        "text": "MISIÓN"
+      },
+      {
+        "kind": "text",
+        "html": "<p>Transformar la educación en una fuerza de cambio que forme ciudadanos globales, éticos e innovadores, comprometidos con el desarrollo humano en un presente y futuro sostenible, mediante un aprendizaje que inspire a impactar positivamente en la comunidad trascendiendo generaciones.</p>"
+      }
+    ],
+    [
+      {
+        "kind": "heading",
+        "text": "VALORES"
+      },
+      {
+        "kind": "text",
+        "html": "<p>La UVB en la búsqueda del bien común es responsable de sus acciones ante la sociedad, al actuar siempre con <strong>Responsabilidad, Respeto y Honestidad</strong> con sus alumnos, egresados y con todos aquellos con los que se relaciona e impacta con sus acciones.</p>"
+      },
+      {
+        "kind": "heading",
+        "text": "Responsabilidad"
+      },
+      {
+        "kind": "text",
+        "html": "<p>Es considerada un valor y una cualidad del ser humano. Se refiere a una característica positiva de las personas, a través de la cual son capaces de comprometerse y actuar de una manera correcta. Implica el claro conocimiento de que los resultados de cumplir o no las obligaciones, recaen sobre uno mismo.</p>"
+      },
+      {
+        "kind": "heading",
+        "text": "Respeto"
+      },
+      {
+        "kind": "text",
+        "html": "<p>Para la UVB, el respeto es uno de los valores morales más importantes del ser humano, es fundamental para lograr una armoniosa interacción social. El respeto es un valor que permite al ser humano reconocer, aceptar, apreciar y valorar las cualidades del prójimo y sus derechos. Es decir, el respeto es el reconocimiento del valor propio y de los derechos de los individuos y de la sociedad.</p>"
+      },
+      {
+        "kind": "heading",
+        "text": "Honestidad"
+      },
+      {
+        "kind": "text",
+        "html": "<p>La honestidad es un valor moral fundamental para entablar relaciones interpersonales basadas en la confianza, la sinceridad y el respeto mutuo. Constituye una cualidad humana que consiste en comportarse y expresarse con sinceridad y coherencia, respetando los valores de la justicia y la verdad.</p>"
+      }
+    ],
+    [
+      {
+        "kind": "heading",
+        "text": "NUESTROS PRINCIPIOS"
+      },
+      {
+        "kind": "text",
+        "html": "<p>Our institution is built around the needs raised by society, establishing objectives, goals, alternatives, and strategies grounded in a philosophical ideal.</p>\n<p>El quehacer filosófico en el que se apoya nuestro trabajo es: que la universidad nace de un concepto general de diversidad o pluralidad; es decir, que la universidad es concebida como un campo en el cual es válida la militancia de ideas que son antagónicas porque generan pensamientos que son la síntesis de esas contradicciones, éste es el camino para encontrar los principios de la evolución de una sociedad.</p>\n<p>Our institution understands the individual as free, bound only by natural laws; its work is to uncover the principles of those laws in order to develop a scientific understanding of freedom.</p>\n<p>La universidad, dados los cambios que sufre la sociedad mexicana y las sociedades en general, requiere de conformar un profesional que sea capaz de transformar, comprender y explicar su medio ambiente.</p>\n<p>La sociedad no se concibe como homogénea, sino como diversa, heterogénea y llena de contradicciones, en ésta se gestan fuerzas opuestas y luchas. Es aquí donde se requiere construir profesionistas con una clara concepción y que, inmersos en ella, busquen soluciones para establecer lineamientos de asocia, equidad y justicia.</p>\n<p>Our institution seeks comprehensive academic formation, supports academic freedom with the sole limitation of individual rights, and therefore fosters an environment of freedom, progress, and work where our activities take place.</p>\n<p>Nuestros programas educativos son elaborados con base a conocimientos teóricos y prácticos, cuya influencia marca la ciencia y con una calidad que tiene como pilares los valores humanos: <b>Honestidad, Responsabilidad y Respeto.</b></p>\n<p>La ética es el marco de referencia en el que se desarrolla nuestro quehacer docente, sosteniendo la ciencia y prácticas experimentales. Es de esta forma como ideamos el trabajo universitario: con una excelente calidad y con un gran amor a la patria y a la sociedad.</p>"
+      },
+      {
+        "kind": "heading",
+        "text": "INICIOS E HISTORIA"
+      },
+      {
+        "kind": "timeline",
+        "items": [
+          {
+            "label": "1976",
+            "title": "Firma de Acta Constitutiva",
+            "html": "In October 1976, the founding charter of Valle del Bravo University was signed, launching this visionary private education project in the city. The first degree programs offered were Public Accounting and Business Administration."
+          },
+          {
+            "label": "1980",
+            "title": "Pasos Sólidos",
+            "html": "Valle del Bravo University took firm and steady steps as an educational institution and, with this guiding idea, began its growth and expansion with an extraordinary vision, creating eight campuses and two educational extensions in the main cities of Tamaulipas:"
+          },
+          {
+            "label": "2007",
+            "title": "Nueva Etapa",
+            "html": "Valle del Bravo University then entered a new phase as part of the Valle de Mexico University network, operating under that name for 15 years and seeing many generations of graduates emerge."
+          },
+          {
+            "label": "2022",
+            "title": "Nuevo Enfoque",
+            "html": "En diciembre del 2022, la UVM tiene un nuevo enfoque en la prestación de sus servicios y hace una transición en la continuidad del proyecto educativo a la prestigiada y pionera Valle del Bravo University, resurgiendo con sus mismos ideales, sólo que ahora más fuertes y consolidados como institución educativa, con toda la experiencia y respaldo, adquirido a lo largo de éstos 46 años de trayectoria en la educación. Con más de treinta mil egresados exitosos, muchos de ellos líderes ejemplares que han puesto en alto el nombre de la Valle del Bravo University."
+          }
+        ]
+      }
+    ]
+  ]
+}

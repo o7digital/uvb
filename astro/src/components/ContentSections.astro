@@ -1,10 +1,15 @@
 ---
 import { localizedPath, type ContentBlock, type Language } from '../lib/site';
-const { lang, sections } = Astro.props as { lang: Language; sections: ContentBlock[][] };
+interface Props {
+  lang: Language;
+  sections: ContentBlock[][];
+  contentLanguage?: Language;
+}
+const { lang, sections, contentLanguage = 'es' } = Astro.props;
 ---
 
 {sections.map((blocks, index) => (
-  <section class:list={['section', { 'section--tone': index % 2 === 1 }]} lang="es">
+  <section class:list={['section', { 'section--tone': index % 2 === 1 }]} lang={contentLanguage}>
     <div class="measure prose">
       {blocks.map(block => {
         switch (block.kind) {

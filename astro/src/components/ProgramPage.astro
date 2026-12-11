@@ -1,11 +1,20 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
 import InfoRequest from './InfoRequest.astro';
-import { localizedPath, programName, programs, type Language } from '../lib/site';
-const { lang, path, slug } = Astro.props as { lang: Language; path: string; slug: string };
+import { localizedPath, programName, programs, type Language, type Program } from '../lib/site';
+interface Props {
+  lang: Language;
+  path: string;
+  slug: string;
+  earlierProgram?: Program;
+}
+
+const { lang, path, slug, earlierProgram } = Astro.props;
 const en = lang === 'en';
-const program = programs[slug];
-const title = programName(slug, lang);
+const program = earlierProgram ?? programs[slug];
+const title = earlierProgram?.title ?? programName(slug, lang);
+const contentLanguage = earlierProgram ? lang : 'es';
+const admissionsPath = localizedPath('/reynosa/admisiones/', lang);
 const groupLabel = program.group === 'posgrados'
   ? (en ? 'Postgraduate studies' : 'Posgrado')
   : program.group === 'preparatoria' ? null : (en ? 'Undergraduate studies' : 'Licenciatura');
@@ -32,16 +41,16 @@ const translateFact = (text: string) => en ? translations[text] ?? text.replace(
       {groupLabel && <p class="eyebrow">{groupLabel}</p>}
       <h1>{title}</h1>
       <div class="actions">
-        <a class="button button--light" href="#solicitud">{en ? 'Request information' : 'Solicita información'}</a>
+        <a class="button button--light" href={earlierProgram ? admissionsPath : "#solicitud"}>{en ? 'Request information' : 'Solicita información'}</a>
         <a class="button button--outline" href="#plan">{en ? 'View the curriculum' : 'Ver plan de estudios'}</a>
       </div>
     </div>
   </div>
   <section class="section">
     <div class="shell">
-      <h2>{en ? title : program.fullTitle}</h2>
+      <h2>{en && !earlierProgram ? title : program.fullTitle}</h2>
       {program.rvoe && <p class="eyebrow">{program.rvoe}</p>}
-      <div class="prose" lang="es" set:html={program.overview}></div>
+      <div class="prose" lang={contentLanguage} set:html={program.overview}></div>
       <dl class="grid facts">
         {program.facts.map(({ label, value }) => <div class="card"><dt>{translateFact(label)}</dt><dd>{translateFact(value)}</dd></div>)}
       </dl>
@@ -49,8 +58,8 @@ const translateFact = (text: string) => en ? translations[text] ?? text.replace(
         {program.details.map(detail => (
           <section>
             {detail.title && <h3>{translateFact(detail.title)}</h3>}
-            {detail.html && <div class="prose" lang="es" set:html={detail.html}></div>}
-            {detail.details.map(({ title, html }) => <details class="panel" lang="es"><summary>{title}</summary><div class="prose" set:html={html}></div></details>)}
+            {detail.html && <div class="prose" lang={contentLanguage} set:html={detail.html}></div>}
+            {detail.details.map(({ title, html }) => <details class="panel" lang={contentLanguage}><summary>{title}</summary><div class="prose" set:html={html}></div></details>)}
           </section>
         ))}
       </div>
@@ -62,13 +71,13 @@ const translateFact = (text: string) => en ? translations[text] ?? text.replace(
       {program.plan.map(({ label, html }) => (
         <details class="panel">
           <summary>{en ? label.replace(/^Ciclo\b/i, 'Term') : label}</summary>
-          <div class="prose" lang="es" set:html={html}></div>
+          <div class="prose" lang={contentLanguage} set:html={html}></div>
         </details>
       ))}
     </div>
   </section>
-  <InfoRequest lang={lang} programSlug={slug} />
-  <div class="section measure"><a href={localizedPath('/reynosa/admisiones/', lang)}>{en ? 'See the admissions process' : 'Consulta el proceso de admisión'} →</a></div>
+  {!earlierProgram && <InfoRequest lang={lang} programSlug={slug} />}
+  <div class="section measure"><a href={admissionsPath}>{en ? 'See the admissions process' : 'Consulta el proceso de admisión'} →</a></div>
 </SiteLayout>
 
 <style>

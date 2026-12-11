@@ -1,5 +1,6 @@
 import programsData from '../data/programs.json';
 import newsData from '../data/news.json';
+import earlierCatalogue from '../data/earlier-catalogue.json';
 
 export type Language = 'es' | 'en';
 export type ContentBlock =
@@ -42,7 +43,7 @@ const translatedNames: Record<string, string> = {
   'seguridad-e-higiene-industrial': 'Industrial Safety and Hygiene',
 };
 
-interface Program {
+export interface Program {
   title: string;
   fullTitle: string;
   group: string;
@@ -56,6 +57,7 @@ interface Program {
 
 export const programs: Record<string, Program> = programsData;
 export const programEntries = Object.entries(programs);
+export const earlierPrograms: Record<string, Partial<Record<Language, Program>>> = earlierCatalogue.programs;
 export const news = Object.entries(newsData);
 
 export function programName(slug: string, lang: Language) {

@@ -1,0 +1,72 @@
+---
+import { localizedPath, type Language } from '../lib/site';
+
+interface Props {
+  lang: Language;
+  service: 'alumni' | 'library';
+}
+
+const { lang, service } = Astro.props;
+const en = lang === 'en';
+const alumni = service === 'alumni';
+const campuses = ['Culiacán', 'Los Mochis', 'Mante', 'Matamoros', 'Nuevo Laredo', 'Reynosa', 'San Fernando', 'Tampico', 'Victoria'];
+const levels = en ? ['High school', 'Undergraduate', 'Postgraduate'] : ['Bachillerato', 'Licenciatura', 'Posgrado'];
+const title = alumni
+  ? (en ? 'Open the official alumni registration' : 'Abrir el registro oficial de exalumnos')
+  : (en ? 'Sign in to the official library' : 'Entrar a la biblioteca oficial');
+---
+
+<details class="campus-access" id={alumni ? 'registro' : 'acceso'}>
+  <summary class="button">{title}</summary>
+  <div class="campus-access__body">
+    <p id={`${service}-availability`}>{alumni
+      ? (en ? 'Online registration is currently unavailable.' : 'El registro en línea aún no está disponible.')
+      : (en ? 'Online sign-in is currently unavailable.' : 'El acceso en línea aún no está disponible.')}</p>
+    {alumni ? (
+      <fieldset disabled aria-describedby={`${service}-availability`}>
+        <legend>{en ? 'Alumni registration' : 'Registro de exalumnos'}</legend>
+        <div class="fields">
+          <label>{en ? 'Full name' : 'Nombre completo'}<input autocomplete="name" required /></label>
+          <label>{en ? 'Email' : 'Correo electrónico'}<input type="email" autocomplete="email" required /></label>
+          <label>{en ? 'Phone / WhatsApp' : 'Teléfono / WhatsApp'}<input type="tel" autocomplete="tel" required /></label>
+          <label>Campus<select><option value="">{en ? 'Select campus' : 'Selecciona un campus'}</option>{campuses.map(campus => <option>{campus}</option>)}</select></label>
+          <label>{en ? 'Graduation year' : 'Año de graduación'}<input inputmode="numeric" pattern="[0-9]{4}" maxlength="4" /></label>
+          <label>{en ? 'Level of study' : 'Nivel educativo'}<select><option value="">{en ? 'Select level' : 'Selecciona un nivel'}</option>{levels.map(level => <option>{level}</option>)}</select></label>
+          <label>{en ? 'Program' : 'Carrera'}<input /></label>
+          <label>{en ? 'Current occupation' : '¿A qué te dedicas ahora?'}<input /></label>
+          <label class="wide">{en ? 'Would you attend an alumni reunion?' : '¿Asistirías a una reunión de EXAVALLE?'}
+            <select><option value="">{en ? 'Select an answer' : 'Selecciona una respuesta'}</option><option>{en ? 'Yes' : 'Sí'}</option><option>No</option></select>
+          </label>
+        </div>
+        <label class="check"><input type="checkbox" required /><span>{en ? 'I accept the ' : 'Acepto el '}<a href={localizedPath('/aviso-de-privacidad/', lang)}>{en ? 'Privacy Notice' : 'Aviso de Privacidad'}</a>.</span></label>
+        <button class="button" type="button" disabled>{en ? 'Register' : 'Registrarme'}</button>
+      </fieldset>
+    ) : (
+      <fieldset disabled aria-describedby={`${service}-availability`}>
+        <legend>{en ? 'Student sign-in' : 'Acceso a alumnos'}</legend>
+        <div class="fields">
+          <label>{en ? 'Username or email' : 'Nombre de usuario o correo electrónico'}<input autocomplete="username" required /></label>
+          <label>{en ? 'Password' : 'Contraseña'}<input type="password" autocomplete="current-password" required /></label>
+        </div>
+        <label class="check"><input type="checkbox" />{en ? 'Remember me' : 'Recuérdame'}</label>
+        <button class="button" type="button" disabled>{en ? 'Sign in' : 'Iniciar sesión'}</button>
+      </fieldset>
+    )}
+  </div>
+</details>
+
+<style>
+  .campus-access { margin-top: 1.35rem; }
+  summary::-webkit-details-marker { display: none; }
+  summary { display: flex; width: fit-content; list-style: none; }
+  .campus-access__body { max-width: 760px; margin-top: 1.3rem; padding: clamp(1rem, 3vw, 1.8rem); border: 1px solid var(--line); border-radius: 12px; }
+  fieldset { border: 0; margin: 0; min-width: 0; padding: 0; }
+  legend { font-weight: 700; margin-bottom: 1rem; padding: 0; }
+  .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; }
+  .wide { grid-column: 1 / -1; }
+  label { display: grid; gap: .35rem; font-weight: 600; font-size: .95rem; }
+  input:not([type=checkbox]), select { width: 100%; min-height: 44px; background: var(--surface); color: var(--ink); border: 1px solid #8fa69a; border-radius: 6px; padding: .55rem; }
+  .check { display: flex; align-items: flex-start; gap: .5rem; margin-block: 1.1rem; font-weight: 400; }
+  .check input { margin-top: .32em; }
+  @media (max-width: 560px) { .fields { grid-template-columns: 1fr; } }
+</style>

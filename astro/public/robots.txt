@@ -1,7 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /wp-admin/
-Disallow: /wp-login.php
-Disallow: /xmlrpc.php
 
 Sitemap: https://uvb.edu.mx/sitemap-index.xml
