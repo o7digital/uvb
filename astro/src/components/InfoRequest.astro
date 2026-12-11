@@ -15,33 +15,33 @@ const options = content.programOptions.map(title => {
   return { value: title, text: entry ? programName(entry[0], lang) : title, selected: entry?.[0] === programSlug && Boolean(programSlug) };
 });
 const labels = en
-  ? { name: 'Full name', email: 'Email', phone: 'Phone / WhatsApp', program: 'Program of interest', message: 'Message', subject: 'UVB Reynosa information request' }
-  : { name: 'Nombre completo', email: 'Correo electrónico', phone: 'Teléfono / WhatsApp', program: 'Programa de interés', message: 'Mensaje', subject: 'Solicitud de información UVB Reynosa' };
+  ? { name: 'Full name', email: 'Email', phone: 'Phone / WhatsApp', program: 'Program of interest', message: 'Message' }
+  : { name: 'Nombre completo', email: 'Correo electrónico', phone: 'Teléfono / WhatsApp', program: 'Programa de interés', message: 'Mensaje' };
 ---
 
 <section id="solicitud" class="section section--tone">
   <div class="measure">
     <h2>{title ?? (en ? 'Request information' : 'Solicita información')}</h2>
-    <p>{en ? 'Complete the form to prepare an email for Admissions. Review and send it using your email app.' : 'Completa el formulario para preparar un correo a Admisiones. Podrás revisarlo y enviarlo desde tu aplicación de correo.'}</p>
-    <form method="post" data-info-request data-recipient={admissionsEmail} data-subject={labels.subject}>
+    <p>{en ? 'Complete the form to send your request to Admissions.' : 'Completa el formulario para enviar tu solicitud a Admisiones.'}</p>
+    <form method="post" data-info-request data-lang={lang}>
       <div class="fields">
         <label>{labels.name}
-          <input name="name" data-label={labels.name} autocomplete="name" maxlength="120" required />
+          <input name="name" autocomplete="name" maxlength="120" required />
         </label>
         <label>{labels.email}
-          <input name="email" data-label={labels.email} type="email" autocomplete="email" maxlength="254" required />
+          <input name="email" type="email" autocomplete="email" maxlength="254" required />
         </label>
         <label>{labels.phone}
-          <input name="phone" data-label={labels.phone} type="tel" autocomplete="tel" maxlength="30" required />
+          <input name="phone" type="tel" autocomplete="tel" maxlength="30" required />
         </label>
         <label>{labels.program}
-          <select name="program" data-label={labels.program} required>
+          <select name="program" required>
             <option value="">{en ? 'Choose a program' : 'Selecciona un programa'}</option>
             {options.map(option => <option value={option.value} selected={option.selected}>{option.text}</option>)}
           </select>
         </label>
         <label class="wide">{labels.message}
-          <textarea name="message" data-label={labels.message} rows="4" maxlength="1000" required></textarea>
+          <textarea name="message" rows="4" maxlength="1000" required></textarea>
         </label>
       </div>
       <label class="privacy">
@@ -49,34 +49,30 @@ const labels = en
         <span>{en ? 'I have read and accept the ' : 'He leído y acepto el '}<a href={localizedPath('/aviso-de-privacidad/', lang)}>{en ? 'Privacy Notice' : 'Aviso de Privacidad'}</a>.</span>
       </label>
       <div class="actions">
-        <button type="submit" class="button" disabled>{en ? 'Open email draft' : 'Abrir borrador de correo'}</button>
+        <button type="submit" class="button" disabled>{en ? 'Send request' : 'Enviar solicitud'}</button>
         <a class="button button--outline" href={whatsappUrl(lang)} target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
-      <p class="direct" data-draft-link hidden role="status">
-        {en ? 'Email draft ready.' : 'Borrador preparado.'}
-        <a>{en ? 'Open the draft again' : 'Volver a abrir el borrador'}</a>
-      </p>
+      <p class="direct uvb-form-status" role="status"></p>
       <p class="direct">{en ? 'You can also write to ' : 'También puedes escribir a '}<a href={`mailto:${admissionsEmail}`}>{admissionsEmail}</a>.</p>
     </form>
   </div>
 </section>
 
 <script>
-  for (const form of document.querySelectorAll<HTMLFormElement>('[data-info-request]')) {
-    const status = form.querySelector<HTMLElement>('[data-draft-link]');
-    const draftLink = status?.querySelector('a');
-    const submit = form.querySelector<HTMLButtonElement>('button[type="submit"]');
-    if (!status || !draftLink || !submit) continue;
+  import { mountIntakeForm } from '../lib/intake-form';
 
-    form.addEventListener('submit', event => {
-      event.preventDefault();
-      const fields = form.querySelectorAll<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>('[data-label]');
-      const body = Array.from(fields, field => `${field.dataset.label}: ${field.value.trim()}`).join('\r\n');
-      draftLink.href = `mailto:${form.dataset.recipient}?subject=${encodeURIComponent(form.dataset.subject ?? '')}&body=${encodeURIComponent(body)}`;
-      status.hidden = false;
-      draftLink.click();
-    });
-    submit.disabled = false;
+  for (const form of document.querySelectorAll<HTMLFormElement>('[data-info-request]')) {
+    mountIntakeForm(form, 'admissions', () => {
+      const data = new FormData(form);
+      return {
+        name: String(data.get('name') ?? ''),
+        email: String(data.get('email') ?? ''),
+        phone: String(data.get('phone') ?? ''),
+        program: String(data.get('program') ?? ''),
+        message: String(data.get('message') ?? ''),
+        consent: Boolean(form.querySelector('input[type="checkbox"]:checked')),
+      };
+    }, { lang: form.dataset.lang === 'en' ? 'en' : 'es' });
   }
 </script>
 
@@ -90,5 +86,6 @@ const labels = en
   .privacy { display: flex; align-items: flex-start; gap: .5rem; margin-top: 1.1rem; font-weight: 400; }
   .privacy input { margin-top: .32em; }
   .direct { margin-top: .9rem; overflow-wrap: anywhere; }
+  .uvb-form-status:empty { display: none; }
   @media (max-width: 560px) { .fields { grid-template-columns: 1fr; } }
 </style>
