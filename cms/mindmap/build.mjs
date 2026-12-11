@@ -1,0 +1,1 @@
+import {build} from 'esbuild';import {copyFile} from 'node:fs/promises';await build({entryPoints:['browser.tsx'],bundle:true,format:'esm',platform:'browser',target:['es2022'],jsx:'automatic',minify:true,define:{'process.env.NODE_ENV':'"production"'},legalComments:'eof',outfile:'../public/mindmap.js'});await copyFile('mindmap.css','../public/mindmap.css');

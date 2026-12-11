@@ -1,0 +1,14 @@
+FROM node:24-alpine AS build
+WORKDIR /app
+COPY mindmap/ mindmap/
+RUN npm ci --prefix mindmap && npm --prefix mindmap run build
+
+FROM node:24-alpine
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev
+COPY server.mjs content.mjs directus.mjs ./
+COPY public/ public/
+COPY --from=build /app/public/mindmap.js /app/public/mindmap.css ./public/
+USER node
+CMD ["node", "server.mjs"]

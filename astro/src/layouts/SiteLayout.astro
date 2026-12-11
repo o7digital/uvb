@@ -1,4 +1,5 @@
 ---
+import Olivia from '../components/Olivia.astro';
 import '../styles/site.css';
 import content from '../data/institutional.json';
 import {
@@ -100,6 +101,7 @@ const menu = campus
       <div class="shell footer-end"><a href={local('/aviso-de-privacidad/')}>{en ? 'Privacy notice' : 'Aviso de privacidad'}</a></div>
     </footer>
     <a class="whatsapp" href={whatsappUrl(lang)} target="_blank" rel="noopener noreferrer" aria-label={en ? 'Contact UVB on WhatsApp' : 'Contactar a la UVB por WhatsApp'}>WhatsApp</a>
+    <Olivia {lang} />
   </body>
 </html>
 

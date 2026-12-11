@@ -1,0 +1,7 @@
+---
+const studio = import.meta.env.PUBLIC_UVB_STUDIO_URL;
+if (studio) return Astro.redirect(studio);
+---
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>UVB Studio</title></head>
+<body><main><h1>UVB Studio</h1><p>Acceso editorial en el entorno de revisión.</p><a href="/">Volver a la UVB</a></main></body></html>

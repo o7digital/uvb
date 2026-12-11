@@ -1,5 +1,5 @@
 {
-  "installCommand": "npm --prefix astro install",
+  "installCommand": "npm --prefix cms ci && npm --prefix astro ci",
   "buildCommand": "npm --prefix astro run build",
   "outputDirectory": "astro/dist",
   "cleanUrls": true,

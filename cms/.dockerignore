@@ -1,0 +1,4 @@
+node_modules
+mindmap/node_modules
+directus
+*.test.mjs

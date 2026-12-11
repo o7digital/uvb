@@ -5,3 +5,8 @@ astro/node_modules/
 astro/dist/
 astro/.astro/
 /public/
+/cms/public/mindmap.js
+/cms/public/mindmap.css
+/services/olivia/knowledge/
+/services/olivia/core/
+__pycache__/

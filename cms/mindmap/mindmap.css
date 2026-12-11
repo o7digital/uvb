@@ -1,0 +1,216 @@
+.mindmap-module {
+  min-width: 0;
+}
+.mindmap-toolbar,
+.mindmap-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+.mindmap-toolbar select,
+.mindmap-tools select {
+  padding: 10px;
+  border: 1px solid #a2adbd;
+  border-radius: 8px;
+  background: #fff;
+  color: #20334e;
+}
+.mindmap-toolbar [role="status"] {
+  font-size: 12px;
+  color: #596b82;
+}
+.mindmap-workbench {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 16px;
+}
+.mindmap-main {
+  min-width: 0;
+}
+.mindmap-tools [aria-pressed="true"] {
+  background: #223e5b;
+  color: #fff;
+}
+.mindmap-hint {
+  font-size: 12px;
+  color: #65758b;
+  min-height: 32px;
+}
+.mindmap-viewport {
+  height: 640px;
+  overflow: auto;
+  border: 1px solid #ccd6e2;
+  border-radius: 16px;
+  background: #f8fafc;
+  overscroll-behavior: contain;
+}
+.mindmap-canvas {
+  width: 2400px;
+  height: 1600px;
+  transform-origin: 0 0;
+  position: relative;
+  background-image: radial-gradient(#ccd6e2 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.mindmap-lines {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+.mindmap-lines g {
+  pointer-events: stroke;
+  cursor: pointer;
+}
+.mindmap-lines path {
+  stroke: #8e9fb2;
+  stroke-width: 9;
+  fill: none;
+}
+.mindmap-lines g.selected path {
+  stroke: #a36d44;
+}
+.mindmap-lines text {
+  font: 16px sans-serif;
+  fill: #223e5b;
+  stroke: none;
+  pointer-events: all;
+}
+.mindmap-lines polyline {
+  fill: none;
+  stroke: #9a704d;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.mindmap-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 245px;
+  min-height: 84px;
+  padding: 16px;
+  border: 2px solid #557d9f;
+  border-radius: 18px;
+  background: #e9f2fa;
+  color: #1f3d58;
+  display: grid;
+  gap: 8px;
+  text-align: center;
+  cursor: grab;
+  touch-action: none;
+  box-shadow: 0 8px 24px #19334b12;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.mindmap-node small {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+.mindmap-node strong {
+  font-size: 17px;
+}
+.mindmap-node.root {
+  border-radius: 50px;
+  min-height: 110px;
+  background: #223e5b;
+  color: white;
+}
+.mindmap-node.coffee {
+  background: #f5eee5;
+  border-color: #a5805e;
+  color: #65452b;
+}
+.mindmap-node.green {
+  background: #ebf4ee;
+  border-color: #69977c;
+  color: #2a5641;
+}
+.mindmap-node.rose {
+  background: #f9ecef;
+  border-color: #b47b88;
+  color: #7a4654;
+}
+.mindmap-node.selected,
+.mindmap-node.origin {
+  outline: 4px solid #c4a171;
+  outline-offset: 5px;
+}
+.mindmap-inspector {
+  padding: 20px;
+  border: 1px solid #d5dce6;
+  border-radius: 14px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-self: start;
+}
+.mindmap-inspector h2 {
+  font-size: 18px;
+}
+.mindmap-inspector p {
+  font-size: 12px;
+  color: #65758b;
+}
+.mindmap-inspector .nd-button {
+  justify-content: center;
+  white-space: normal;
+}
+.mindmap-error {
+  padding: 14px;
+  background: #fff0ef;
+  border: 1px solid #dc9a98;
+  border-radius: 10px;
+  color: #933d3d;
+}
+.mindmap-inspector hr {
+  border: 0;
+  border-top: 1px solid #d5dce6;
+  width: 100%;
+}
+@media (max-width: 1100px) {
+  .mindmap-workbench {
+    grid-template-columns: 1fr;
+  }
+  .mindmap-inspector {
+    max-width: 100%;
+  }
+  .mindmap-viewport {
+    height: 500px;
+  }
+}
+.mindmap-inspector,
+.mindmap-inspector h2,
+.mindmap-inspector h3,
+.mindmap-inspector .nd-field {
+  color: #20334e;
+}
+.mindmap-inspector input,
+.mindmap-inspector textarea,
+.mindmap-inspector select {
+  background: #f8fafc;
+  color: #20334e;
+  border-color: #b9c8d8;
+  color-scheme: light;
+}
+.mindmap-hint,
+.mindmap-toolbar [role="status"] {
+  color: #8294ab;
+}
+
+.mindmap-module {
+  padding: 28px;
+}
+@media (max-width: 700px) {
+  .mindmap-module {
+    padding: 14px;
+  }
+}
+
+.mindmap-module{font-family:Arial,sans-serif;color:#20334e;background:#f3f6fa;border-radius:16px;box-sizing:border-box}.mindmap-module *{box-sizing:border-box}.mindmap-module .module-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}.mindmap-module h1{font-size:28px;color:#20334e}.mindmap-module .nd-button{border:1px solid #c6d0dc;border-radius:8px;background:#fff;color:#20334e;padding:10px 14px;font:600 12px Arial;cursor:pointer}.mindmap-module .nd-button.primary{background:#25445f;color:white}.mindmap-module button:disabled{opacity:.45;cursor:default}.mindmap-module .nd-field{display:flex;flex-direction:column;gap:8px;font-size:13px}.mindmap-module input,.mindmap-module textarea,.mindmap-module select{font:14px Arial;padding:10px;border:1px solid #b9c8d8;border-radius:8px}.mindmap-module .eyebrow{font-size:11px;letter-spacing:2px;color:#8e6945}.mindmap-module .mindmap-node{font-family:Arial,sans-serif}.mindmap-drafts{padding:24px;background:#f3f6fa;color:#20334e;border-radius:14px;font-family:Arial,sans-serif}.mindmap-drafts input,.mindmap-drafts textarea{display:block;width:100%;border:1px solid #b9c8d8;border-radius:8px;padding:12px;background:white;color:#20334e;margin:12px 0}.mindmap-drafts button{border:1px solid #b9c8d8;border-radius:8px;padding:10px 14px;background:white;color:#20334e;margin:6px}.mindmap-drafts textarea{min-height:320px}.mindmap-drafts-list{display:flex;flex-wrap:wrap;gap:8px}
+
+.mindmap-toolbar select{max-width:100%}.mindmap-drafts button{max-width:100%;overflow-wrap:anywhere}
+
+.mindmap-access{max-width:760px;padding:clamp(20px,4vw,40px);border:1px solid #c6d0dc;border-radius:16px;background:#f3f6fa;color:#20334e;font:16px/1.6 Arial,sans-serif}.mindmap-access h1{font-size:2rem;margin:16px 0}.mindmap-paid-badge{display:inline-block;border-radius:30px;padding:4px 12px;background:#e1e8f4;font-weight:600}.mindmap-access-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.mindmap-access-actions a,.mindmap-access button{font:inherit;border:1px solid #25445f;border-radius:8px;padding:10px 16px;cursor:pointer;background:white;color:#20334e}.mindmap-access-actions a{background:#25445f;color:white;text-decoration:none}.mindmap-access a:focus-visible,.mindmap-access button:focus-visible{outline:3px solid #527fab;outline-offset:3px}

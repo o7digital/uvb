@@ -1,0 +1,43 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: uvb-olivia36-db
+    restart: unless-stopped
+    mem_limit: 256m
+    env_file: .env.db
+    volumes: ["uvb-olivia36-db:/var/lib/postgresql/data", "./init.sql:/docker-entrypoint-initdb.d/01-vector.sql:ro"]
+    networks: [private]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  api:
+    build: .
+    image: uvb-olivia36:local
+    container_name: uvb-olivia36
+    restart: unless-stopped
+    mem_limit: 512m
+    env_file: .env
+    ports: ["127.0.0.1:8142:8093"]
+    depends_on:
+      postgres: {condition: service_healthy}
+    networks:
+      private: {}
+      proxy:
+        aliases: [uvb-olivia36]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8093/health',timeout=5)"]
+      interval: 15s
+      timeout: 6s
+      retries: 15
+      start_period: 120s
+networks:
+  private:
+    ipam:
+      config: [{subnet: "10.246.79.0/28"}]
+  proxy:
+    external: true
+    name: mailcowdockerized_mailcow-network
+volumes:
+  uvb-olivia36-db: {}

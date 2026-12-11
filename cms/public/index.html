@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UVB Studio</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/mindmap.css"></head>
+<body>
+  <main id="login" class="login" hidden>
+    <p class="brand">UVB <span>Studio</span></p>
+    <h1>Acceso editorial</h1>
+    <form id="sign-in">
+      <label>Correo electrónico<input name="email" type="email" autocomplete="username" required></label>
+      <label>Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
+      <button type="submit">Entrar</button>
+    </form>
+    <p id="login-status" role="alert"></p>
+  </main>
+  <div class="workspace" id="workspace" hidden>
+    <aside>
+      <p class="brand">UVB <span>Studio</span></p>
+      <nav aria-label="Secciones">
+        <button data-view="editor" aria-current="page">Editor visual</button>
+        <button data-view="map">Mapa mental</button>
+        <button data-view="newsletter">Boletín</button>
+        <button data-view="social">Redes sociales</button>
+      </nav>
+      <a id="open-preview" target="_blank" rel="noopener noreferrer">Ver sitio de prueba ↗</a>
+      <button id="logout" class="secondary">Cerrar sesión</button>
+    </aside>
+    <main class="main">
+      <p id="status" role="status" class="status"></p>
+      <section id="screen"></section>
+    </main>
+  </div>
+  <script type="module" src="/studio.js"></script>
+</body>
+</html>

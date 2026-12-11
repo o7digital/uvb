@@ -1,0 +1,37 @@
+---
+import '../styles/olivia.css';
+const { lang = 'es' } = Astro.props;
+const en = lang === 'en';
+const copy = en ? {
+  open: 'Talk to Olivia IA', sub: 'UVB virtual assistant', greeting: 'Hello, I’m Olivia IA. How can I help you with UVB?',
+  close: 'Close', send: 'Send', prompt: 'Your question…', consent: 'I agree that Olivia may process my messages to answer my question.',
+  privacy: 'Privacy notice', reset: 'New conversation', online: 'Online', offline: 'Unavailable', checking: 'Connecting…',
+  thinking: 'Olivia is typing…', error: 'Olivia is temporarily unavailable. Please try again or contact Admissions.', sources: 'UVB sources',
+} : {
+  open: 'Hablar con Olivia IA', sub: 'Asistente virtual de la UVB', greeting: 'Hola, soy Olivia IA. ¿En qué puedo ayudarte sobre la UVB?',
+  close: 'Cerrar', send: 'Enviar', prompt: 'Tu pregunta…', consent: 'Acepto que Olivia procese mis mensajes para responder mi consulta.',
+  privacy: 'Aviso de Privacidad', reset: 'Nueva conversación', online: 'En línea', offline: 'No disponible', checking: 'Conectando…',
+  thinking: 'Olivia está escribiendo…', error: 'Olivia no está disponible por el momento. Inténtalo de nuevo o contacta a Admisiones.', sources: 'Fuentes de la UVB',
+};
+---
+<div data-olivia data-engine="olivia-v3.6" data-language={lang} data-copy={JSON.stringify(copy)}>
+  <button class="olivia-launcher" type="button" data-open aria-label={copy.open} aria-haspopup="dialog" aria-controls="olivia-dialog">
+    <span class="olivia-avatar" aria-hidden="true">O</span>
+    <span class="olivia-launcher-name">Olivia IA <span class="olivia-presence" data-presence="checking">{copy.checking}</span></span>
+    <span class="olivia-spark" aria-hidden="true">✧</span>
+  </button>
+  <dialog id="olivia-dialog" class="olivia-dialog" aria-labelledby="olivia-title">
+    <div class="olivia-header">
+      <div><h2 id="olivia-title">Olivia <span>IA</span></h2><p>{copy.sub}</p><span class="olivia-presence" data-presence="checking">{copy.checking}</span></div>
+      <button type="button" data-close aria-label={copy.close}>×</button>
+    </div>
+    <div class="olivia-messages" data-messages role="log" aria-live="polite"></div>
+    <p class="olivia-status" data-status role="status"></p>
+    <form class="olivia-form" method="post">
+      <label class="olivia-consent"><input type="checkbox" required /><span>{copy.consent} <a href={en ? '/en/aviso-de-privacidad/' : '/aviso-de-privacidad/'}>{copy.privacy}</a></span></label>
+      <div class="olivia-composer"><textarea name="message" placeholder={copy.prompt} aria-label={copy.prompt} rows="2" maxlength="2000" enterkeyhint="send" required></textarea><button type="submit" disabled>{copy.send} ↗</button></div>
+    </form>
+    <div class="olivia-bottom"><span>Olivia IA</span><button type="button" data-reset>{copy.reset}</button></div>
+  </dialog>
+</div>
+<script>import '../scripts/olivia';</script>
