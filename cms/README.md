@@ -4,9 +4,11 @@ El [Studio UVB](https://studio-dev-66e2c5b8.up.railway.app) y [Directus](https:/
 
 ## Edición
 
-1. Abre el Editor visual y elige una página.
-2. Haz clic en un texto marcado para editarlo en el diseño de Astro. Haz clic en una imagen marcada para subir su reemplazo.
-3. Revisa el resultado en ordenador, tableta o móvil. Guarda el borrador o elige **Actualizar vista previa** para preparar los cambios y solicitar el despliegue de `dev2`.
+1. Abre el Editor visual. En **Navegar**, haz clic en Reynosa o Tampico y sigue el menú, las fichas y los enlaces del campus. **Buscar página** permite llegar directamente a las páginas del campus seleccionado.
+2. Activa **Editar** y selecciona el elemento en su posición dentro de la página. Puedes editar textos, enlaces y textos de ayuda de los formularios, o reemplazar imágenes y fondos desde el inspector.
+3. Revisa el resultado en ordenador, tableta o móvil. Los cambios aún sin guardar se conservan al cambiar de página dentro del Editor visual. **Guardar borrador** guarda la página abierta; **Actualizar vista previa** prepara sus cambios y solicita el despliegue de `dev2`.
+
+La vista previa incluye 34 páginas públicas de Tampico bajo `/tampico/`. Se construyen cuando `UVB_TAMPICO_PREVIEW=true` en `dev2` y quedan fuera del sitemap. Studio guarda estas ediciones en Directus para la vista previa de Astro. El portal existente de Tampico mantiene su propio despliegue.
 
 El Studio se autentica con Directus y guarda con el token del editor. La identidad de compilación tiene acceso a la colección de publicaciones y a las imágenes. Los borradores e inscripciones se guardan en colecciones privadas. Astro copia los recursos seleccionados durante la compilación. Las correcciones publicadas pasan a la vista previa cuando Vercel completa la compilación.
 

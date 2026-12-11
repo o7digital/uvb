@@ -49,3 +49,42 @@ th,td { padding:8px; text-align:left; border-bottom:1px solid var(--line); overf
   aside nav { display:flex; flex-wrap:wrap; margin:.5rem 0; }
   aside a,aside > button { display:inline-block; margin:.35rem; }
 }
+
+.editor-header, .editor-nav, .campus-tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem;
+}
+.editor-header { justify-content: space-between; margin-bottom: .5rem; }
+.editor-header h1 { margin-bottom: .35rem; }
+#editor-page-name { color: #3e6050; margin: 0; }
+.editor-actions, .editor-modes, .editor-devices { margin-bottom: 0; }
+.campus-tabs { padding: .65rem 0; }
+.campus-tabs [data-current] { background: var(--green); border-color: var(--green); color: white; }
+.editor-nav { border-top: 1px solid var(--line); padding-top: .65rem; }
+.editor-devices { margin-inline-start: auto; }
+.editor-help { margin: .65rem 0; color: #3e6050; }
+.editor-workarea { display: flex; align-items: flex-start; gap: .75rem; }
+.editor-workarea .viewport { flex: 1; min-width: 0; }
+.editor-workarea .viewport[aria-busy="true"] iframe { visibility: hidden; }
+.preview-loading { grid-area: 1 / 1; padding: 1rem; align-self: start; }
+.viewport iframe { grid-area: 1 / 1; }
+.viewport[aria-busy="false"] .preview-loading { display: none; }
+.inspector { flex: 0 0 220px; display: grid; gap: .6rem; margin-bottom: 0; }
+.inspector p { margin: 0; font-weight: 650; }
+.inspector .tools { margin-bottom: 0; }
+.inspector input { width: 100%; }
+#page-browser { position: relative; }
+#page-browser summary { cursor: pointer; border: 1px solid var(--line); border-radius: 7px; padding: .55rem .9rem; background: white; color: var(--green); }
+#page-browser[open] { width: min(100%, 360px); }
+#page-browser label { margin-top: .6rem; }
+#search-pages { width: 100%; margin-bottom: .5rem; }
+#page-results { max-height: 230px; overflow: auto; padding: .55rem; border: 1px solid var(--line); border-radius: 7px; background: white; }
+#page-results h2 { font-size: .85rem; margin: .5rem 0 .25rem; }
+#page-results button { display: block; width: 100%; padding: .35rem .5rem; text-align: left; border: 0; }
+#page-results button[aria-current] { background: #d7eee0; }
+@media (max-width: 860px) {
+  .editor-workarea { flex-direction: column-reverse; }
+  .editor-workarea .viewport, .inspector { width: 100%; flex: auto; }
+}

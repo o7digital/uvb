@@ -5,5 +5,5 @@ import studioBuild from '../cms/site-build.mjs';
 export default defineConfig({
   site: 'https://uvb.edu.mx',
   output: 'static',
-  integrations: [sitemap(), studioBuild()],
+  integrations: [sitemap({ filter: page => !new URL(page).pathname.startsWith('/tampico/') }), studioBuild()],
 });

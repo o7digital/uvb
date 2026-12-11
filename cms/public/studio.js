@@ -1,3 +1,5 @@
+import { mountVisualEditor } from './visual-editor.js';
+
 const byId = id => document.getElementById(id);
 const screen = byId('screen');
 const notice = byId('status');
@@ -5,7 +7,6 @@ let profile;
 let current;
 let unmount;
 let dirty = false;
-let pageChange;
 const setStatus = (message, error = false) => {
   notice.textContent = message;
   notice.toggleAttribute('data-error', error);
@@ -104,103 +105,10 @@ for (const button of document.querySelectorAll('[data-view]')) {
 async function editor() {
   const pages = await request('/api/pages');
   if (current !== 'editor') return;
-  screen.innerHTML = `<h1>Editor visual</h1>
-    <div class="toolbar"><label>Página<select id="page-select">${pages.sort((a,b) => a.path.localeCompare(b.path)).map(page => `<option value="${html(page.id)}">${html(page.path + ' · ' + page.title)}</option>`).join('')}</select></label>
-    <button id="save-page" type="button">Guardar borrador</button><button id="publish-page" type="button" class="secondary">Actualizar vista previa</button></div>
-    <div class="tools"><button data-width="100%" aria-pressed="true" class="secondary">Ordenador</button><button data-width="768px" aria-pressed="false" class="secondary">Tableta</button><button data-width="390px" aria-pressed="false" class="secondary">Móvil</button>
-    <button id="toggle-edit" class="secondary" aria-pressed="true">Editar</button><button id="bold" class="secondary"><strong>Negrita</strong></button><button id="italic" class="secondary"><em>Cursiva</em></button></div>
-    <div class="viewport"><iframe id="visual" title="Página de UVB" sandbox="allow-same-origin"></iframe></div>
-    <input type="file" id="image-file" accept="image/jpeg,image/png,image/webp,image/avif" hidden>`;
-  const frame = byId('visual');
-  const select = byId('page-select');
-  const choose = byId('image-file');
-  let page;
-  let selected;
-  let edits = {};
-  let editing = true;
-  const switchPage = () => {
-    if (dirty && !confirm('¿Descartar los cambios sin guardar?')) { select.value = page.id; return; }
-    page = pages.find(row => row.id === select.value);
-    frame.src = '/api/preview/' + page.id;
-    edits = {};
-    dirty = false;
-    selected = null;
-  };
-  select.addEventListener('change', switchPage);
-  frame.addEventListener('load', () => {
-    const doc = frame.contentDocument;
-    const outline = doc.createElement('style');
-    outline.textContent = '[data-uvb-field][contenteditable],img[data-uvb-editing]{outline:1px dashed #0b8a47;outline-offset:2px}[data-uvb-field]:focus{outline:2px solid #08783b}img[data-uvb-editing]{cursor:pointer}';
-    doc.head.append(outline);
-    const nodes = [...doc.querySelectorAll('[data-uvb-field]')];
-    if (!nodes.length) setStatus('Los campos aparecerán cuando se cargue la vista previa de Astro.', true);
-    pageChange = () => {
-      for (const node of nodes) {
-        if (node.tagName === 'IMG') node.toggleAttribute('data-uvb-editing', editing);
-        else node.contentEditable = editing ? 'true' : 'false';
-      }
-    };
-    pageChange();
-    doc.addEventListener('click', event => {
-      if (event.target.closest('a,button')) event.preventDefault();
-      const image = event.target.closest('img[data-uvb-field]');
-      if (image && editing) { selected = image; choose.click(); }
-    });
-    doc.addEventListener('paste', event => {
-      if (!editing || !event.target.closest('[data-uvb-field]')) return;
-      event.preventDefault();
-      doc.execCommand('insertText', false, event.clipboardData.getData('text/plain'));
-    });
-    doc.addEventListener('input', event => {
-      const field = event.target.closest('[data-uvb-field]');
-      if (!field) return;
-      edits[field.dataset.uvbField] = { type: 'text', value: field.innerHTML };
-      dirty = true;
-    });
+  mountVisualEditor(screen, pages, {
+    request, notice: setStatus, previewOrigin: profile.preview,
+    markDirty: changed => { dirty = changed; },
   });
-  for (const control of screen.querySelectorAll('[data-width]')) {
-    control.addEventListener('click', () => {
-      frame.style.width = control.dataset.width;
-      frame.style.maxWidth = '100%';
-      for (const option of screen.querySelectorAll('[data-width]')) option.setAttribute('aria-pressed', String(option === control));
-    });
-  }
-  byId('toggle-edit').addEventListener('click', event => {
-    editing = !editing;
-    event.currentTarget.setAttribute('aria-pressed', String(editing));
-    pageChange?.();
-  });
-  for (const [id, command] of [['bold', 'bold'], ['italic', 'italic']]) {
-    const button = byId(id);
-    button.addEventListener('mousedown', event => event.preventDefault());
-    button.addEventListener('click', () => { if (editing) frame.contentDocument.execCommand(command); });
-  }
-  choose.addEventListener('change', () => {
-    const file = choose.files[0];
-    const image = selected;
-    if (!file || !image) return;
-    void task(async () => {
-      const data = new FormData();
-      data.set('file', file);
-      const { id } = await request('/api/images', data);
-      image.src = location.origin + '/api/image/' + id;
-      image.removeAttribute('srcset');
-      edits[image.dataset.uvbField] = { type: 'image', value: id };
-      dirty = true;
-      choose.value = '';
-    });
-  });
-  async function save(publish) {
-    const result = await request('/api/pages/' + page.id, { revision: page.revision, changes: edits, publish });
-    page.revision = result.revision;
-    dirty = false;
-    edits = {};
-    setStatus(result.publication === 'queued' ? 'Cambios guardados. Se está preparando la vista previa.' :
-      publish ? 'Contenido listo para el próximo despliegue de la vista previa.' : 'Borrador guardado en Directus.');
-  }
-  byId('save-page').addEventListener('click', event => void task(() => save(false), event.currentTarget));
-  byId('publish-page').addEventListener('click', event => void task(() => save(true), event.currentTarget));
-  switchPage();
 }
 
 function draftEditor(target, rows, endpoint, profiles) {

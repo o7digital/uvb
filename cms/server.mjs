@@ -2,7 +2,7 @@ import { createServer } from 'node:http';
 import { createHash, randomBytes, randomUUID, timingSafeEqual } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { directusClient } from './directus.mjs';
-import { cleanRichText, inspectPage, pageId } from './content.mjs';
+import { cleanLink, cleanRichText, inspectPage, pageId } from './content.mjs';
 
 const api = directusClient(process.env.DIRECTUS_URL);
 const preview = new URL(process.env.PREVIEW_URL);
@@ -15,6 +15,7 @@ const guid = /^[a-f\d-]{36}$/i;
 const pageKey = /^[a-f\d]{32}$/;
 const assets = new Map([
   ['/', ['index.html', 'text/html']], ['/studio.js', ['studio.js', 'text/javascript']],
+  ['/visual-editor.js', ['visual-editor.js', 'text/javascript']],
   ['/style.css', ['style.css', 'text/css']], ['/mindmap.js', ['mindmap.js', 'text/javascript']],
   ['/mindmap.css', ['mindmap.css', 'text/css']],
 ]);
@@ -191,7 +192,7 @@ const server = createServer(async (req, res) => {
       const id = path.split('/').at(-1);
       const { page, html } = await companion(id);
       const row = await call(items('pages', id));
-      const images = new Map(Object.values(row.draft ?? {}).filter(field => field.type === 'image' && guid.test(field.value)).map(field => [field.value, own + '/api/image/' + field.value]));
+      const images = new Map(Object.values(row.draft ?? {}).filter(field => ['image', 'background'].includes(field.type) && guid.test(field.value)).map(field => [field.value, own + '/api/image/' + field.value]));
       const rendered = inspectPage(html, page.path, row.draft ?? {}, { annotate: true, images }).html;
       res.setHeader('Content-Security-Policy', `default-src 'none'; img-src ${preview.origin} ${own} data:; style-src ${preview.origin} 'unsafe-inline'; font-src ${preview.origin} data:; media-src ${preview.origin}; base-uri ${preview.origin}; frame-ancestors 'self'; form-action 'none'`);
       res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
@@ -209,12 +210,19 @@ const server = createServer(async (req, res) => {
         const edits = { ...(row.draft ?? {}) };
         for (const [key, edit] of Object.entries(payload.changes ?? {})) {
           allow(fields[key] && edit?.type === fields[key].type);
-          if (edit.type === 'image') {
+          if (['image', 'background'].includes(edit.type)) {
             allow(guid.test(edit.value));
             const file = await call('/files/' + edit.value + '?fields=type');
             allow(imageTypes.has(file.type));
           }
-          edits[key] = { type: edit.type, value: edit.type === 'text' ? cleanRichText(edit.value) : edit.value };
+          let value = edit.value;
+          if (edit.type === 'text') value = cleanRichText(value);
+          if (edit.type === 'link') {
+            value = cleanLink(value);
+            allow(value, 400, 'Usa un enlace válido.');
+          }
+          if (edit.type === 'placeholder') value = string(value, 240);
+          edits[key] = { type: edit.type, value };
         }
         const saved = await call(items('pages', id), { method: 'PATCH', body: { draft: edits, revision: row.revision + 1 } });
         if (!payload.publish) return { revision: saved.revision };

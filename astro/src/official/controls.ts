@@ -238,6 +238,8 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-uvb-form]')
       const password = form.querySelector<HTMLInputElement>('input[type="password"]');
       if (password) password.value = '';
     });
+  } else if (form.dataset.uvbForm === 'tampico-preview') {
+    form.addEventListener('submit', event => event.preventDefault());
   }
 }
 

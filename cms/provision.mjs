@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { homedir } from 'node:os';
 import { directusClient } from './directus.mjs';
 import { pageId } from './content.mjs';
-import officialPages from '../astro/src/official/pages.json' with { type: 'json' };
+import { studioPages } from '../astro/src/official/catalog.mjs';
 
 const url = 'https://directus-dev-ab5ce578.up.railway.app';
 const access = JSON.parse(await readFile(homedir() + '/.local/share/uvb-studio/access.json', 'utf8'));
@@ -40,7 +40,7 @@ async function seed(collection, items) {
   const missing = items.filter(row => !known.has(row.id));
   if (missing.length) await api('/items/' + collection, { method: 'POST', body: missing });
 }
-await seed('uvb_pages', Object.entries(officialPages).map(([path, page]) => ({
+await seed('uvb_pages', Object.entries(studioPages).map(([path, page]) => ({
   id: pageId(path), path, title: page.title, draft: {}, published: {}, revision: 0,
 })));
 await seed('uvb_social_profiles', [

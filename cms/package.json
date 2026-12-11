@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
-    "check": "node --check server.mjs && node --check public/studio.js && node --check site-build.mjs",
+    "check": "node --check server.mjs && node --check public/studio.js && node --check public/visual-editor.js && node --check site-build.mjs",
     "test": "node --test"
   },
   "dependencies": {

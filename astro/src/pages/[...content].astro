@@ -1,9 +1,9 @@
 ---
 import OfficialPage from '../official/OfficialPage.astro';
-import officialPages from '../official/pages.json';
+import { astroPages } from '../official/catalog.mjs';
 
 export function getStaticPaths() {
-  return Object.keys(officialPages)
+  return Object.keys(astroPages)
     .filter(path => path !== '/' && path !== '/reynosa/')
     .map(path => ({
       params: { content: path.slice(1, -1) },
