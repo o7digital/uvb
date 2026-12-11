@@ -16,72 +16,72 @@
       "permanent": true
     },
     {
-      "source": "/reynosa/acerca-de-la-uvb",
+      "source": "/reynosa/acerca-de-la-uvb/",
       "destination": "/reynosa/acerca-de-nosotros/",
       "permanent": true
     },
     {
-      "source": "/reynosa/aviso",
+      "source": "/reynosa/aviso/",
       "destination": "/aviso-de-privacidad/",
       "permanent": true
     },
     {
-      "source": "/en/reynosa/aviso",
+      "source": "/en/reynosa/aviso/",
       "destination": "/en/aviso-de-privacidad/",
       "permanent": true
     },
     {
-      "source": "/reynosa/ofertaeducativa/iis",
+      "source": "/reynosa/ofertaeducativa/iis/",
       "destination": "/reynosa/oferta-educativa/ingenieria-industrial-y-de-sistemas/",
       "permanent": true
     },
     {
-      "source": "/reynosa/ofertaeducativa/lani",
+      "source": "/reynosa/ofertaeducativa/lani/",
       "destination": "/reynosa/oferta-educativa/administracion-de-negocios-internacionales/",
       "permanent": true
     },
     {
-      "source": "/reynosa/ofertaeducativa/lcid",
+      "source": "/reynosa/ofertaeducativa/lcid/",
       "destination": "/reynosa/oferta-educativa/cirujano-dentista/",
       "permanent": true
     },
     {
-      "source": "/reynosa/ofertaeducativa/lcli",
+      "source": "/reynosa/ofertaeducativa/lcli/",
       "destination": "/reynosa/oferta-educativa/comercio-y-logistica-internacional/",
       "permanent": true
     },
     {
-      "source": "/reynosa/ofertaeducativa/lcpf",
+      "source": "/reynosa/ofertaeducativa/lcpf/",
       "destination": "/reynosa/oferta-educativa/contaduria-publica-y-finanzas/",
       "permanent": true
     },
     {
-      "source": "/reynosa/ofertaeducativa/ld",
+      "source": "/reynosa/ofertaeducativa/ld/",
       "destination": "/reynosa/oferta-educativa/derecho/",
       "permanent": true
     },
     {
-      "source": "/reynosa/ofertaeducativa/ldcg",
+      "source": "/reynosa/ofertaeducativa/ldcg/",
       "destination": "/reynosa/oferta-educativa/diseno-y-comunicacion-grafica/",
       "permanent": true
     },
     {
-      "source": "/reynosa/ofertaeducativa/lf",
+      "source": "/reynosa/ofertaeducativa/lf/",
       "destination": "/reynosa/oferta-educativa/fisioterapia/",
       "permanent": true
     },
     {
-      "source": "/reynosa/ofertaeducativa/lmed",
+      "source": "/reynosa/ofertaeducativa/lmed/",
       "destination": "/reynosa/oferta-educativa/medicina/",
       "permanent": true
     },
     {
-      "source": "/reynosa/ofertaeducativa/lps",
+      "source": "/reynosa/ofertaeducativa/lps/",
       "destination": "/reynosa/oferta-educativa/psicologia/",
       "permanent": true
     },
     {
-      "source": "/reynosa/ofertaeducativa/preparatoria",
+      "source": "/reynosa/ofertaeducativa/preparatoria/",
       "destination": "/reynosa/oferta-educativa/preparatoria/",
       "permanent": true
     }
