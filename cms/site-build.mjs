@@ -50,10 +50,9 @@ export default function studioBuild() {
           const original = await readFile(filename, 'utf8');
           const edited = inspectPage(original, page.path, records.get(page.id), { images, social });
           if (edited.html !== original) await writeFile(filename, edited.html);
-          const { html, fields } = inspectPage(edited.html, page.path, {}, { annotate: true });
+          const { html, fields, footerContacts } = inspectPage(edited.html, page.path, {}, { annotate: true });
           await writeFile(join(studio, 'pages', page.id + '.html'), html);
-          const text = Object.values(fields).filter(field => field.type === 'text')
-            .map(field => field.text).join('\n');
+          const text = [...Object.values(fields).filter(field => field.type === 'text').map(field => field.text), ...footerContacts].join('\n');
           knowledge.push({ path: page.path, title: page.title, text });
         }
         await writeFile(join(studio, 'pages.json'), JSON.stringify(pages));

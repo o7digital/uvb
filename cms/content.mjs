@@ -30,6 +30,7 @@ export function inspectPage(html, path, overrides = {}, options = {}) {
   const document = parse(html);
   const fields = {};
   const positions = new Map();
+  const footerContacts = [];
   let changed = false;
 
   function dive(node, section, context) {
@@ -65,6 +66,16 @@ export function inspectPage(html, path, overrides = {}, options = {}) {
   }
   dive(document, 'content', false);
 
+  function contactText(node, footer = false) {
+    footer ||= node.tagName === 'footer';
+    if (footer && node.tagName === 'span' && attr(node, 'class')?.split(' ').includes('elementor-icon-list-text')) {
+      const text = plain(node).replace(/\s+/g, ' ').trim();
+      if (text) footerContacts.push(text);
+    }
+    for (const child of children(node)) contactText(child, footer);
+  }
+  if (path === '/reynosa/' || path === '/reynosa/contacto/') contactText(document);
+
   const socialUrls = new Map([
     ['https://www.facebook.com/univalledelbravo/', 'facebook'],
     ['https://www.instagram.com/universidadvalledelbravo/', 'instagram'],
@@ -94,5 +105,5 @@ export function inspectPage(html, path, overrides = {}, options = {}) {
     }
     strip(document);
   }
-  return { html: changed || options.annotate ? serialize(document) : html, fields };
+  return { html: changed || options.annotate ? serialize(document) : html, fields, footerContacts };
 }

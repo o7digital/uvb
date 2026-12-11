@@ -48,14 +48,19 @@
 .olivia-assistant { background: var(--olivia-soft); }
 .olivia-user { margin-left: 36px !important; background: var(--olivia-green); color: #fff; }
 .olivia-sources { font-size: 12px; margin-bottom: 12px; }
-.olivia-sources a { display: inline-block; margin-right: 6px; color: var(--olivia-green); }
+.olivia-sources a {
+  display: inline-block; vertical-align: middle; max-width: min(190px, 100%); margin: 2px 4px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--olivia-green);
+  padding: 1px 6px; border-radius: 10px; background: var(--olivia-soft);
+}
 .olivia-status { margin: 0; padding: 0 18px; color: #725223; }
 .olivia-form { padding: 12px 18px; border-top: 1px solid var(--olivia-border); }
 .olivia-consent { display: flex; gap: 7px; align-items: flex-start; margin-bottom: 9px; font-size: 12px; }
 .olivia-consent a { color: var(--olivia-green); }
 .olivia-composer { display: flex; gap: 8px; align-items: end; }
 .olivia-composer textarea { min-width: 0; flex: 1; padding: 8px; border: 1px solid var(--olivia-border); border-radius: 8px; font: inherit; resize: vertical; }
-.olivia-composer button { background: var(--olivia-green); color: #fff; border-radius: 8px; padding: 9px; }
+[data-olivia] .olivia-composer button { background: var(--olivia-green); color: #fff; border-radius: 8px; padding: 9px; }
+[data-olivia] .olivia-composer button:hover,[data-olivia] .olivia-composer button:focus-visible { background: var(--olivia-dark); color: #fff; }
 .olivia-dialog button:disabled { cursor: wait; opacity: .65; }
 .olivia-bottom { display: flex; justify-content: space-between; padding: 6px 18px 10px; font-size: 11px; }
 .olivia-bottom button { background: transparent; text-decoration: underline; padding: 0; }
