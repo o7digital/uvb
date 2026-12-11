@@ -19,6 +19,7 @@
   margin: .75em 0 0;
   width: 100%;
 }
+[data-uvb-form="alumni"] [class*="elementor-field-group-carrera_"]:not([hidden]) { display: block; }
 .jet-toggle__content[data-uvb-accordion] { display: block; opacity: 1; visibility: visible; }
 .uvb-carousel .swiper-wrapper {
   width: auto;
