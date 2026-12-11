@@ -208,7 +208,7 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-uvb-form]')
       occupation: value('form_fields[field_1d59180]'),
       reunion: form.querySelector<HTMLInputElement>('input[type="radio"]:checked')?.value ?? '',
       consent: consent(),
-    }), { badge: 'bottomleft' });
+    }));
   } else if (form.dataset.uvbForm === 'admissions') {
     const course = form.classList.contains('elementor-form');
     mountIntakeForm(form, 'admissions', () => ({
@@ -219,7 +219,7 @@ for (const form of document.querySelectorAll<HTMLFormElement>('[data-uvb-form]')
       message: value('mensaje'),
       school: value('form_fields[school]'),
       consent: consent(),
-    }), { badge: 'bottomleft', successPath: '/gracias/' });
+    }), { successPath: '/gracias/' });
   } else if (form.dataset.uvbForm === 'library') {
     form.noValidate = true;
     form.addEventListener('submit', event => {
