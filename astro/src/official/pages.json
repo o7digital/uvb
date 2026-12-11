@@ -615,7 +615,8 @@
         "href": "/official-assets/db246b11a8-pdf-smart-viewer.css",
         "media": "all"
       }
-    ]
+    ],
+    "canvas": true
   },
   "/reglamento-bachillerato/": {
     "view": "reglamento-bachillerato",

@@ -14,6 +14,7 @@ interface OfficialMetadata {
   favicon: string;
   bodyClass: string;
   reynosa: boolean;
+  canvas?: boolean;
   styles: Array<{ href: string; media?: string }>;
 }
 
@@ -40,10 +41,14 @@ if (!Content) throw new Error(`Missing official UVB page: ${path}`);
     <link rel="stylesheet" href="/official-controls.css" />
   </head>
   <body class={page.bodyClass}>
-    <a class="skip-link screen-reader-text" href="#content">Ir al contenido</a>
-    {page.reynosa ? <ReynosaHeader /> : <InstitutionalHeader />}
+    {!page.canvas && (
+      <>
+        <a class="skip-link screen-reader-text" href="#content">Ir al contenido</a>
+        {page.reynosa ? <ReynosaHeader /> : <InstitutionalHeader />}
+      </>
+    )}
     <Content />
-    {page.reynosa ? <ReynosaFooter /> : <InstitutionalFooter />}
+    {!page.canvas && (page.reynosa ? <ReynosaFooter /> : <InstitutionalFooter />)}
     <script>
       import './controls';
     </script>
