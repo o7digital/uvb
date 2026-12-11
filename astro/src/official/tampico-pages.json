@@ -1,0 +1,5309 @@
+{
+  "/tampico/": {
+    "view": "tampico___home",
+    "title": "Inicio - UVB Tampico",
+    "description": "En la UVB te prepararemos para el futuro. Nuestros programas de estudio están diseñados con base en las últimas tendencias y demandas del mercado laboral a",
+    "image": "/official-assets/3922fc0697-UVB26-Nosotros-Hero-Tampico-768x429.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "home wp-singular page-template-default page page-id-12 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page elementor-page-12",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/866fd14a85-custom-widget-icon-box.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1d38e52c6f-e-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/3555ed876c-widget-loop-carousel.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/52780f4b4b-post-12.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-37a4b9b8cf67.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/acerca-de-nosotros/": {
+    "view": "tampico__acerca-de-nosotros",
+    "title": "Acerca de nosotros - UVB Tampico",
+    "description": "La Filosofía de la Universidad Valle del Bravo guarda una estrecha correspondencia con las aspiraciones del Artículo 3° de la Constitución Política de los",
+    "image": "/official-assets/3922fc0697-UVB26-Nosotros-Hero-Tampico-768x429.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-336 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page elementor-page-336",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/866fd14a85-custom-widget-icon-box.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a619b98df0-widget-menu-anchor.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e00c8488dc-jet-timeline.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1fe9ca5d56-jet-timeline.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/350b368e4b-post-336.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      }
+    ]
+  },
+  "/tampico/admisiones/": {
+    "view": "tampico__admisiones",
+    "title": "Admisiones - UVB Tampico",
+    "description": "Hoja de perfilamiento de preparatoria o universidad al llegar a las instalaciones.",
+    "image": "/official-assets/ce1539bc9c-UVB26-Tampico-Admisiones-Hero.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-246 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page elementor-page-246",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e00c8488dc-jet-timeline.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1fe9ca5d56-jet-timeline.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/70f6276786-main.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/adcc35f6bd-post-246.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/3b8db70901-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-03d142b0c882.css"
+      },
+      {
+        "href": "/official-assets/inline-a6f8a0d61dbb.css"
+      },
+      {
+        "href": "/official-assets/inline-c1595a109e0d.css"
+      },
+      {
+        "href": "/official-assets/inline-bb45f7ed1f27.css"
+      },
+      {
+        "href": "/official-assets/inline-6b7acbf0745f.css"
+      },
+      {
+        "href": "/official-assets/inline-f6c826e0b339.css"
+      },
+      {
+        "href": "/official-assets/inline-70c296c2c032.css"
+      },
+      {
+        "href": "/official-assets/82119115b7-field.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-2010e52e54e4.css"
+      },
+      {
+        "href": "/official-assets/0ef2b5a976-select.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6692a8d621-checkbox.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-1a8048181533.css"
+      }
+    ]
+  },
+  "/tampico/becas/": {
+    "view": "tampico__becas",
+    "title": "Becas - UVB Tampico",
+    "description": "Apoyamos tu talento y te impulsamos con diferentes becas.",
+    "image": "/official-assets/66a8adda7e-UVB26-Tampico-Becas-Hero.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-274 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page elementor-page-274",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/70f6276786-main.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8bf3dd33e5-post-274.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/3b8db70901-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-03d142b0c882.css"
+      },
+      {
+        "href": "/official-assets/inline-a6f8a0d61dbb.css"
+      },
+      {
+        "href": "/official-assets/inline-ec27469921ba.css"
+      },
+      {
+        "href": "/official-assets/inline-bb45f7ed1f27.css"
+      },
+      {
+        "href": "/official-assets/inline-6b7acbf0745f.css"
+      },
+      {
+        "href": "/official-assets/inline-f6c826e0b339.css"
+      },
+      {
+        "href": "/official-assets/inline-70c296c2c032.css"
+      },
+      {
+        "href": "/official-assets/82119115b7-field.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-2010e52e54e4.css"
+      },
+      {
+        "href": "/official-assets/0ef2b5a976-select.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6692a8d621-checkbox.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-1a8048181533.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/category/eventos/": {
+    "view": "tampico__category__eventos",
+    "title": "Eventos - UVB Tampico",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "archive category category-eventos category-14 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/category/noticias/": {
+    "view": "tampico__category__noticias",
+    "title": "Noticias - UVB Tampico",
+    "description": "",
+    "image": "",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "archive category category-noticias category-13 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/contacto/": {
+    "view": "tampico__contacto",
+    "title": "Contacto - UVB Tampico",
+    "description": "Conmutador: (833) 230 2500",
+    "image": "/official-assets/f2401761f6-UVB26-Contacto-Hero.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-276 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page elementor-page-276",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/be65b94ab8-widget-google_maps.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/70f6276786-main.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/74af98e810-post-276.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/3b8db70901-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-03d142b0c882.css"
+      },
+      {
+        "href": "/official-assets/inline-a6f8a0d61dbb.css"
+      },
+      {
+        "href": "/official-assets/inline-95ee4e02182b.css"
+      },
+      {
+        "href": "/official-assets/inline-bb45f7ed1f27.css"
+      },
+      {
+        "href": "/official-assets/inline-6b7acbf0745f.css"
+      },
+      {
+        "href": "/official-assets/inline-f6c826e0b339.css"
+      },
+      {
+        "href": "/official-assets/inline-70c296c2c032.css"
+      },
+      {
+        "href": "/official-assets/82119115b7-field.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-2010e52e54e4.css"
+      },
+      {
+        "href": "/official-assets/0ef2b5a976-select.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6692a8d621-checkbox.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-1a8048181533.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/educacion-continua/": {
+    "view": "tampico__educacion-continua",
+    "title": "Educación Continua - UVB Tampico",
+    "description": "Dirigidas a profesionistas, candidatos independientes y organizaciones interesadas en el desarrollo y fortalecimiento de competencias de su personal. Se trata",
+    "image": "/official-assets/6ddbf33aec-UVB26-Tampico-EducacionContinua-Hero.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-711 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page elementor-page-711",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a619b98df0-widget-menu-anchor.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1f5532eaa6-post-711.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d5b920f38c-post-789.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-738ee3f65370.css"
+      },
+      {
+        "href": "/official-assets/inline-11ba4f4e392a.css"
+      },
+      {
+        "href": "/official-assets/inline-4cbba26cc968.css"
+      },
+      {
+        "href": "/official-assets/inline-d77fc42be723.css"
+      },
+      {
+        "href": "/official-assets/inline-3446a0c6e754.css"
+      },
+      {
+        "href": "/official-assets/inline-87ba0d72bcc7.css"
+      },
+      {
+        "href": "/official-assets/inline-2afd4f1239b1.css"
+      },
+      {
+        "href": "/official-assets/inline-1394ffdee004.css"
+      },
+      {
+        "href": "/official-assets/inline-e1f1cacee247.css"
+      },
+      {
+        "href": "/official-assets/inline-aa35b024b5d3.css"
+      },
+      {
+        "href": "/official-assets/inline-f797da6a03f7.css"
+      },
+      {
+        "href": "/official-assets/inline-94a88a4ed9d5.css"
+      },
+      {
+        "href": "/official-assets/inline-ebfac16f82ea.css"
+      },
+      {
+        "href": "/official-assets/47b383f699-post-721.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/eventos/celebrando-la-excelencia-universidad-valle-del-bravo-rinde-homenaje-a-estudiantes-y-docentes-destacados-en-emotiva-ceremonia/": {
+    "view": "tampico__eventos__celebrando-la-excelencia-universidad-valle-del-bravo-rinde-homenaje-a-estudiantes-y-docentes-destacados-en-emotiva-ceremonia",
+    "title": "Celebrando la Excelencia: Universidad Valle del Bravo Rinde Homenaje a Estudiantes y Docentes Destacados en Emotiva Ceremonia - UVB Tampico",
+    "description": "La Universidad Valle del Bravo celebró su ceremonia anual de reconocimientos, un evento que busca subrayar el compromiso y la dedicación de la comunidad académica.",
+    "image": "/official-assets/d14ab90d50-UVB26-Blog-160923-Portada.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-627 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-4409e47954a2.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/inline-b1540d2807ba.css"
+      },
+      {
+        "href": "/official-assets/inline-40f62e44c8d8.css"
+      },
+      {
+        "href": "/official-assets/inline-a664a9caae3a.css"
+      },
+      {
+        "href": "/official-assets/inline-0ba555750e3b.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/eventos/conmemora-la-uvb-el-dia-internacional-de-la-mujer/": {
+    "view": "tampico__eventos__conmemora-la-uvb-el-dia-internacional-de-la-mujer",
+    "title": "Conmemora la UVB el Día Internacional de la Mujer - UVB Tampico",
+    "description": "El 8 de marzo se conmemora alrededor del mundo el Día Internacional de la Mujer con el propósito de hacer consciencia sobre la importancia de empoderar a las mujeres en todos los entornos, proteger sus derechos y garantizar que éstas puedan alcanzar todo su potencial.",
+    "image": "/official-assets/b6a9917a28-UVB26-Blog-020823-PortadaV2.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-687 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-fd2896641726.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/inline-0ba555750e3b.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/eventos/egresa-la-primera-generacion-de-preparatoria-de-la-universidad-valle-del-bravo/": {
+    "view": "tampico__eventos__egresa-la-primera-generacion-de-preparatoria-de-la-universidad-valle-del-bravo",
+    "title": "Egresa la primera generación de Preparatoria de la Universidad Valle del Bravo - UVB Tampico",
+    "description": "“¡Vayas a donde vayas, ve con todo tu corazón!” Con estas palabras dio inicio la ceremonia de graduación de jóvenes bachilleres que se dieron cita en la explanada principal de la Universidad Valle de Bravo con sus familiares y amigos más cercanos para celebrar la culminación de un ciclo escolar.",
+    "image": "/official-assets/13c6b3dd42-UVB26-Blog-070823-PortadaV2.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-636 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-f3366ea6b947.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/eventos/primer-encuentro-de-egresados-de-la-universidad-valle-del-bravo/": {
+    "view": "tampico__eventos__primer-encuentro-de-egresados-de-la-universidad-valle-del-bravo",
+    "title": "Primer encuentro de egresados de la Universidad Valle del Bravo - UVB Tampico",
+    "description": "El 20 de octubre de 2023 se realizó la primera reunión de alumnos egresados de la Universidad Valle del Bravo (UVB) a 42 años de haber llegado a Tampico. En esta reunión contó con la presencia del Ingeniero Juan Gastélum Castro, fundador de la Universidad Valle del Bravo, Mtra. Bertha Gastélum Cárdenas, directora general de la Universidad y la Mtra. María de Lourdes García Guerrero, rectora del plantel.",
+    "image": "/official-assets/7f2388cdce-UVB26-Blog-251023-PortadaV2.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-547 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-c6af3aca208e.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/inline-40f62e44c8d8.css"
+      },
+      {
+        "href": "/official-assets/inline-a5a021de1321.css"
+      },
+      {
+        "href": "/official-assets/inline-fdef12221d3b.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/inline-b070b1e26265.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/eventos/toma-de-protesta-del-consejo-asesor-de-la-uvb/": {
+    "view": "tampico__eventos__toma-de-protesta-del-consejo-asesor-de-la-uvb",
+    "title": "Toma de protesta del Consejo Asesor de la UVB - UVB Tampico",
+    "description": "El pasado martes 6 de junio, se llevó a cabo en un solemne acto, la toma de protesta de las personalidades que ahora integran el Consejo Asesor de la Universidad Valle del Bravo.",
+    "image": "/official-assets/4a467c8aa1-UVB26-Blog-050823-PortadaV2.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-644 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-8d0cb871d0ee.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/inline-0ba555750e3b.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/licenciaturas/": {
+    "view": "tampico__licenciaturas",
+    "title": "Licenciaturas - UVB Tampico",
+    "description": "LICENCIATURAS Conocer más Conocer más Conocer más Conocer más",
+    "image": "/official-assets/1c643f5665-UVB26-Tampico-Licenciaturas-Hero.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-849 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page elementor-page-849",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/2441f0989e-post-849.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-e9af6d337c3f.css"
+      },
+      {
+        "href": "/official-assets/inline-5138dacb32d8.css"
+      },
+      {
+        "href": "/official-assets/inline-43038d28dbf5.css"
+      },
+      {
+        "href": "/official-assets/inline-dbb625fa57b7.css"
+      },
+      {
+        "href": "/official-assets/47b383f699-post-721.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/noticias/": {
+    "view": "tampico__noticias",
+    "title": "Noticias - UVB Tampico",
+    "description": "NOTICIAS Y EVENTOS",
+    "image": "/official-assets/5b89328bff-UVB26-Tampico-Noticias-Hero.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-331 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page elementor-page-331",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/3cfbde9e81-post-331.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/noticias/2/": {
+    "view": "tampico__noticias__2",
+    "title": "Noticias - UVB Tampico",
+    "description": "NOTICIAS Y EVENTOS",
+    "image": "/official-assets/5b89328bff-UVB26-Tampico-Noticias-Hero.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular page-template-default page page-id-331 wp-custom-logo wp-embed-responsive paged-2 page-paged-2 wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page elementor-page-331",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/3cfbde9e81-post-331.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/noticias/educan-a-los-jovenes-de-la-valle-sobre-violencia-digital/": {
+    "view": "tampico__noticias__educan-a-los-jovenes-de-la-valle-sobre-violencia-digital",
+    "title": "Educan a los jóvenes de La Valle sobre violencia digital - UVB Tampico",
+    "description": "El pasado 19 de abril se llevó a cabo en las instalaciones de la Universidad Valle del Bravo la conferencia “Violencia Digital: todo lo que debes saber sobre la Ley Olimpia” la cual tuvo como objetivo informar a los alumnos de preparatoria sobre los alcances de esta ley.",
+    "image": "/official-assets/ee9316cec7-UVB26-Blog-030823-Portada.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-646 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-01ad4a85a057.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/noticias/firma-convenio-la-universidad-valle-del-bravo-con-mas-de-50-empresas/": {
+    "view": "tampico__noticias__firma-convenio-la-universidad-valle-del-bravo-con-mas-de-50-empresas",
+    "title": "Firma convenio la Universidad Valle del Bravo con más de 50 empresas - UVB Tampico",
+    "description": "El pasado 1 de marzo de este año se llevó a cabo una firma de convenios empresariales entre la Universidad Valle de Bravo y más de 50 empresas y corporativos de la localidad con la finalidad de abrir las puertas del mercado laboral a los estudiantes de la Universidad Valle del Bravo al permitirles espacios donde puedan tener acercamientos tempranos a ambientes laborales en forma de visitas educativas, prácticas profesionales y servicio social.",
+    "image": "/official-assets/23fe72dc50-UVB26-Blog-010823-PortadaV2.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-688 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-ebd0106ca45f.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/inline-0ba555750e3b.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/noticias/firman-convenio-de-colaboracion-entre-uvm-y-uvb/": {
+    "view": "tampico__noticias__firman-convenio-de-colaboracion-entre-uvm-y-uvb",
+    "title": "Firman convenio de colaboración entre UVM y UVB - UVB Tampico",
+    "description": "El pasado 21 de diciembre de 2022, la Lic. Bertha de Lourdes Gastelum Cárdenas, Presidenta y Directora General de la Universidad Valle del Bravo y el Lic. Gerardo Fonseca Pereda Representante Legal del Sistema UVM, firmaron el convenio de colaboración que permitirá la movilidad de estudiantes y maestros entre UVM y UVB.",
+    "image": "/official-assets/4a3c84338d-UVB26-Blog-060723-Portada.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-698 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-4083cdfc110a.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/noticias/la-universidad-valle-del-bravo-firma-convenio-con-la-barra-mexicana-colegio-de-abogados/": {
+    "view": "tampico__noticias__la-universidad-valle-del-bravo-firma-convenio-con-la-barra-mexicana-colegio-de-abogados",
+    "title": "La Universidad Valle del Bravo firma convenio con la Barra Mexicana Colegio de Abogados - UVB Tampico",
+    "description": "El pasado 27 de abril se llevó a cabo la firma de convenio de colaboración entre la Barra Mexicana Colegio de Abogados y la Universidad Valle de Bravo, en el cual estuvieron presentes el Presidente Nacional Mtro. Víctor Olea Peláez, la segunda vicepresidente Lic. Cristina Vizcaíno Díaz, Mtro. Sergio Treviño Castillo Abogado General y el Mtro. Marco Antonio Serrano Montalvo, Presidente de la Barra Mexicana Colegio de Abogados Capítulo Tamaulipas entre alumnos, catedráticos e invitados especiales.",
+    "image": "/official-assets/fe35aa2c4f-UVB26-Blog-040823-Portada.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-645 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-646041e335df.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/noticias/la-uvb-se-convierte-en-punto-rosa-para-la-atencion-orientacion-y-proteccion-de-mujeres-victimas-de-violencia-en-su-comunidad/": {
+    "view": "tampico__noticias__la-uvb-se-convierte-en-punto-rosa-para-la-atencion-orientacion-y-proteccion-de-mujeres-victimas-de-violencia-en-su-comunidad",
+    "title": "La UVB se convierte en Punto Rosa para la atención, orientación y protección de mujeres víctimas de violencia en su comunidad - UVB Tampico",
+    "description": "Este lunes 26 de junio, se realizó la firma de convenio entre la Universidad Valle del Bravo y el Instituto de las Mujeres en Tamaulipas, a través del cual se estipula la instauración de un Punto Rosa en la UVB como parte del Programa Gubernamental de este Instituto para la atención a víctimas de violencia de la comunidad universitaria y sus familias.",
+    "image": "/official-assets/37c991acbc-UVB26-Blog-060823-PortadaV2.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-641 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-15ecb3be0295.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/noticias/realizan-visita-de-cortesia-al-presidente-municipal-de-tampico/": {
+    "view": "tampico__noticias__realizan-visita-de-cortesia-al-presidente-municipal-de-tampico",
+    "title": "Realizan visita de cortesía al Presidente Municipal de Tampico - UVB Tampico",
+    "description": "La Lic. Bertha Gastelum Cárdenas, Presidenta y Directora General de la Universidad Valle del Bravo, acompañada por el Mtro. Gabriel Aristides Contreras Priego, Director Regional de Operaciones de la Universidad del Valle de México, realizaron una visita de cortesía al Presidente Municipal de Tampico, Jesus Nader Nasrallah, para informar oficialmente la evolución de UVM a Universidad Valle del Bravo Campus Tampico, agradeciendo todas las atenciones que ambas instituciones han recibido de parte del Ayuntamiento que encabeza.",
+    "image": "/official-assets/c6695b70a2-UVB26-Blog-070723-Portada.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-689 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-3a0e68f38c72.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/noticias/universidad-valle-del-bravo-fue-sede-del-1er-foro-regional-para-la-prevencion-del-trabajo-infantil-en-tamaulipas/": {
+    "view": "tampico__noticias__universidad-valle-del-bravo-fue-sede-del-1er-foro-regional-para-la-prevencion-del-trabajo-infantil-en-tamaulipas",
+    "title": "UVB fue sede del 1er Foro Regional para la Prevención del Trabajo Infantil en Tamaulipas - UVB Tampico",
+    "description": "La Universidad Valle del Bravo (UVB) reafirmó su compromiso con la educación, el desarrollo social y la protección de los derechos de la niñez al ser sede del 1er Foro Regional para la Prevención del Trabajo Infantil, realizado el pasado 12 de junio en el marco del Día Mundial contra el Trabajo Infantil.",
+    "image": "/official-assets/32bfd83c34-UVB26-Blog-220626-Portada.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular post-template-default single single-post postid-471 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-490",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-48a5562ef91d.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/769e3db966-widget-loop-common.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/137c95abfa-custom-pro-widget-loop-grid.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/d17c7318cd-post-490.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-ad039795a2fc.css"
+      },
+      {
+        "href": "/official-assets/inline-6f77569d37aa.css"
+      },
+      {
+        "href": "/official-assets/inline-40f62e44c8d8.css"
+      },
+      {
+        "href": "/official-assets/inline-a664a9caae3a.css"
+      },
+      {
+        "href": "/official-assets/inline-99a0ce903654.css"
+      },
+      {
+        "href": "/official-assets/inline-3d0c86f33fa8.css"
+      },
+      {
+        "href": "/official-assets/b9c36915e8-widget-post-info.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/inline-193967bb9592.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/oferta-educativa/": {
+    "view": "tampico__oferta-educativa",
+    "title": "Oferta Educativa - UVB Tampico",
+    "description": "Oferta Educativa Archive - UVB Tampico",
+    "image": "",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "archive post-type-archive post-type-archive-oferta-educativa wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/oferta-educativa/administracion-de-negocios-internacionales/": {
+    "view": "tampico__oferta-educativa__administracion-de-negocios-internacionales",
+    "title": "Administración de Negocios Internacionales - UVB Tampico",
+    "description": "",
+    "image": "/official-assets/619f9a0e42-UVB26-Tampico-Licenciaturas-AdministracionNegocios.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-546 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-361",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-ce63817728fb.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7c6d84932c-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e313f2c504-post-361.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/oferta-educativa/comercio-y-logistica-internacional/": {
+    "view": "tampico__oferta-educativa__comercio-y-logistica-internacional",
+    "title": "Comercio y Logística Internacional - UVB Tampico",
+    "description": "",
+    "image": "/official-assets/51122fb145-UVB26-Tampico-Licenciaturas-ComercioyLogistica.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-603 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-361",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7ad3f28a2672.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7c6d84932c-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e313f2c504-post-361.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/oferta-educativa/contaduria-publica-y-finanzas/": {
+    "view": "tampico__oferta-educativa__contaduria-publica-y-finanzas",
+    "title": "Contaduría Publica y Finanzas - UVB Tampico",
+    "description": "",
+    "image": "/official-assets/f29a7dc8d5-UVB26-Tampico-Licenciaturas-Contaduria.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-625 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-361",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-35ad0592517e.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7c6d84932c-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e313f2c504-post-361.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/oferta-educativa/derecho/": {
+    "view": "tampico__oferta-educativa__derecho",
+    "title": "Derecho - UVB Tampico",
+    "description": "",
+    "image": "/official-assets/98b64a6649-UVB26-Tampico-Licenciaturas-Derecho.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-568 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-361",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-c50d45ed4019.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7c6d84932c-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e313f2c504-post-361.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/oferta-educativa/filosofia-y-derechos-humanos/": {
+    "view": "tampico__oferta-educativa__filosofia-y-derechos-humanos",
+    "title": "Filosofía y Derechos Humanos - UVB Tampico",
+    "description": "",
+    "image": "/official-assets/16e1700706-UVB26-Tampico-Licenciaturas-FilosofiayDerecho.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-656 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-361",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-3f79c7f4a48d.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7c6d84932c-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e313f2c504-post-361.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/oferta-educativa/gastronomia/": {
+    "view": "tampico__oferta-educativa__gastronomia",
+    "title": "Gastronomía - UVB Tampico",
+    "description": "",
+    "image": "/official-assets/b047877e43-UVB26-Tampico-Licenciaturas-Gastronomia.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-491 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-361",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-d15810ebb06b.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7c6d84932c-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e313f2c504-post-361.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/oferta-educativa/ingenieria-industrial-y-de-sistemas/": {
+    "view": "tampico__oferta-educativa__ingenieria-industrial-y-de-sistemas",
+    "title": "Ingeniería industrial y de sistemas - UVB Tampico",
+    "description": "",
+    "image": "/official-assets/76cd892c74-UVB26-Tampico-Licenciaturas-IndustrialySistemas.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-588 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-361",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-7c653190c1c7.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7c6d84932c-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e313f2c504-post-361.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/oferta-educativa/logistica-y-transporte-de-mercancias/": {
+    "view": "tampico__oferta-educativa__logistica-y-transporte-de-mercancias",
+    "title": "Logística y Transporte de Mercancías - UVB Tampico",
+    "description": "",
+    "image": "/official-assets/6280f6363d-UVB26-Tampico-Licenciaturas-LogisticayTransporte.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-639 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-361",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-49aeb5f58dd5.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7c6d84932c-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e313f2c504-post-361.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/oferta-educativa/preparatoria/": {
+    "view": "tampico__oferta-educativa__preparatoria",
+    "title": "Preparatoria - UVB Tampico",
+    "description": "",
+    "image": "/official-assets/7b1da9d6f2-UVB26-Tampico-Preparatoria-Hero.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-108 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-361",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-937ed408b95d.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7c6d84932c-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e313f2c504-post-361.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  },
+  "/tampico/oferta-educativa/seguridad-e-higiene-industrial/": {
+    "view": "tampico__oferta-educativa__seguridad-e-higiene-industrial",
+    "title": "Seguridad e Higiene Industrial - UVB Tampico",
+    "description": "",
+    "image": "/official-assets/85bc90ed2d-UVB26-Tampico-Licenciaturas-SeguridadeHigiene.webp",
+    "favicon": "/official-assets/542d170c5a-favicon.png",
+    "bodyClass": "wp-singular oferta-educativa-template-default single single-oferta-educativa postid-633 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor wp-child-theme-hello-theme-child-master hello-elementor-default elementor-default elementor-kit-8 elementor-page-361",
+    "reynosa": false,
+    "tampico": true,
+    "styles": [
+      {
+        "href": "/official-assets/inline-5147657e99ea.css"
+      },
+      {
+        "href": "/official-assets/inline-9f02b7d40618.css"
+      },
+      {
+        "href": "/official-assets/inline-7ce561e0fdda.css"
+      },
+      {
+        "href": "/official-assets/inline-2ead9dd118f3.css"
+      },
+      {
+        "href": "/official-assets/inline-18b21da69a8b.css"
+      },
+      {
+        "href": "/official-assets/55094026fe-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-dd8710bb0aca.css"
+      },
+      {
+        "href": "/official-assets/0697a51806-reset.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/72851ff452-theme.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b535b13be-header-footer.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/066d6ea6d2-custom-frontend.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-bd4dd2a466a9.css"
+      },
+      {
+        "href": "/official-assets/910f555d12-post-8.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/8e6005fce2-jet-popup-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/bdb26148a8-widget-image.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7b03e633a5-custom-pro-widget-nav-menu.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a187fedf13-motion-fx.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/29c7e69115-custom-widget-icon-list.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/1c2851e374-widget-social-icons.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/4b7b45e77c-custom-apple-webkit.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/937bec2191-widget-heading.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/ce56be7722-e-animation-grow-rotate.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/7c6d84932c-widget-form.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/a512194aea-widget-divider.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/f943c42bd0-jet-tabs-frontend.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/b29de51b7f-swiper.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/cf5a5eacb3-all.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/c78ff6e155-v4-shims.min.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/6ae5a8d70c-post-54.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/9d6477be1f-post-218.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/e313f2c504-post-361.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/56fce01a9e-style.css",
+        "media": "all"
+      },
+      {
+        "href": "/official-assets/inline-17b28b99951c.css"
+      },
+      {
+        "href": "/official-assets/inline-a8758b59a27f.css"
+      },
+      {
+        "href": "/official-assets/inline-dd27ffdf5693.css"
+      },
+      {
+        "href": "/official-assets/inline-a4bf5ce97e29.css"
+      },
+      {
+        "href": "/official-assets/0212cd935c-jet-elements.css",
+        "media": "all"
+      }
+    ]
+  }
+}

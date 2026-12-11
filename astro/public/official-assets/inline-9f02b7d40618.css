@@ -1,0 +1,31 @@
+@font-face {
+	font-family: 'Montserrat Stroke';
+	font-style: normal;
+	font-weight: 700;
+	src: url("/official-assets/99503c7118-Montserrat-Bold-stroke.ttf") format('truetype');
+}
+@font-face {
+	font-family: 'Montserrat Regular';
+	font-style: normal;
+	font-weight: 400;
+	src: url("/official-assets/5bac9f37ac-Montserrat-Regular.ttf") format('truetype');
+}
+@font-face {
+	font-family: 'Montserrat Regular';
+	font-style: normal;
+	font-weight: 500;
+	src: url("/official-assets/3856b05e9f-Montserrat-Medium.ttf") format('truetype');
+}
+@font-face {
+	font-family: 'Montserrat Regular';
+	font-style: normal;
+	font-weight: 600;
+	src: url("/official-assets/99a57b17c6-Montserrat-SemiBold.ttf") format('truetype');
+}
+@font-face {
+	font-family: 'Montserrat Regular';
+	font-style: normal;
+	font-weight: 700;
+	src: url("/official-assets/9f6d1d40ec-Montserrat-Bold.ttf") format('truetype');
+}
+/*# sourceURL=cf-frontend-style-inline-css */
