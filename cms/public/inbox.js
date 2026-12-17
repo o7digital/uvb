@@ -24,6 +24,12 @@ export function mountInbox(screen, { request, notice }) {
   let alive = true;
   let editing = false;
   let refreshSequence = 0;
+  const filters = { 'inbox-site': 'all', 'inbox-channel': 'all' };
+
+  function mayLeaveThread() {
+    if (editing && !confirm('¿Descartar la nota sin guardar?')) return false;
+    return !reply.elements.reply.value || confirm('¿Descartar la respuesta sin enviar?');
+  }
 
   function renderList() {
     const query = byId('inbox-search').value.toLocaleLowerCase();
@@ -41,8 +47,7 @@ export function mountInbox(screen, { request, notice }) {
       status.textContent = `${modes[row.mode] ?? ''} · ${date(row.updated)}`;
       button.append(title, snippet, status);
       button.addEventListener('click', () => {
-        if (editing && !confirm('¿Descartar la nota sin guardar?')) return;
-        if (reply.elements.reply.value && !confirm('¿Descartar la respuesta sin enviar?')) return;
+        if (row.id === selected || !mayLeaveThread()) return;
         selected = row.id;
         editing = false;
         reply.reset();
@@ -94,7 +99,20 @@ export function mountInbox(screen, { request, notice }) {
   }
   const run = operation => void operation().catch(error => notice(error.message, true));
   byId('refresh-inbox').addEventListener('click', () => run(refresh));
-  for (const id of ['inbox-site', 'inbox-channel']) byId(id).addEventListener('change', () => run(refresh));
+  for (const id of Object.keys(filters)) byId(id).addEventListener('change', event => {
+    const control = event.currentTarget;
+    if (!mayLeaveThread()) { control.value = filters[id]; return; }
+    filters[id] = control.value;
+    selected = '';
+    editing = false;
+    reply.reset();
+    follow.reset();
+    messages.replaceChildren();
+    rows.replaceChildren();
+    byId('inbox-title').textContent = 'Selecciona una conversación';
+    follow.hidden = reply.hidden = true;
+    run(refresh);
+  });
   byId('inbox-search').addEventListener('input', renderList);
   follow.addEventListener('input', () => { editing = true; });
   for (const form of [follow, reply]) form.addEventListener('submit', event => {
