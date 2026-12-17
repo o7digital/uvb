@@ -908,7 +908,7 @@ export default function ChannelManager({
                   <ChevronLeft size={20} />
                 </button>
                 <span>{copy.client}</span>
-                <i>ND</i>
+                <i>UVB</i>
                 <strong>UVB</strong>
               </div>
               <div className="oc-thread-actions">
@@ -1379,7 +1379,7 @@ export default function ChannelManager({
               ) : (
                 <section>
                   <h2>{copy.notes}</h2>
-                  {thread?.followup_note && (
+                  {thread?.followup_note && !detail?.notes.some(note => note.id === `previous-${thread.id}`) && (
                     <article className="oc-internal-note">
                       <strong>{extra.privateNote}</strong>
                       <p>{thread.followup_note}</p>
