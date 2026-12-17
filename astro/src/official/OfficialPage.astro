@@ -3,6 +3,7 @@ import InstitutionalHeader from './InstitutionalHeader.astro';
 import InstitutionalFooter from './InstitutionalFooter.astro';
 import ReynosaHeader from './ReynosaHeader.astro';
 import ReynosaFooter from './ReynosaFooter.astro';
+import Olivia from '../components/Olivia.astro';
 import metadata from './pages.json';
 import { productionOrigin } from '../lib/site';
 
@@ -49,6 +50,7 @@ if (!Content) throw new Error(`Missing official UVB page: ${path}`);
     )}
     <Content />
     {!page.canvas && (page.reynosa ? <ReynosaFooter /> : <InstitutionalFooter />)}
+    {!page.canvas && <Olivia />}
     <script>
       import './controls';
     </script>

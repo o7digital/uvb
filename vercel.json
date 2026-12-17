@@ -2,6 +2,9 @@
   "installCommand": "npm --prefix astro install",
   "buildCommand": "npm --prefix astro run build",
   "outputDirectory": "astro/dist",
+  "functions": {
+    "api/olivia.mjs": { "maxDuration": 60 }
+  },
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [

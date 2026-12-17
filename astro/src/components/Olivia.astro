@@ -1,0 +1,63 @@
+---
+import '../styles/olivia.css';
+
+const { lang = 'es' } = Astro.props;
+const en = lang === 'en';
+const copy = en ? {
+  open: 'Talk to Olivia IA', close: 'Close chat', subtitle: 'UVB virtual assistant',
+  greeting: 'Hello! I’m Olivia. How can I help you with programs, admissions or campus information?',
+  connecting: 'Connecting…', online: 'Online', offline: 'Unavailable', thinking: 'Olivia is typing…',
+  consent: 'I agree to the processing of my messages.', privacy: 'Privacy notice',
+  prompt: 'Ask a question…', send: 'Send message', reset: 'New conversation', sources: 'UVB sources',
+  retry: 'Olivia couldn’t answer. Please try again in a moment.',
+  rateLimit: 'Please wait a moment before sending another message.',
+} : {
+  open: 'Hablar con Olivia IA', close: 'Cerrar chat', subtitle: 'Asistente virtual de la UVB',
+  greeting: '¡Hola! Soy Olivia. ¿En qué puedo ayudarte sobre carreras, admisiones o nuestros campus?',
+  connecting: 'Conectando…', online: 'En línea', offline: 'No disponible', thinking: 'Olivia está escribiendo…',
+  consent: 'Acepto el tratamiento de mis mensajes.', privacy: 'Aviso de privacidad',
+  prompt: 'Escribe tu pregunta…', send: 'Enviar mensaje', reset: 'Nueva conversación', sources: 'Fuentes de la UVB',
+  retry: 'Olivia no pudo responder. Inténtalo de nuevo en un momento.',
+  rateLimit: 'Espera un momento antes de enviar otro mensaje.',
+};
+---
+
+<div class="uvb-olivia" data-olivia data-language={lang} data-copy={JSON.stringify(copy)}>
+  <button class="uvb-olivia__launcher" type="button" data-open aria-label={copy.open} aria-haspopup="dialog" aria-controls="uvb-olivia-dialog">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z" /><path d="M8 10h.01M12 10h.01M16 10h.01" stroke-width="2.5" /></svg>
+  </button>
+
+  <dialog id="uvb-olivia-dialog" class="uvb-olivia__dialog" aria-labelledby="uvb-olivia-title">
+    <div class="uvb-olivia__header">
+      <div>
+        <h2 id="uvb-olivia-title">Olivia IA</h2>
+        <p>{copy.subtitle}</p>
+        <span class="uvb-olivia__presence" data-presence="connecting">{copy.connecting}</span>
+      </div>
+      <button class="uvb-olivia__close" type="button" data-close aria-label={copy.close}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+      </button>
+    </div>
+    <div class="uvb-olivia__messages" data-messages role="log" aria-live="polite" aria-label={copy.subtitle}>
+      <p class="uvb-olivia__message">{copy.greeting}</p>
+    </div>
+    <p class="uvb-olivia__status" data-status role="status"></p>
+    <form class="uvb-olivia__form" method="post">
+      <div class="uvb-olivia__consent">
+        <label><input type="checkbox" required /> {copy.consent}</label>
+        <a href={en ? '/en/aviso-de-privacidad/' : '/aviso-de-privacidad/'} target="_blank" rel="noopener">{copy.privacy}</a>
+      </div>
+      <div class="uvb-olivia__composer">
+        <textarea name="message" placeholder={copy.prompt} aria-label={copy.prompt} rows="2" maxlength="2000" enterkeyhint="send" required></textarea>
+        <button class="uvb-olivia__send" type="submit" aria-label={copy.send} disabled>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13" /></svg>
+        </button>
+      </div>
+      <button class="uvb-olivia__reset" type="button" data-reset>{copy.reset}</button>
+    </form>
+  </dialog>
+</div>
+
+<script>
+  import '../scripts/olivia';
+</script>

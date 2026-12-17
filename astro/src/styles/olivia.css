@@ -1,0 +1,222 @@
+.uvb-olivia {
+  --olivia-ink: #202431;
+  --olivia-blue: #8da2fb;
+  --olivia-border: #e3e8f8;
+  --olivia-gradient: linear-gradient(135deg, #202431, #455ba2 65%, #566dc3);
+  --olivia-edge: 24px;
+  --olivia-bottom: max(var(--olivia-edge), env(safe-area-inset-bottom));
+  color: var(--olivia-ink);
+  font: 14px/1.5 system-ui, sans-serif;
+}
+
+.uvb-olivia button {
+  min-width: 0;
+  min-height: 0;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+  cursor: pointer;
+}
+
+.uvb-olivia button:focus-visible,
+.uvb-olivia textarea:focus-visible,
+.uvb-olivia a:focus-visible {
+  outline: 2px solid var(--olivia-blue);
+  outline-offset: 3px;
+}
+
+.uvb-olivia button svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.uvb-olivia .uvb-olivia__launcher {
+  position: fixed;
+  left: max(var(--olivia-edge), env(safe-area-inset-left));
+  bottom: var(--olivia-bottom);
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  color: white;
+  background: var(--olivia-gradient);
+  box-shadow: 0 18px 44px -12px #20243180, inset 0 1px 0 #ffffff30;
+  transition: transform 150ms ease;
+}
+
+.uvb-olivia .uvb-olivia__launcher:hover { transform: translateY(-3px); }
+.uvb-olivia .uvb-olivia__launcher svg { width: 26px; height: 26px; }
+
+.uvb-olivia__dialog {
+  position: fixed;
+  inset: auto auto var(--olivia-bottom) max(var(--olivia-edge), env(safe-area-inset-left));
+  box-sizing: border-box;
+  width: min(420px, calc(100vw - 2 * var(--olivia-edge)));
+  height: min(640px, calc(100dvh - 2 * var(--olivia-bottom)));
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid #d9e1fa;
+  border-radius: 30px;
+  background: #fff;
+  color: inherit;
+  box-shadow: 0 40px 100px -35px #20243180;
+}
+
+.uvb-olivia__dialog[open] {
+  display: flex;
+  flex-direction: column;
+  animation: uvb-olivia-open 200ms ease-out;
+}
+
+.uvb-olivia__dialog::backdrop { background: #20243126; }
+
+.uvb-olivia__header {
+  display: flex;
+  flex: none;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px;
+  color: #fff;
+  background: radial-gradient(ellipse at top right, #b4c2ff55, transparent 55%), var(--olivia-gradient);
+}
+
+.uvb-olivia__header h2 { margin: 0; color: inherit; font: 700 20px/1.25 system-ui, sans-serif; }
+.uvb-olivia__header p { margin: 4px 0 8px; color: inherit; font-size: 13px; }
+
+.uvb-olivia__presence {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #20243170;
+  color: #fff;
+  font-size: 11px;
+}
+
+.uvb-olivia__presence::before {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffd18c;
+  content: '';
+}
+
+.uvb-olivia__presence[data-presence='online']::before { background: #6ee7a0; box-shadow: 0 0 0 3px #6ee7a02b; }
+
+.uvb-olivia .uvb-olivia__close,
+.uvb-olivia .uvb-olivia__send {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: #20243160;
+  color: #fff;
+}
+
+.uvb-olivia .uvb-olivia__close:hover { background: #202431a0; }
+
+.uvb-olivia__messages {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+  min-height: 70px;
+  overflow-y: auto;
+  padding: 16px;
+  background: linear-gradient(#f6f7fb, #fff);
+}
+
+.uvb-olivia .uvb-olivia__message {
+  box-sizing: border-box;
+  flex: none;
+  max-width: 88%;
+  margin: 0;
+  padding: 10px 14px;
+  border: 1px solid #2024311a;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--olivia-ink);
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font: inherit;
+}
+
+.uvb-olivia .uvb-olivia__message--user { align-self: flex-end; background: var(--olivia-ink); color: #fff; }
+.uvb-olivia__sources { max-width: 100%; color: var(--olivia-ink); font-size: 12px; }
+.uvb-olivia .uvb-olivia__sources a { display: inline-block; margin: 2px 5px; overflow-wrap: anywhere; }
+.uvb-olivia .uvb-olivia__status { margin: 0; padding: 0 16px; font-size: 13px; }
+.uvb-olivia .uvb-olivia__status:not(:empty) { padding-bottom: 8px; }
+
+.uvb-olivia__form {
+  flex: none;
+  margin: 0;
+  padding: 12px 16px 14px;
+  border-top: 1px solid var(--olivia-border);
+  background: #fff;
+}
+
+.uvb-olivia__consent { margin-bottom: 9px; font-size: 12px; }
+.uvb-olivia .uvb-olivia__consent label { display: inline; color: inherit; font: inherit; cursor: pointer; }
+.uvb-olivia .uvb-olivia__consent input { margin: 0 4px 0 0; vertical-align: -2px; accent-color: #455ba2; }
+.uvb-olivia .uvb-olivia__consent a,
+.uvb-olivia .uvb-olivia__sources a { color: #394d95; text-decoration: underline; }
+.uvb-olivia__composer { display: flex; align-items: end; gap: 9px; }
+
+.uvb-olivia .uvb-olivia__composer textarea {
+  box-sizing: border-box;
+  flex: 1;
+  width: 0;
+  min-width: 0;
+  height: 48px;
+  margin: 0;
+  padding: 11px 12px;
+  border: 1px solid var(--olivia-border);
+  border-radius: 14px;
+  background: #f9fbff;
+  color: var(--olivia-ink);
+  font: inherit;
+  font-size: 16px;
+  resize: none;
+}
+
+.uvb-olivia .uvb-olivia__send { width: 48px; height: 48px; background: var(--olivia-gradient); }
+.uvb-olivia button:disabled { cursor: default; opacity: .55; }
+
+.uvb-olivia .uvb-olivia__reset {
+  display: block;
+  min-height: 32px;
+  margin: 4px 0 -5px auto;
+  border-radius: 4px;
+  background: transparent;
+  color: #394d95;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+@keyframes uvb-olivia-open {
+  from { opacity: 0; transform: translateY(12px) scale(.97); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 600px) {
+  .uvb-olivia { --olivia-edge: 12px; }
+  .uvb-olivia .uvb-olivia__launcher { width: 56px; height: 56px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uvb-olivia__dialog[open] { animation: none; }
+  .uvb-olivia .uvb-olivia__launcher { transition: none; }
+}
