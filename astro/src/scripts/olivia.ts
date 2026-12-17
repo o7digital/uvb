@@ -16,6 +16,8 @@ if (root) {
   const version = '3.6.0';
   let visitor = crypto.randomUUID();
   let busy = false;
+  let started = false;
+  const seen = new Set<string>();
 
   function setPresence(state: 'connecting' | 'online' | 'offline') {
     presence.dataset.presence = state;
@@ -48,6 +50,23 @@ if (root) {
     return message;
   }
 
+  async function checkConversation() {
+    if (!dialog.open || !started || busy) return;
+    const activeVisitor = visitor;
+    try {
+      const response = await fetch(`${api}?visitor=${activeVisitor}`, { cache: 'no-store', signal: AbortSignal.timeout(8000) });
+      if (!response.ok || activeVisitor !== visitor) return;
+      const thread = await response.json();
+      if (activeVisitor !== visitor) return;
+      for (const message of thread.messages ?? []) {
+        if (typeof message.id !== 'string' || typeof message.content !== 'string' || seen.has(message.id)) continue;
+        seen.add(message.id);
+        addMessage(message.content);
+      }
+    } catch { /* The next poll can recover from a connection interruption. */ }
+  }
+  window.setInterval(() => void checkConversation(), 8000);
+
   function addSources(sources: unknown) {
     if (!Array.isArray(sources)) return;
     const list = document.createElement('div');
@@ -71,6 +90,7 @@ if (root) {
 
   launcher.addEventListener('click', () => {
     dialog.showModal();
+    void checkConversation();
     if (presence.dataset.presence !== 'online' && !busy) {
       setPresence('connecting');
       void checkPresence();
@@ -92,6 +112,8 @@ if (root) {
 
   reset.addEventListener('click', () => {
     visitor = crypto.randomUUID();
+    started = false;
+    seen.clear();
     messages.replaceChildren(greeting);
     form.reset();
     status.textContent = '';
@@ -109,28 +131,34 @@ if (root) {
     input.value = '';
     updateControls();
     status.textContent = copy.thinking;
+    let delivered = false;
 
     try {
       const response = await fetch(api, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message, consent: true, language: root.dataset.language, visitor }),
+        body: JSON.stringify({ message, consent: true, language: root.dataset.language, visitor, page: location.pathname }),
         signal: AbortSignal.timeout(58000),
       });
       if (response.status === 429) {
         status.textContent = copy.rateLimit;
         return;
       }
+      if (response.status === 409) {
+        status.textContent = copy.closed;
+        return;
+      }
       const data = await response.json();
       if (!response.ok || data.version !== version || typeof data.reply !== 'string') throw new Error('Olivia did not reply');
-      addMessage(data.reply);
+      if (data.reply) addMessage(data.reply);
       addSources(data.sources);
+      delivered = started = true;
       setPresence('online');
-      status.textContent = '';
+      status.textContent = data.status === 'manual' ? copy.team : '';
     } catch {
       status.textContent = copy.retry;
     } finally {
-      if (status.textContent) {
+      if (!delivered) {
         sent.remove();
         if (!input.value) input.value = message;
       }

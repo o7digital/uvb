@@ -1,0 +1,48 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+---
+<SiteLayout lang="es" path="/boletin/" title="Boletín UVB">
+  <section class="newsletter">
+    <h1>Boletín UVB</h1>
+    <p>Recibe novedades de la Universidad Valle del Bravo.</p>
+    <form data-newsletter method="post">
+      <label>Correo electrónico<input name="email" type="email" autocomplete="email" maxlength="254" required /></label>
+      <label class="agreement"><input name="consent" type="checkbox" required /><span>Acepto recibir el boletín y he leído el <a href="/aviso-de-privacidad/">Aviso de Privacidad</a>.</span></label>
+      <button class="button" type="submit" disabled>Suscribirme</button>
+      <p role="status"></p>
+    </form>
+  </section>
+</SiteLayout>
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-newsletter]')!;
+  const submit = form.querySelector('button')!;
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const status = form.querySelector('[role="status"]')!;
+    if (submit.disabled || !form.reportValidity()) return;
+    const data = new FormData(form);
+    submit.disabled = true;
+    status.textContent = 'Guardando…';
+    try {
+      const response = await fetch('/api/newsletter/', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: data.get('email'), consent: data.has('consent') }),
+        signal: AbortSignal.timeout(13000),
+      });
+      if (!response.ok) throw new Error('Subscription unavailable');
+      form.reset();
+      status.textContent = 'Tu suscripción ha sido registrada.';
+    } catch {
+      status.textContent = 'No pudimos registrar tu suscripción. Inténtalo de nuevo.';
+    } finally { submit.disabled = false; }
+  });
+  submit.disabled = false;
+</script>
+<style>
+  .newsletter { max-width: 640px; margin: 0 auto; padding: clamp(2rem, 6vw, 5rem) 1.5rem; }
+  form { display: grid; gap: 1rem; margin-top: 1.6rem; }
+  label { display: grid; gap: .35rem; }
+  input[type=email] { min-height: 44px; border: 1px solid #8fa69a; border-radius: 6px; padding: .55rem; }
+  .agreement { display: flex; align-items: baseline; gap: .6rem; }
+  button { justify-self: start; }
+</style>
