@@ -3,8 +3,9 @@
   --olivia-blue: #8da2fb;
   --olivia-border: #e3e8f8;
   --olivia-gradient: linear-gradient(135deg, #202431, #455ba2 65%, #566dc3);
-  --olivia-edge: 24px;
-  --olivia-bottom: max(var(--olivia-edge), env(safe-area-inset-bottom));
+  --olivia-edge: 38px;
+  --olivia-right: max(var(--olivia-edge), env(safe-area-inset-right));
+  --olivia-bottom: calc(100px + env(safe-area-inset-bottom));
   color: var(--olivia-ink);
   font: 14px/1.5 system-ui, sans-serif;
 }
@@ -35,7 +36,7 @@
 
 .uvb-olivia .uvb-olivia__launcher {
   position: fixed;
-  left: max(var(--olivia-edge), env(safe-area-inset-left));
+  right: max(32px, var(--olivia-right));
   bottom: var(--olivia-bottom);
   z-index: 80;
   display: grid;
@@ -54,10 +55,10 @@
 
 .uvb-olivia__dialog {
   position: fixed;
-  inset: auto auto var(--olivia-bottom) max(var(--olivia-edge), env(safe-area-inset-left));
+  inset: auto var(--olivia-right) var(--olivia-bottom) auto;
   box-sizing: border-box;
-  width: min(420px, calc(100vw - 2 * var(--olivia-edge)));
-  height: min(640px, calc(100dvh - 2 * var(--olivia-bottom)));
+  width: min(420px, calc(100vw - var(--olivia-right) - max(var(--olivia-edge), env(safe-area-inset-left))));
+  height: min(640px, calc(100dvh - var(--olivia-bottom) - var(--olivia-edge)));
   max-width: none;
   max-height: none;
   margin: 0;
