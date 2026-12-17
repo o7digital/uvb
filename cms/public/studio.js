@@ -260,7 +260,7 @@ async function connectionsView() {
 
 async function newsletter(draftId) {
   const [{ campaigns, subscribers }, connections] = await Promise.all([request('/api/newsletter'), request('/api/marketing/connections')]);
-  if (current !== 'newsletter') return;
+  if (current !== 'newsletter-list') return;
   screen.innerHTML = `<h1>Mailing · Boletín</h1><section id="campaigns" class="panel"></section>
     <section class="panel"><div class="editor-header"><h2>Envío por SMTP</h2><button id="refresh-delivery" type="button" class="secondary">Actualizar historial</button></div>
       <p>${connections.smtp ? 'Remitente UVB conectado' : 'SMTP pendiente · configura el remitente autorizado de UVB.'}</p>

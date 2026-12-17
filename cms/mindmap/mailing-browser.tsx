@@ -1,3 +1,4 @@
+// CRM Suites Mine admin/mail components, adapted to the authenticated UVB Studio workspace.
 import { createRoot } from 'react-dom/client';
 import Mailing from './mailing/Mailing';
 
