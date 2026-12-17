@@ -164,11 +164,24 @@ export function mountVisualEditor(screen, pages, { request, notice, markDirty, p
   let background;
   let scrollTo;
   let uploadTarget;
+  let seoUntil = 0;
+  let video;
 
   screen.innerHTML = `
     <div class="editor-header"><div><h1>Editor visual</h1><p id="editor-page-name" aria-live="polite"></p></div>
       <div class="tools editor-actions"><button id="save-page" type="button">Guardar borrador</button><button id="publish-page" type="button" class="secondary">Actualizar vista previa</button></div>
     </div>
+    <div class="editor-zones" aria-label="Zonas de edición">
+      <button type="button" class="zone-seo" id="open-seo">SEO · Acceso protegido</button>
+      <span class="zone-green">Secciones y enlaces editables</span>
+      <span class="zone-blue">Texto, imágenes y video</span>
+      <button type="button" class="zone-blue" id="add-page-video">Subir video</button>
+    </div>
+    <section id="seo-panel" class="panel seo-panel" hidden>
+      <h2>SEO de esta página</h2>
+      <form id="unlock-seo"><label>Contraseña exclusiva de SEO<input name="password" type="password" autocomplete="off" required maxlength="512"></label><button type="submit">Desbloquear SEO</button></form>
+      <div id="seo-fields" class="stack"></div>
+    </section>
     <nav class="campus-tabs" aria-label="Campus">
       ${Object.entries(campusNames).map(([id, name]) => `<button type="button" class="secondary" data-campus="${id}">${name}</button>`).join('')}
     </nav>
@@ -201,6 +214,7 @@ export function mountVisualEditor(screen, pages, { request, notice, markDirty, p
         </div>
         <button type="button" id="replace-image" class="secondary" hidden>Cambiar imagen</button>
         <button type="button" id="replace-background" class="secondary" hidden>Cambiar fondo</button>
+        <button type="button" id="upload-video" class="zone-blue" hidden>Subir video MP4 o WebM</button>
         <label id="placeholder-editor" hidden>Texto de ayuda<input id="edit-placeholder" maxlength="240"></label>
         <label id="link-editor" hidden>Destino del enlace<input id="edit-link" type="text" maxlength="2048"></label>
         <button type="button" id="follow-link" class="secondary" hidden>Abrir página</button>
@@ -300,27 +314,33 @@ export function mountVisualEditor(screen, pages, { request, notice, markDirty, p
     if (!groups.size) result.textContent = 'No se encontraron páginas.';
   }
 
-  function setSelection(node, link, backdrop) {
+  function setSelection(node, link, backdrop, media) {
     selected?.removeAttribute('data-uvb-selected');
     if (selected?.isContentEditable) selected.contentEditable = 'false';
     selected = node;
     anchor = link;
     background = backdrop;
+    video = media;
+    if (node?.dataset.uvbZone === 'seo' && seoUntil <= Date.now()) {
+      selected = node = null;
+      void showSeo().catch(error => notice(error.message, true));
+    }
     const text = node?.hasAttribute('data-uvb-field') && node.tagName !== 'IMG';
     const image = node?.tagName === 'IMG';
     const placeholder = node?.hasAttribute('data-uvb-placeholder');
     const canEditLink = anchor?.hasAttribute('data-uvb-link');
-    byId('editor-inspector').hidden = !selected && !anchor && !background;
+    byId('editor-inspector').hidden = !selected && !anchor && !background && !video;
     byId('format-text').hidden = !text;
     byId('replace-image').hidden = !image;
     byId('replace-background').hidden = !background;
+    byId('upload-video').hidden = !video;
     byId('placeholder-editor').hidden = !placeholder;
     byId('link-editor').hidden = !canEditLink;
     byId('follow-link').hidden = !anchor?.getAttribute('href');
     byId('follow-link').textContent = destination(anchor?.getAttribute('href'))?.path ? 'Abrir en el editor' : 'Abrir enlace';
     byId('edit-link').value = anchor?.getAttribute('href') ?? '';
     byId('edit-placeholder').value = selected?.getAttribute('placeholder') ?? '';
-    byId('selection-label').textContent = image ? 'Imagen' : placeholder ? 'Campo del formulario' : text ? 'Texto seleccionado' : anchor ? 'Enlace seleccionado' : 'Fondo de la sección';
+    byId('selection-label').textContent = image ? 'Imagen' : placeholder ? 'Campo del formulario' : text ? 'Texto seleccionado' : video ? 'Video de la sección' : anchor ? 'Enlace seleccionado' : 'Fondo de la sección';
     selected?.setAttribute('data-uvb-selected', '');
     if (text) {
       selected.contentEditable = 'true';
@@ -344,6 +364,7 @@ export function mountVisualEditor(screen, pages, { request, notice, markDirty, p
     const next = routes.get(path);
     if (!next) return;
     setSelection(null, null);
+    byId('seo-panel').hidden = true;
     scrollTo = initial ? 'campuses' : hash;
     page = next;
     scope = campusOf(path);
@@ -368,11 +389,12 @@ export function mountVisualEditor(screen, pages, { request, notice, markDirty, p
     const outline = doc.createElement('style');
     outline.textContent = `
       .elementor-nav-menu--main .sub-menu.expanded {display:block}
-      html[data-uvb-studio-mode="edit"] [data-uvb-field],
-      html[data-uvb-studio-mode="edit"] [data-uvb-link],
-      html[data-uvb-studio-mode="edit"] [data-uvb-placeholder] {outline:1px dashed #168954;outline-offset:2px;cursor:pointer}
-      html[data-uvb-studio-mode="edit"] [data-uvb-selected] {outline:2px solid #0b7140;cursor:text}
+      html[data-uvb-studio-mode="edit"] :is([data-uvb-zone="green"],[data-uvb-video-slot]) {outline:2px dashed #13834f;outline-offset:-2px;cursor:pointer}
+      html[data-uvb-studio-mode="edit"] [data-uvb-zone="blue"] {outline:2px solid #2458ce;outline-offset:2px;cursor:pointer}
+      html[data-uvb-studio-mode="edit"] [data-uvb-zone="seo"] {outline:2px solid #c12033;outline-offset:3px;cursor:pointer}
+      html[data-uvb-studio-mode="edit"] [data-uvb-selected] {outline-width:3px;cursor:text}
       html[data-uvb-studio-mode="edit"] [data-uvb-selected]:empty {min-height:1em}
+      video[data-uvb-uploaded] {display:block;max-width:100%;height:auto;margin:1rem auto}
     `;
     doc.head.append(outline);
     doc.documentElement.dataset.uvbStudioMode = mode;
@@ -389,6 +411,10 @@ export function mountVisualEditor(screen, pages, { request, notice, markDirty, p
       }
     }
     for (const [key, edit] of changes ?? []) {
+      if (edit.type === 'video') {
+        const node = doc.querySelector(`[data-uvb-video="${key}"], [data-uvb-video-slot="${key}"]`);
+        if (node) showVideo(node, key, edit.value);
+      }
       if (edit.type === 'link') doc.querySelector('[data-uvb-link="' + key + '"]')?.setAttribute('href', edit.value);
       if (edit.type === 'background') {
         const node = doc.querySelector('[data-uvb-background="' + key + '"]');
@@ -417,9 +443,10 @@ export function mountVisualEditor(screen, pages, { request, notice, markDirty, p
       if (event.defaultPrevented && !(mode === 'edit' && field)) return;
       if (link) event.preventDefault();
       const backdrop = target.closest('[data-uvb-background]');
-      if (mode === 'edit' && (field || link?.dataset.uvbLink || backdrop)) {
+      const media = target.closest('[data-uvb-video]') ?? target.closest('[data-uvb-video-slot]');
+      if (mode === 'edit' && (field || link?.dataset.uvbLink || backdrop || media)) {
         if (field === selected && active.activeElement === field) return;
-        setSelection(field, link, backdrop);
+        setSelection(field, link, backdrop, media);
       } else if (link) follow(link.getAttribute('href'));
     });
     doc.addEventListener('paste', event => {
@@ -433,6 +460,11 @@ export function mountVisualEditor(screen, pages, { request, notice, markDirty, p
     doc.addEventListener('input', event => {
       const field = event.target.closest('[data-uvb-field]');
       if (mode === 'edit' && field?.isContentEditable) {
+        if (field.dataset.uvbZone === 'seo' && seoUntil <= Date.now()) {
+          field.contentEditable = 'false';
+          notice('El acceso SEO caducó. Vuelve a desbloquearlo.', true);
+          return;
+        }
         remember(loadedPage, field.dataset.uvbField, 'text', field.innerHTML);
       }
     });
@@ -481,12 +513,70 @@ export function mountVisualEditor(screen, pages, { request, notice, markDirty, p
   byId('replace-image').addEventListener('click', () => {
     if (!selected || selected.tagName !== 'IMG') return;
     uploadTarget = { page, node: selected, key: selected.dataset.uvbField, type: 'image' };
+    choose.accept = 'image/jpeg,image/png,image/webp,image/avif';
     choose.click();
   });
   byId('replace-background').addEventListener('click', () => {
     if (!background) return;
     uploadTarget = { page, node: background, key: background.dataset.uvbBackground, type: 'background' };
+    choose.accept = 'image/jpeg,image/png,image/webp,image/avif';
     choose.click();
+  });
+  function chooseVideo(node) {
+    if (!node) { notice('Abre una página y selecciona una sección disponible para video.', true); return; }
+    uploadTarget = { page, node, key: node.dataset.uvbVideo ?? node.dataset.uvbVideoSlot, type: 'video' };
+    choose.accept = 'video/mp4,video/webm';
+    choose.click();
+  }
+  byId('upload-video').addEventListener('click', () => chooseVideo(video));
+  byId('add-page-video').addEventListener('click', () => chooseVideo(video ?? active?.querySelector('[data-uvb-video-slot]')));
+
+  function showVideo(node, key, id) {
+    const element = node.tagName === 'VIDEO' ? node : node.querySelector(`[data-uvb-uploaded="${key}"]`) ?? node.ownerDocument.createElement('video');
+    if (!element.parentNode) {
+      element.dataset.uvbUploaded = key;
+      element.controls = true;
+      element.playsInline = true;
+      node.append(element);
+    }
+    element.src = location.origin + '/api/media/' + id;
+  }
+
+  async function showSeo() {
+    const target = page;
+    byId('seo-panel').hidden = false;
+    const data = await request('/api/seo/' + target.id);
+    if (target !== page) return;
+    seoUntil = data.until;
+    const unlocked = seoUntil > Date.now();
+    byId('unlock-seo').hidden = unlocked;
+    const container = byId('seo-fields');
+    container.replaceChildren();
+    for (const field of data.fields) {
+      const label = document.createElement('label');
+      label.textContent = field.label;
+      const control = document.createElement('input');
+      control.maxLength = field.max;
+      control.value = pending.get(target.id)?.get(field.key)?.value ?? field.value;
+      control.readOnly = !unlocked;
+      control.addEventListener('input', () => remember(target, field.key, 'seo', control.value));
+      label.append(control);
+      container.append(label);
+    }
+  }
+  byId('open-seo').addEventListener('click', () => {
+    if (!byId('seo-panel').hidden) byId('seo-panel').hidden = true;
+    else void showSeo().catch(error => notice(error.message, true));
+  });
+  byId('unlock-seo').addEventListener('submit', async event => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    try {
+      await request('/api/seo/access', Object.fromEntries(new FormData(form)));
+      form.reset();
+      await showSeo();
+      notice('SEO desbloqueado durante 15 minutos.');
+    } catch (error) { notice(error.message, true); }
   });
   choose.addEventListener('change', async () => {
     const file = choose.files[0];
@@ -496,15 +586,17 @@ export function mountVisualEditor(screen, pages, { request, notice, markDirty, p
     const data = new FormData();
     data.set('file', file);
     try {
-      const { id } = await request('/api/images', data);
+      if (target.type === 'video' && file.size > 50000000) throw new Error('Usa un video de hasta 50 MB.');
+      const { id } = await request('/api/media', data);
       const src = location.origin + '/api/image/' + id;
       if (target.type === 'background') target.node.style.backgroundImage = 'url("' + src + '")';
+      else if (target.type === 'video') showVideo(target.node, target.key, id);
       else {
         target.node.src = src;
         target.node.removeAttribute('srcset');
       }
       remember(target.page, target.key, target.type, id);
-      notice('Imagen lista para guardar.');
+      notice(target.type === 'video' ? 'Video listo para guardar.' : 'Imagen lista para guardar.');
     } catch (error) {
       notice(error.message, true);
     }
@@ -537,6 +629,6 @@ export function mountVisualEditor(screen, pages, { request, notice, markDirty, p
 
   byId('save-page').addEventListener('click', () => void save(false));
   byId('publish-page').addEventListener('click', () => void save(true));
-  setMode('navigate');
-  openPage('/', '', true);
+  setMode('edit');
+  openPage('/');
 }

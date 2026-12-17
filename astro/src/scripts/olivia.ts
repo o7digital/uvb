@@ -11,6 +11,8 @@ if (root) {
   const status = root.querySelector<HTMLElement>('[data-status]')!;
   const url = '/api/olivia/';
   let visitor = crypto.randomUUID();
+  let started = false;
+  const seen = new Set<string>();
   type Message = { role: 'user' | 'assistant'; text: string; sources?: string[] };
   let messages: Message[] = [];
 
@@ -51,7 +53,26 @@ if (root) {
       presence(response.ok && data.available && data.version === '3.6.0' ? 'online' : 'offline');
     } catch { presence('offline'); }
   }
-  root.querySelector('[data-open]')?.addEventListener('click', () => dialog.showModal());
+  async function checkConversation() {
+    if (!dialog.open || !started || reset.disabled) return;
+    const id = visitor;
+    try {
+      const response = await fetch(`${url}?visitor=${id}`, { cache: 'no-store', signal: AbortSignal.timeout(8000) });
+      if (!response.ok) return;
+      const thread = await response.json();
+      if (id !== visitor) return;
+      let changed = false;
+      for (const message of thread.messages ?? []) {
+        if (typeof message.id !== 'string' || typeof message.content !== 'string' || seen.has(message.id)) continue;
+        seen.add(message.id);
+        messages.push({ role: 'assistant', text: message.content });
+        changed = true;
+      }
+      if (changed) render();
+    } catch { /* The next poll can recover from a connection interruption. */ }
+  }
+  window.setInterval(() => void checkConversation(), 8000);
+  root.querySelector('[data-open]')?.addEventListener('click', () => { dialog.showModal(); void checkConversation(); });
   root.querySelector('[data-close]')?.addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', event => {
     if (event.target !== dialog) return;
@@ -65,6 +86,8 @@ if (root) {
   });
   reset.addEventListener('click', () => {
     visitor = crypto.randomUUID();
+    started = false;
+    seen.clear();
     messages = [];
     checkbox.checked = false;
     status.textContent = '';
@@ -84,19 +107,20 @@ if (root) {
     try {
       const response = await fetch(url, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message, consent: true, language: root.dataset.language, visitor }),
+        body: JSON.stringify({ message, consent: true, language: root.dataset.language, visitor, page: location.pathname }),
         signal: AbortSignal.timeout(58000),
       });
       const data = await response.json();
-      if (!response.ok || data.version !== '3.6.0' || typeof data.reply !== 'string') throw new Error('Olivia failure');
-      messages.push({ role: 'assistant', text: data.reply, sources: Array.isArray(data.sources) ? data.sources : [] });
+      if (!response.ok || data.version !== '3.6.0' || typeof data.reply !== 'string') throw new Error(response.status === 409 ? 'closed' : 'unavailable');
+      started = true;
+      if (data.reply) messages.push({ role: 'assistant', text: data.reply, sources: Array.isArray(data.sources) ? data.sources : [] });
       messages = messages.slice(-24);
       presence('online');
-      status.textContent = '';
-    } catch {
+      status.textContent = data.status === 'manual' ? copy.team : '';
+    } catch (error) {
       messages.pop();
       if (!input.value) input.value = message;
-      status.textContent = copy.error;
+      status.textContent = error instanceof Error && error.message === 'closed' ? copy.closed : copy.error;
     } finally {
       submit.disabled = reset.disabled = false;
       render();

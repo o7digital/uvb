@@ -1,7 +1,7 @@
 import {useEffect,useRef,useState} from 'react';
 import Editor,{type DraftInput,type Transport} from './Editor';
 import AccessGate from './AccessGate';
-export type WorkspaceOptions={transport:Transport;brand:string;language?:string;manageHref?:string;topics:string[];authors:string[];onDirty?:(dirty:boolean)=>void;editorLinks?:{label:string;href:string}[]};
+export type WorkspaceOptions={transport:Transport;brand:string;language?:string;manageHref?:string;topics:string[];authors:string[];onDirty?:(dirty:boolean)=>void;onCampaign?:(kind:'social'|'newsletter',id:string)=>void;editorLinks?:{label:string;href:string}[]};
 type Draft=DraftInput&{revision:number};
 export default function Workspace(options:WorkspaceOptions){
  return <AccessGate transport={options.transport} brand={options.brand} language={options.language} manageHref={options.manageHref}><EditorWorkspace {...options}/></AccessGate>;
@@ -18,7 +18,16 @@ function EditorWorkspace(options:WorkspaceOptions){
   document.addEventListener('click',click,true);return()=>document.removeEventListener('click',click,true);
  },[view]);
  const showDrafts=async()=>{if(!leave())return;const result=await options.transport<{drafts:Draft[]}>('drafts');setDrafts(result.drafts);setDraft(null);mark(false);setView('drafts');};
- const prepare=async(input:DraftInput)=>{const value=await options.transport<Draft>('drafts/prepare',input);setDraft(value);mark(false);setView('drafts');setDrafts((await options.transport<{drafts:Draft[]}>('drafts')).drafts);};
+ const prepare=async(input:DraftInput)=>{
+  if(input.kind!=='article'&&options.onCampaign){
+   const value=await options.transport<{id:string}>('dispatch',input);
+   mark(false);
+   options.onCampaign(input.kind,value.id);
+   return;
+  }
+  const value=await options.transport<Draft>('drafts/prepare',input);
+  setDraft(value);mark(false);setView('drafts');setDrafts((await options.transport<{drafts:Draft[]}>('drafts')).drafts);
+ };
  const task=async(fn:()=>Promise<void>)=>{setBusy(true);setError('');try{await fn();}catch(e){setError((e as Error).message);}finally{setBusy(false);}};
  const update=(patch:Partial<Draft>)=>{if(draft){setDraft({...draft,...patch});mark(true);}};
  const download=()=>{if(!draft)return;const url=URL.createObjectURL(new Blob([`# ${draft.title}\n\n${draft.body}\n\n${draft.author}`],{type:'text/markdown;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='tema-'+draft.id+'.md';a.click();URL.revokeObjectURL(url);};

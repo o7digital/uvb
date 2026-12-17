@@ -7,11 +7,13 @@ const copy = en ? {
   close: 'Close', send: 'Send', prompt: 'Your question…', consent: 'I agree that Olivia may process my messages to answer my question.',
   privacy: 'Privacy notice', reset: 'New conversation', online: 'Online', offline: 'Unavailable', checking: 'Connecting…',
   thinking: 'Olivia is typing…', error: 'Olivia is temporarily unavailable. Please try again or contact Admissions.', sources: 'UVB sources',
+  team: 'The UVB team is handling this conversation.', closed: 'This conversation is closed. Start a new one to send another message.',
 } : {
   open: 'Hablar con Olivia IA', sub: 'Asistente virtual de la UVB', greeting: 'Hola, soy Olivia IA. ¿En qué puedo ayudarte sobre la UVB?',
   close: 'Cerrar', send: 'Enviar', prompt: 'Tu pregunta…', consent: 'Acepto que Olivia procese mis mensajes para responder mi consulta.',
   privacy: 'Aviso de Privacidad', reset: 'Nueva conversación', online: 'En línea', offline: 'No disponible', checking: 'Conectando…',
   thinking: 'Olivia está escribiendo…', error: 'Olivia no está disponible por el momento. Inténtalo de nuevo o contacta a Admisiones.', sources: 'Fuentes de la UVB',
+  team: 'El equipo UVB está atendiendo esta conversación.', closed: 'Esta conversación está cerrada. Inicia otra para enviar un mensaje.',
 };
 ---
 <div data-olivia data-engine="olivia-v3.6" data-language={lang} data-copy={JSON.stringify(copy)}>

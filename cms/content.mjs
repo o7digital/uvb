@@ -18,6 +18,10 @@ const children = node => node.childNodes ?? [];
 const plain = node => node.nodeName === '#text' ? node.value : children(node).map(plain).join(' ');
 const hasImage = node => node.tagName === 'img' || children(node).some(hasImage);
 export const pageId = path => createHash('sha256').update(path).digest('hex').slice(0, 32);
+export const imageTypes = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/avif']);
+export const videoTypes = new Set(['video/mp4', 'video/webm']);
+export const mediaFields = new Set(['image', 'background', 'video']);
+export const maxVideo = 50000000;
 
 export function cleanLink(value) {
   if (typeof value !== 'string' || value.length > 2048) return null;
@@ -63,7 +67,7 @@ export function inspectPage(html, path, overrides = {}, options = {}) {
       const index = positions.get(prefix) ?? 0;
       positions.set(prefix, index + 1);
       const key = pageId(path + ':' + prefix + ':' + index);
-      fields[key] = { type: isImage ? 'image' : 'text', value: isImage ? src : serialize(node), label: isImage ? attr(node, 'alt') || 'Imagen' : plain(node).trim().slice(0, 120), text: isText ? plain(node).trim() : undefined };
+      fields[key] = { type: isImage ? 'image' : 'text', zone: node.tagName === 'h1' ? 'seo' : 'blue', value: isImage ? src : serialize(node), label: isImage ? attr(node, 'alt') || 'Imagen' : plain(node).trim().slice(0, 120), text: isText ? plain(node).trim() : undefined };
       const edit = overrides[key];
       if (edit?.type === fields[key].type) {
         if (isText) {
@@ -77,7 +81,10 @@ export function inspectPage(html, path, overrides = {}, options = {}) {
         }
       }
       node.uvbPrimaryField = true;
-      if (options.annotate) writeAttr(node, 'data-uvb-field', key);
+      if (options.annotate) {
+        writeAttr(node, 'data-uvb-field', key);
+        writeAttr(node, 'data-uvb-zone', fields[key].zone);
+      }
       return;
     }
     for (const child of children(node)) dive(child, section, context);
@@ -91,7 +98,7 @@ export function inspectPage(html, path, overrides = {}, options = {}) {
     const index = extraPositions.get(prefix) ?? 0;
     extraPositions.set(prefix, index + 1);
     const key = pageId(path + ':extra:' + prefix + ':' + index);
-    fields[key] = { type, value };
+    fields[key] = { type, value, zone: type === 'text' || type === 'video' ? 'blue' : 'green' };
     const edit = overrides[key];
     if (edit?.type === type) {
       if (type === 'text') {
@@ -111,12 +118,32 @@ export function inspectPage(html, path, overrides = {}, options = {}) {
           writeAttr(node, 'style', style + ';background-image:url("' + source + '")');
           changed = true;
         }
+      } else if (type === 'video') {
+        const source = options.images?.get(edit.value);
+        if (source) {
+          if (node.tagName === 'video') writeAttr(node, 'src', source);
+          else {
+            const existing = children(node).find(child => attr(child, 'data-uvb-uploaded') === key);
+            if (existing) writeAttr(existing, 'src', source);
+            else {
+              const video = parseFragment('<video controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>').childNodes[0];
+              writeAttr(video, 'src', source);
+              writeAttr(video, 'data-uvb-uploaded', key);
+              video.parentNode = node;
+              node.childNodes.push(video);
+            }
+          }
+          changed = true;
+        }
       } else if (typeof edit.value === 'string' && edit.value.length <= 240) {
         writeAttr(node, 'placeholder', edit.value);
         changed = true;
       }
     }
-    if (options.annotate) writeAttr(node, marker, key);
+    if (options.annotate) {
+      writeAttr(node, marker, key);
+      if (marker !== 'data-uvb-video-slot') writeAttr(node, 'data-uvb-zone', fields[key].zone);
+    }
   }
 
   function extras(node, section, parentField) {
@@ -127,6 +154,12 @@ export function inspectPage(html, path, overrides = {}, options = {}) {
     else if (['header', 'footer', 'nav'].includes(node.tagName)) section += ':' + node.tagName;
     const href = attr(node, 'href');
     const classes = attr(node, 'class')?.split(/\s+/) ?? [];
+    if (node.tagName === 'video' && attr(node, 'data-uvb-uploaded') === undefined) {
+      addField(node, section, 'video', attr(node, 'src') ?? '', 'data-uvb-video');
+    }
+    if (node.tagName === 'main' || classes.includes('e-parent')) {
+      addField(node, section, 'video', '', 'data-uvb-video-slot');
+    }
     if (node.tagName === 'a' && href && !href.startsWith('javascript:')) {
       addField(node, section, 'link', href, 'data-uvb-link');
     }
@@ -146,6 +179,29 @@ export function inspectPage(html, path, overrides = {}, options = {}) {
     for (const child of children(node)) extras(child, section, parentField || node.uvbPrimaryField || textField);
   }
   extras(document, 'site', false);
+
+  const head = children(children(document).find(node => node.tagName === 'html') ?? {}).find(node => node.tagName === 'head');
+  if (head) {
+    for (const [name, label, max] of [['title', 'Título SEO', 160], ['description', 'Descripción SEO', 320]]) {
+      const key = pageId(path + ':seo:' + name);
+      let node = children(head).find(child => name === 'title' ? child.tagName === 'title' : child.tagName === 'meta' && attr(child, 'name') === name);
+      fields[key] = { type: 'seo', zone: 'seo', value: node ? (name === 'title' ? plain(node) : attr(node, 'content') ?? '') : '', label, max };
+      const edit = overrides[key];
+      if (edit?.type === 'seo' && typeof edit.value === 'string' && edit.value.length <= max) {
+        if (!node) {
+          const shell = parse(name === 'title' ? '<title></title>' : '<meta name="description">');
+          node = children(children(children(shell).find(child => child.tagName === 'html')).find(child => child.tagName === 'head'))[0];
+          node.parentNode = head;
+          head.childNodes.push(node);
+        }
+        if (name === 'title') node.childNodes = [{ nodeName: '#text', value: edit.value, parentNode: node }];
+        else writeAttr(node, 'content', edit.value);
+        const social = children(head).find(child => attr(child, 'property') === 'og:' + name);
+        if (social) writeAttr(social, 'content', edit.value);
+        changed = true;
+      }
+    }
+  }
 
   function contactText(node, footer = false) {
     footer ||= node.tagName === 'footer';

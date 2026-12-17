@@ -7,6 +7,7 @@ export type Idea = Point & {
   color: "blue" | "coffee" | "green" | "rose";
   article?: string;
   social?: string;
+  newsletter?: string;
 };
 type Edge = { id: string; from: string; to: string; label: string };
 export type MapDoc = {
@@ -54,7 +55,7 @@ function starter(brand: string, topics: string[]): MapDoc {
   };
 }
 export type Transport = <T>(path:string, body?:unknown, method?:string)=>Promise<T>;
-export type DraftInput={id:string;kind:'article'|'social';title:string;body:string;author:string};
+export type DraftInput={id:string;kind:'article'|'social'|'newsletter';title:string;body:string;author:string};
 export default function MindMap({transport:api,notify,onDraft,onDrafts,brand,topics,authors,onDirty}: {
  transport:Transport;notify:(s:string)=>void;onDraft:(draft:DraftInput)=>Promise<void>;onDrafts:()=>void;
  brand:string;topics:string[];authors:string[];onDirty?:(dirty:boolean)=>void;
@@ -187,7 +188,7 @@ export default function MindMap({transport:api,notify,onDraft,onDrafts,brand,top
       y: Math.min(1600, Math.max(0, (event.clientY - bounds.top) / zoom)),
     };
   };
-  const convert = async (kind: "article" | "social") => {
+  const convert = async (kind: DraftInput['kind']) => {
     if (!node || !current.current) return;
     let m = current.current;
     const id = node[kind] || uid();
@@ -198,7 +199,7 @@ export default function MindMap({transport:api,notify,onDraft,onDrafts,brand,top
     await persist(m);
     const related=m.edges.filter(e=>e.from===node.id||e.to===node.id).map(e=>m.nodes.find(n=>n.id===(e.from===node.id?e.to:e.from))!).filter(Boolean);
     const body=[node.notes||node.title,...related.map(n=>`${n.title}\n${n.notes}`)].join('\n\n');
-    if(body.length>30000)throw new Error('Divide este tema en subtemas; sus notas superan el tamaño de un borrador.');
+    if(body.length>(kind==='article' ? 30000 : 12000))throw new Error('Divide este tema en subtemas; sus notas superan el tamaño de un borrador.');
     await onDraft({id,kind,title:node.title,body,author});
 
   };
@@ -621,7 +622,10 @@ export default function MindMap({transport:api,notify,onDraft,onDrafts,brand,top
               >
                 {node.social
                   ? "Abrir / preparar publicación"
-                  : "Crear borrador para redes"}
+                  : "Preparar en Buffer Studio"}
+              </button>
+              <button className="nd-button" onClick={() => void perform(() => convert("newsletter"))}>
+                {node.newsletter ? "Abrir campaña de mailing" : "Preparar campaña de mailing"}
               </button>
               <button
                 className="nd-button"

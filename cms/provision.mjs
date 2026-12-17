@@ -22,6 +22,9 @@ const definitions = {
   uvb_social_profiles: ['hub', 'Redes · perfiles', [field('platform'), field('url')]],
   uvb_social_drafts: ['edit_note', 'Redes · borradores', [field('title'), field('platform'), field('body', 'text'), state]],
   uvb_editorial: ['account_tree', 'Mapa mental · documentos', [field('kind'), field('title'), field('body', 'json'), serial]],
+  uvb_deliveries: ['outbox', 'Historial de envíos', [field('provider'), field('reference'), field('target'), state, field('remote_id'), field('created', 'timestamp')]],
+  uvb_newsletter_optouts: ['unsubscribe', 'Boletín · bajas', [field('created', 'timestamp')]],
+  uvb_connections: ['key', 'Credenciales cifradas', [field('secret', 'text')]],
 };
 
 const existing = await api('/collections');
@@ -72,5 +75,6 @@ await service('UVB Website Build', access.buildToken, [
 ]);
 await service('UVB Newsletter Intake', access.newsletterWriteToken ?? access.newsletterToken, [
   ['uvb_subscribers', 'create', ['*']],
+  ['uvb_newsletter_optouts', 'create', ['*']],
 ]);
 console.log('UVB collections, initial records and private service identities verified.');

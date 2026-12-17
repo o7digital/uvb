@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { astroPages } from '../astro/src/official/catalog.mjs';
 import { directusClient } from './directus.mjs';
-import { inspectPage, pageId } from './content.mjs';
+import { inspectPage, pageId, mediaFields, maxVideo } from './content.mjs';
 
 export default function studioBuild() {
   return {
@@ -29,16 +29,16 @@ export default function studioBuild() {
             social.set(row.id, row.url);
           }
           const ids = new Set([...records.values()].flatMap(fields =>
-            Object.values(fields).filter(field => ['image', 'background'].includes(field.type)).map(field => field.value)));
+            Object.values(fields).filter(field => mediaFields.has(field.type)).map(field => field.value)));
           if (ids.size) await mkdir(join(output, '_cms'), { recursive: true });
           for (const id of ids) {
             if (!/^[\da-f-]{36}$/i.test(id)) throw new Error('Invalid Directus asset reference');
-            const response = await api('/assets/' + id, { raw: true });
+            const response = await api('/assets/' + id, { raw: true, timeout: 90000 });
             const mime = response.headers.get('content-type')?.split(';')[0];
-            const ext = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/avif': 'avif' }[mime];
+            const ext = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/avif': 'avif', 'video/mp4': 'mp4', 'video/webm': 'webm' }[mime];
             if (!ext) throw new Error('Invalid CMS asset type');
             const bytes = Buffer.from(await response.arrayBuffer());
-            if (bytes.length > 12000000) throw new Error('CMS image exceeds the size limit');
+            if (bytes.length > (mime.startsWith('video/') ? maxVideo : 12000000)) throw new Error('CMS media exceeds the size limit');
             const name = createHash('sha256').update(bytes).digest('hex').slice(0, 24) + '.' + ext;
             await writeFile(join(output, '_cms', name), bytes);
             images.set(id, '/_cms/' + name);

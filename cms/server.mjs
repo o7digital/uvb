@@ -1,8 +1,11 @@
 import { createServer } from 'node:http';
 import { createHash, randomBytes, randomUUID, timingSafeEqual } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
+import { Readable } from 'node:stream';
+import { pipeline } from 'node:stream/promises';
 import { directusClient } from './directus.mjs';
-import { cleanLink, cleanRichText, inspectPage, pageId } from './content.mjs';
+import { marketingRoute, unsubscribe } from './marketing.mjs';
+import { cleanLink, cleanRichText, inspectPage, pageId, imageTypes, videoTypes, mediaFields, maxVideo } from './content.mjs';
 
 const api = directusClient(process.env.DIRECTUS_URL);
 const preview = new URL(process.env.PREVIEW_URL);
@@ -18,8 +21,8 @@ const assets = new Map([
   ['/visual-editor.js', ['visual-editor.js', 'text/javascript']],
   ['/style.css', ['style.css', 'text/css']], ['/mindmap.js', ['mindmap.js', 'text/javascript']],
   ['/mindmap.css', ['mindmap.css', 'text/css']],
+  ['/inbox.js', ['inbox.js', 'text/javascript']],
 ]);
-const imageTypes = new Set(['image/jpeg', 'image/png', 'image/webp', 'image/avif']);
 const socialSites = {
   facebook: ['facebook.com', 'www.facebook.com'], instagram: ['instagram.com', 'www.instagram.com'],
   linkedin: ['linkedin.com', 'www.linkedin.com'], tiktok: ['tiktok.com', 'www.tiktok.com'],
@@ -144,16 +147,41 @@ async function intake(req, res) {
   return send(res, { ok: true });
 }
 
+async function oliviaInbox(url, method, body) {
+  const base = process.env.UVB_OLIVIA_URL;
+  const token = process.env.UVB_OLIVIA_INBOX_KEY;
+  allow(base?.startsWith('https://') && token, 503, 'Falta la conexión privada con Olivia IA.');
+  const id = url.pathname.split('/')[3];
+  allow(!id || /^[a-f\d]{48}$/.test(id), 404);
+  const filter = new URLSearchParams();
+  for (const key of ['site', 'channel']) if (url.searchParams.has(key)) filter.set(key, url.searchParams.get(key));
+  const response = await fetch(base.replace(/\/$/, '') + '/inbox' + (id ? '/' + id : '?' + filter), {
+    method, headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
+    body: body === undefined ? undefined : JSON.stringify(body), redirect: 'error', signal: AbortSignal.timeout(15000),
+  });
+  allow(response.ok, response.status === 404 ? 404 : 502, 'Olivia IA no pudo completar la consulta del inbox.');
+  return response.json();
+}
+
 const server = createServer(async (req, res) => {
   res.setHeader('Cache-Control', 'private, no-store');
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
   res.setHeader('Referrer-Policy', 'same-origin');
   try {
-    const path = new URL(req.url, own).pathname;
+    const url = new URL(req.url, own);
+    const path = url.pathname;
     const method = req.method;
     if (path === '/health') return send(res, { ok: true });
     if (path === '/integrations/newsletter' && method === 'POST') return await intake(req, res);
+    const cancellation = path.match(/^\/unsubscribe\/([a-f0-9]{64})\/([a-f0-9]{64})$/);
+    if (cancellation && ['GET', 'POST'].includes(method)) {
+      if (method === 'POST') await unsubscribe(api, cancellation[1], cancellation[2]);
+      res.setHeader('Content-Type', 'text/html; charset=utf-8');
+      res.setHeader('Content-Security-Policy', "default-src 'none'; form-action 'self'; frame-ancestors 'none'");
+      return res.end('<!doctype html><html lang="es"><meta charset="utf-8"><title>Boletín UVB</title><main><h1>Boletín UVB</h1>' +
+        (method === 'POST' ? '<p>Tu suscripción fue cancelada.</p>' : '<form method="post"><button>Cancelar suscripción al boletín</button></form>') + '</main>');
+    }
     if (assets.has(path) && method === 'GET') {
       const [filename, contentType] = assets.get(path);
       res.setHeader('Content-Security-Policy', "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'");
@@ -187,14 +215,33 @@ const server = createServer(async (req, res) => {
       res.setHeader('Set-Cookie', cookie('', 0));
       return send(res, { ok: true });
     }
+    if ((path === '/api/inbox' && method === 'GET') || (path.startsWith('/api/inbox/') && ['GET', 'PATCH'].includes(method))) {
+      return send(res, await oliviaInbox(url, method, method === 'PATCH' ? await json(req) : undefined));
+    }
+    if (path.startsWith('/api/marketing/')) return send(res, await marketingRoute(path, method, call, method === 'POST' ? await json(req) : undefined));
     if (path === '/api/pages' && method === 'GET') return send(res, await call(items('pages') + '?fields=id,path,title,revision&limit=100'));
+    if (path === '/api/seo/access' && method === 'POST') {
+      rate('seo:' + (req.headers['x-real-ip'] ?? req.socket.remoteAddress), 8, 900000);
+      const { password } = await json(req);
+      allow(equal(sha(string(password, 512)), process.env.STUDIO_SEO_PASSWORD_HASH), 403, 'Contraseña SEO incorrecta.');
+      session.seoUntil = Date.now() + 900000;
+      return send(res, { until: session.seoUntil });
+    }
+    if (path.startsWith('/api/seo/') && method === 'GET') {
+      const id = path.split('/').at(-1);
+      const { page, html } = await companion(id);
+      const { fields } = inspectPage(html, page.path);
+      const row = await call(items('pages', id));
+      return send(res, { until: session.seoUntil ?? 0, fields: Object.entries(fields).filter(([, field]) => field.type === 'seo')
+        .map(([key, field]) => ({ key, label: field.label, max: field.max, value: row.draft?.[key]?.value ?? field.value })) });
+    }
     if (path.startsWith('/api/preview/') && method === 'GET') {
       const id = path.split('/').at(-1);
       const { page, html } = await companion(id);
       const row = await call(items('pages', id));
-      const images = new Map(Object.values(row.draft ?? {}).filter(field => ['image', 'background'].includes(field.type) && guid.test(field.value)).map(field => [field.value, own + '/api/image/' + field.value]));
+      const images = new Map(Object.values(row.draft ?? {}).filter(field => mediaFields.has(field.type) && guid.test(field.value)).map(field => [field.value, own + '/api/media/' + field.value]));
       const rendered = inspectPage(html, page.path, row.draft ?? {}, { annotate: true, images }).html;
-      res.setHeader('Content-Security-Policy', `default-src 'none'; img-src ${preview.origin} ${own} data:; style-src ${preview.origin} 'unsafe-inline'; font-src ${preview.origin} data:; media-src ${preview.origin}; base-uri ${preview.origin}; frame-ancestors 'self'; form-action 'none'`);
+      res.setHeader('Content-Security-Policy', `default-src 'none'; img-src ${preview.origin} ${own} data:; style-src ${preview.origin} 'unsafe-inline'; font-src ${preview.origin} data:; media-src ${preview.origin} ${own}; base-uri ${preview.origin}; frame-ancestors 'self'; form-action 'none'`);
       res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
       return res.end(rendered.replace('<head>', '<head><base href="' + preview.origin + '/">'));
     }
@@ -210,10 +257,11 @@ const server = createServer(async (req, res) => {
         const edits = { ...(row.draft ?? {}) };
         for (const [key, edit] of Object.entries(payload.changes ?? {})) {
           allow(fields[key] && edit?.type === fields[key].type);
-          if (['image', 'background'].includes(edit.type)) {
+          if (fields[key].zone === 'seo') allow(session.seoUntil > Date.now(), 403, 'Desbloquea el SEO antes de guardar los cambios en rojo.');
+          if (mediaFields.has(edit.type)) {
             allow(guid.test(edit.value));
             const file = await call('/files/' + edit.value + '?fields=type');
-            allow(imageTypes.has(file.type));
+            allow((edit.type === 'video' ? videoTypes : imageTypes).has(file.type));
           }
           let value = edit.value;
           if (edit.type === 'text') value = cleanRichText(value);
@@ -222,11 +270,17 @@ const server = createServer(async (req, res) => {
             allow(value, 400, 'Usa un enlace válido.');
           }
           if (edit.type === 'placeholder') value = string(value, 240);
+          if (edit.type === 'seo') value = string(value, fields[key].max);
           edits[key] = { type: edit.type, value };
+        }
+        const publication = payload.publish && (await call(items('publications') + '?filter[id][_eq]=' + id + '&fields=id,published'))[0];
+        if (payload.publish && !(session.seoUntil > Date.now())) {
+          allow(Object.entries(edits).every(([key, edit]) => fields[key]?.zone !== 'seo' || edit.value === publication?.published?.[key]?.value),
+            403, 'Desbloquea el SEO antes de publicar los cambios en rojo.');
         }
         const saved = await call(items('pages', id), { method: 'PATCH', body: { draft: edits, revision: row.revision + 1 } });
         if (!payload.publish) return { revision: saved.revision };
-        const exists = (await call(items('publications') + '?filter[id][_eq]=' + id + '&fields=id')).length;
+        const exists = Boolean(publication);
         const body = { published: edits };
         await call(items('publications', exists ? id : undefined), { method: exists ? 'PATCH' : 'POST', body: exists ? body : { id, ...body } });
         const hook = process.env.PREVIEW_DEPLOY_HOOK;
@@ -236,32 +290,62 @@ const server = createServer(async (req, res) => {
       }));
     }
 
-    if (path === '/api/images' && method === 'POST') {
+    if (['/api/images', '/api/media'].includes(path) && method === 'POST') {
       const type = req.headers['content-type'];
       allow(/^multipart\/form-data;/.test(type ?? ''), 415);
-      const form = await new Response(await read(req, 12000000), { headers: { 'Content-Type': type } }).formData();
+      const form = await new Response(await read(req, path === '/api/images' ? 12000000 : maxVideo + 16384), { headers: { 'Content-Type': type } }).formData();
       const file = form.get('file');
-      allow(file instanceof File && imageTypes.has(file.type) && file.size > 0);
+      allow(file instanceof File && (imageTypes.has(file.type) || videoTypes.has(file.type)) && file.size > 0);
+      const video = videoTypes.has(file.type);
+      allow(file.size <= (video ? maxVideo : 12000000), 413, 'El archivo supera el límite de carga.');
+      if (video) {
+        const header = Buffer.from(await file.slice(0, 12).arrayBuffer());
+        allow(file.type === 'video/mp4' ? header.toString('ascii', 4, 8) === 'ftyp' : header.subarray(0, 4).toString('hex') === '1a45dfa3',
+          415, 'Elige un video MP4 o WebM válido.');
+      }
       const upload = new FormData();
       upload.append('file', file);
-      const row = await call('/files', { method: 'POST', body: upload });
+      const row = await call('/files', { method: 'POST', body: upload, timeout: 90000 });
       return send(res, { id: row.id });
     }
-    if (path.startsWith('/api/image/') && method === 'GET') {
+    if ((path.startsWith('/api/image/') || path.startsWith('/api/media/')) && method === 'GET') {
       const id = path.split('/').at(-1);
       allow(guid.test(id));
-      const image = await call('/assets/' + id, { raw: true });
+      const image = await call('/assets/' + id, { raw: true, range: req.headers.range, timeout: 90000 });
       const type = image.headers.get('content-type')?.split(';')[0];
-      allow(imageTypes.has(type), 415);
-      res.writeHead(200, { 'Content-Type': type });
-      return res.end(Buffer.from(await image.arrayBuffer()));
+      allow(imageTypes.has(type) || videoTypes.has(type), 415);
+      const headers = { 'Content-Type': type };
+      for (const name of ['accept-ranges', 'content-range', 'content-length']) {
+        if (image.headers.has(name)) headers[name] = image.headers.get(name);
+      }
+      res.writeHead(image.status, headers);
+      return await pipeline(Readable.fromWeb(image.body), res);
     }
 
     if (path.startsWith('/api/editorial/')) {
+      if (path === '/api/editorial/dispatch' && method === 'POST') {
+        const input = await json(req);
+        allow(guid.test(input.id) && ['newsletter', 'social'].includes(input.kind));
+        const type = input.kind === 'newsletter' ? 'campaigns' : 'social_drafts';
+        const title = string(input.title, 150);
+        const content = string(input.body, 12000);
+        allow(title && content);
+        return send(res, await serial(async () => {
+          const [previous] = await call(items(type) + '?filter[id][_eq]=' + input.id);
+          if (previous) return previous;
+          const body = { id: input.id, title, status: 'draft', body: content };
+          if (type === 'social_drafts') body.platform = 'facebook';
+          else body.body = content.replace(/[&<>]/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[character]).replaceAll('\n', '<br>');
+          return call(items(type), { method: 'POST', body });
+        }));
+      }
       return send(res, await editorial(call, path.slice('/api/editorial/'.length), method, method === 'POST' ? await json(req) : null));
     }
     if (path === '/api/newsletter' && method === 'GET') {
-      return send(res, { campaigns: await call(items('campaigns') + '?limit=100'), subscribers: await call(items('subscribers') + '?fields=email,consented_at,status&limit=500') });
+      const [campaigns, subscribers, optouts] = await Promise.all([call(items('campaigns') + '?limit=100'),
+        call(items('subscribers') + '?fields=id,email,consented_at,status&limit=500'), call(items('newsletter_optouts') + '?fields=id&limit=-1')]);
+      const revoked = new Set(optouts.map(row => row.id));
+      return send(res, { campaigns, subscribers: subscribers.map(({ id, ...row }) => ({ ...row, status: revoked.has(id) ? 'unsubscribed' : row.status })) });
     }
     if (path === '/api/social' && method === 'GET') {
       return send(res, { profiles: await call(items('social_profiles') + '?limit=10'), drafts: await call(items('social_drafts') + '?limit=100') });

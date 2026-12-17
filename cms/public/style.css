@@ -65,6 +65,26 @@ th,td { padding:8px; text-align:left; border-bottom:1px solid var(--line); overf
 .editor-nav { border-top: 1px solid var(--line); padding-top: .65rem; }
 .editor-devices { margin-inline-start: auto; }
 .editor-help { margin: .65rem 0; color: #3e6050; }
+.editor-zones { display:flex; flex-wrap:wrap; gap:.5rem; margin:.75rem 0; }
+.editor-zones span, .editor-zones button { padding:.42rem .7rem; border:1px solid currentColor; border-radius:7px; font-weight:650; }
+.zone-seo { background:#fff1f2; color:#a11c30; }
+.zone-green { background:#e4f5ec; color:#12613b; }
+.zone-blue { background:#eaf1ff; color:#194caa; }
+.seo-panel { border-left:4px solid #c12033; }
+.seo-panel form { display:flex; flex-wrap:wrap; align-items:end; margin-bottom:1rem; }
+.inbox-layout { display:grid; grid-template-columns:minmax(180px,1fr) minmax(280px,2fr) minmax(190px,1fr); gap:.75rem; align-items:start; }
+#inbox-rows { display:grid; gap:.45rem; margin-top:.8rem; max-height:60vh; overflow:auto; }
+.inbox-conversation { display:grid; gap:.2rem; text-align:left; overflow:hidden; }
+.inbox-conversation[aria-current="true"] { background:#d7eee0; }
+.inbox-conversation span { overflow:hidden; white-space:nowrap; text-overflow:ellipsis; }
+#inbox-messages { display:grid; gap:.6rem; max-height:52vh; min-height:20vh; overflow:auto; margin-bottom:.75rem; }
+.inbox-message { max-width:92%; justify-self:start; padding:.6rem .8rem; border-radius:10px; background:#f0f4f2; }
+.inbox-message.operator,.inbox-message.assistant { justify-self:end; background:#e5edff; }
+.inbox-message.operator { background:#daf3e6; }
+.inbox-message p { white-space:pre-wrap; overflow-wrap:anywhere; margin:0; }
+.inbox-follow h2,.inbox-follow p { margin:0; overflow-wrap:anywhere; }
+@media(max-width:1050px) { .inbox-layout { grid-template-columns:minmax(180px,1fr) minmax(280px,2fr); } .inbox-follow { grid-column:2; } }
+@media(max-width:650px) { .inbox-layout { display:block; } #inbox-rows { max-height:27vh; } }
 .editor-workarea { display: flex; align-items: flex-start; gap: .75rem; }
 .editor-workarea .viewport { flex: 1; min-width: 0; }
 .editor-workarea .viewport[aria-busy="true"] iframe { visibility: hidden; }
