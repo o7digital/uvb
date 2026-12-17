@@ -24,6 +24,10 @@ const definitions = {
   uvb_editorial: ['account_tree', 'Mapa mental · documentos', [field('kind'), field('title'), field('body', 'json'), serial]],
   uvb_deliveries: ['outbox', 'Historial de envíos', [field('provider'), field('reference'), field('target'), state, field('remote_id'), field('created', 'timestamp')]],
   uvb_newsletter_optouts: ['unsubscribe', 'Boletín · bajas', [field('created', 'timestamp')]],
+  uvb_mail_workspaces: ['mail', 'Mailing · editor CRM', [field('body', 'json'), serial]],
+  uvb_mail_agendas: ['event', 'Mailing · agendas en preparación', [field('body', 'json')]],
+  uvb_mail_shares: ['public', 'Mailing · agendas y boletines publicados', [field('kind'), field('month_key'), field('reference'), field('body', 'json')]],
+  uvb_mail_buffer: ['hub', 'Mailing · enlaces Buffer', [field('organization'), field('body', 'json')]],
   uvb_connections: ['key', 'Credenciales cifradas', [field('secret', 'text')]],
 };
 
@@ -71,6 +75,7 @@ async function service(name, token, grants) {
 await service('UVB Website Build', access.buildToken, [
   ['uvb_publications', 'read', ['*']],
   ['uvb_social_profiles', 'read', ['*']],
+  ['uvb_mail_shares', 'read', ['*']],
   ['directus_files', 'read', ['*']],
 ]);
 await service('UVB Newsletter Intake', access.newsletterWriteToken ?? access.newsletterToken, [

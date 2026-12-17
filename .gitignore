@@ -12,3 +12,5 @@ astro/.astro/
 /services/olivia/knowledge/
 /services/olivia/core/
 __pycache__/
+/cms/public/mailing.js
+/cms/public/mailing.css

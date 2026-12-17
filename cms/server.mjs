@@ -5,6 +5,7 @@ import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
 import sharp from 'sharp';
 import { directusClient } from './directus.mjs';
+import { mailingRoute, publicMailingPage } from './mailing.mjs';
 import { marketingRoute, unsubscribe } from './marketing.mjs';
 import { cleanLink, cleanRichText, inspectPage, pageId, imageTypes, videoTypes, mediaFields, maxVideo } from './content.mjs';
 
@@ -17,7 +18,10 @@ const sessions = new Map();
 const limits = new Map();
 const guid = /^[a-f\d-]{36}$/i;
 const pageKey = /^[a-f\d]{32}$/;
+const mailingPages = ['/admin/mail', '/admin/buffer', '/admin/calendar'];
 const assets = new Map([
+  ...mailingPages.map(path => [path, ['index.html', 'text/html']]),
+  ['/mailing.js', ['mailing.js', 'text/javascript']], ['/mailing.css', ['mailing.css', 'text/css']],
   ['/', ['index.html', 'text/html']], ['/studio.js', ['studio.js', 'text/javascript']],
   ['/inbox', ['index.html', 'text/html']], ['/inbox/', ['index.html', 'text/html']],
   ['/visual-editor.js', ['visual-editor.js', 'text/javascript']],
@@ -219,9 +223,16 @@ const server = createServer(async (req, res) => {
       return res.end('<!doctype html><html lang="es"><meta charset="utf-8"><title>Boletín UVB</title><main><h1>Boletín UVB</h1>' +
         (method === 'POST' ? '<p>Tu suscripción fue cancelada.</p>' : '<form method="post"><button>Cancelar suscripción al boletín</button></form>') + '</main>');
     }
+    if (method === 'GET' && path.startsWith('/agenda/')) {
+      const page = await publicMailingPage((endpoint) => api(endpoint, { token: process.env.UVB_MAIL_PUBLIC_TOKEN }), url);
+      res.setHeader('Content-Type', 'text/html; charset=utf-8');
+      res.setHeader('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'; img-src https:; object-src 'none'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'");
+      res.writeHead(page.status);
+      return res.end(page.html);
+    }
     if (assets.has(path) && method === 'GET') {
       const [filename, contentType] = assets.get(path);
-      res.setHeader('Content-Security-Policy', "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; object-src 'none'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'");
+      res.setHeader('Content-Security-Policy', `default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:${mailingPages.includes(path) ? ' https:' : ''}; object-src 'none'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'`);
       res.writeHead(200, { 'Content-Type': contentType + '; charset=utf-8' });
       return res.end(await readFile(new URL('./public/' + filename, import.meta.url)));
     }
@@ -253,6 +264,11 @@ const server = createServer(async (req, res) => {
       return send(res, { ok: true });
     }
     if (path.startsWith('/api/admin/channel/')) return await oliviaChannel(url, req, res);
+    if (path.startsWith('/api/mailing/')) {
+      const payload = ['POST', 'PATCH', 'PUT'].includes(method) ? await json(req, 3500000) : undefined;
+      const run = () => mailingRoute(url, method, call, payload);
+      return send(res, await (method === 'GET' ? run() : serial(run)));
+    }
     if (path.startsWith('/api/marketing/')) return send(res, await marketingRoute(path, method, call, method === 'POST' ? await json(req) : undefined));
     if (path === '/api/pages' && method === 'GET') return send(res, await call(items('pages') + '?fields=id,path,title,revision&limit=100'));
     if (path === '/api/seo/access' && method === 'POST') {

@@ -12,6 +12,7 @@ const email = value => typeof value === 'string' && value.length <= 254 && /^[^\
 const privateAddresses = new BlockList();
 for (const [address, prefix] of [['0.0.0.0', 8], ['10.0.0.0', 8], ['100.64.0.0', 10], ['127.0.0.0', 8], ['169.254.0.0', 16], ['172.16.0.0', 12], ['192.0.0.0', 24], ['192.168.0.0', 16], ['198.18.0.0', 15], ['224.0.0.0', 3]]) privateAddresses.addSubnet(address, prefix);
 const fallback = {
+  mailchimp: () => ({ apiKey: env.UVB_MAILCHIMP_API_KEY, audienceId: env.UVB_MAILCHIMP_AUDIENCE_ID, serverPrefix: env.UVB_MAILCHIMP_SERVER_PREFIX }),
   smtp: () => ({ host: env.UVB_SMTP_HOST, port: Number(env.UVB_SMTP_PORT ?? 587), user: env.UVB_SMTP_USER, password: env.UVB_SMTP_PASSWORD, from: env.UVB_SMTP_FROM }),
   buffer: () => ({ token: env.UVB_BUFFER_TOKEN, organization: env.UVB_BUFFER_ORGANIZATION }),
 };
@@ -21,7 +22,7 @@ function vaultKey() {
   return Buffer.from(env.STUDIO_CONNECTION_KEY, 'hex');
 }
 
-async function connection(call, name) {
+export async function connection(call, name) {
   const [row] = await call(get('connections') + '?filter[id][_eq]=' + name + '&fields=secret');
   if (!row) return fallback[name]();
   const data = Buffer.from(row.secret, 'base64');
@@ -31,7 +32,7 @@ async function connection(call, name) {
   return JSON.parse(Buffer.concat([decrypt.update(data.subarray(28)), decrypt.final()]));
 }
 
-async function saveConnection(call, name, value) {
+export async function saveConnection(call, name, value) {
   const iv = randomBytes(12);
   const encrypt = createCipheriv('aes-256-gcm', vaultKey(), iv);
   encrypt.setAAD(Buffer.from(name));
@@ -52,7 +53,7 @@ async function sender(config) {
     tls: { servername: host }, auth: { user, pass: password }, connectionTimeout: 12000, socketTimeout: 25000 });
 }
 
-async function buffer(query, config) {
+export async function buffer(query, config) {
   if (!config.token) throw fail(409, 'Conecta la cuenta Buffer de UVB.');
   const response = await fetch('https://api.buffer.com', {
     method: 'POST', headers: { Authorization: 'Bearer ' + config.token, 'Content-Type': 'application/json' },
@@ -63,7 +64,7 @@ async function buffer(query, config) {
   return value.data;
 }
 
-async function channels(config) {
+export async function channels(config) {
   const { account } = await buffer('query { account { organizations { id name } } }', config);
   const organizations = account?.organizations ?? [];
   const organization = config.organization ? organizations.find(o => o.id === config.organization) : organizations.length === 1 ? organizations[0] : null;
@@ -72,14 +73,14 @@ async function channels(config) {
   return { organization, channels: data.channels ?? [] };
 }
 
-async function claim(call, id, data) {
+export async function claim(call, id, data) {
   try { return await call(get('deliveries'), { method: 'POST', body: { id, status: 'pending', created: new Date().toISOString(), ...data } }); }
   catch (error) {
     if (error.code !== 'RECORD_NOT_UNIQUE') throw error;
     return null;
   }
 }
-const update = (call, id, body) => call(get('deliveries', id), { method: 'PATCH', body });
+export const update = (call, id, body) => call(get('deliveries', id), { method: 'PATCH', body });
 const sign = id => createHmac('sha256', env.NEWSLETTER_PROXY_KEY).update('uvb-unsubscribe:' + id).digest('hex');
 const plain = node => node.nodeName === '#text' ? node.value : node.tagName === 'br' ? '\n' : (node.childNodes ?? []).map(plain).join('');
 

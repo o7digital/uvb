@@ -1,0 +1,214 @@
+@import "tailwindcss";
+
+:host {
+  --background: #0c1118;
+  --surface: #121a24;
+  --card: #172231;
+  --foreground: #f6f1e8;
+  --muted: #b9c0c9;
+  --accent: #d6b46f;
+  --accent-2: #8ea0b4;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.crm-mailing {
+  background: radial-gradient(90% 80% at 14% 0%, color-mix(in srgb, var(--accent) 12%, transparent), transparent),
+    radial-gradient(80% 70% at 88% 2%, color-mix(in srgb, var(--accent-2) 14%, transparent), transparent),
+    linear-gradient(180deg, color-mix(in srgb, var(--surface) 64%, var(--background)), var(--background) 46%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+.card {
+  background: linear-gradient(
+    145deg,
+    color-mix(in srgb, var(--card) 96%, white 2%),
+    color-mix(in srgb, var(--surface) 96%, black 4%)
+  );
+  border: 1px solid color-mix(in srgb, var(--foreground) 9%, transparent);
+  border-radius: 10px;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary {
+  background: linear-gradient(120deg, var(--accent), color-mix(in srgb, var(--accent) 72%, #000));
+  color: #21170c;
+  border-radius: 12px;
+  font-weight: 600;
+  padding: 10px 14px;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+  box-shadow: 0 12px 30px rgba(196, 163, 108, 0.22);
+  box-shadow: 0 12px 30px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 18px 38px rgba(196, 163, 108, 0.28);
+  box-shadow: 0 18px 38px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+.btn-primary:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+  transform: none;
+  box-shadow: none;
+  filter: saturate(0.7);
+}
+
+.btn-primary:disabled:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-secondary {
+  background: color-mix(in srgb, var(--surface) 86%, white 5%);
+  color: var(--foreground);
+  border: 1px solid color-mix(in srgb, var(--foreground) 9%, transparent);
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+
+.nav-link {
+  border-radius: 0.625rem;
+  padding: 0.5rem 0.75rem;
+  transition: background 120ms ease, box-shadow 120ms ease, color 120ms ease;
+}
+
+.nav-link-active {
+  background: linear-gradient(
+    to right,
+    color-mix(in srgb, var(--accent) 26%, transparent),
+    color-mix(in srgb, var(--foreground) 3%, transparent)
+  );
+  color: color-mix(in srgb, var(--accent) 60%, #fff);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent),
+    0 14px 34px color-mix(in srgb, var(--accent) 26%, transparent);
+}
+
+.app-header {
+  border-color: color-mix(in srgb, var(--foreground) 6%, transparent);
+  background: color-mix(in srgb, #101821 92%, transparent);
+}
+
+.app-menu {
+  border-color: color-mix(in srgb, var(--foreground) 10%, transparent);
+  background: color-mix(in srgb, #101821 97%, black 3%);
+}
+
+.brand-mark {
+  background: linear-gradient(135deg, #f1dfb4, var(--accent), #9ca8b7);
+  color: #21170c;
+}
+
+.newsletter-doc-editor .tiptap {
+  min-height: 420px;
+  border-radius: 8px;
+  color: #403a32;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.85;
+  outline: none;
+  padding: 8px 4px 48px;
+}
+
+.newsletter-doc-editor .tiptap:focus {
+  box-shadow: inset 3px 0 0 #d0a950;
+  padding-left: 20px;
+}
+
+.newsletter-doc-editor .tiptap p,
+.newsletter-preview-rich p {
+  margin: 0 0 1.15em;
+}
+
+.newsletter-doc-editor .tiptap h2,
+.newsletter-doc-editor .tiptap h3,
+.newsletter-preview-rich h2,
+.newsletter-preview-rich h3 {
+  color: #203229;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.25;
+  margin: 1.4em 0 0.55em;
+}
+
+.newsletter-doc-editor .tiptap h2,
+.newsletter-preview-rich h2 {
+  font-size: 1.65em;
+}
+
+.newsletter-doc-editor .tiptap h3,
+.newsletter-preview-rich h3 {
+  font-size: 1.3em;
+}
+
+.newsletter-doc-editor .tiptap ul,
+.newsletter-doc-editor .tiptap ol,
+.newsletter-preview-rich ul,
+.newsletter-preview-rich ol {
+  margin: 0 0 1.15em;
+  padding-left: 1.6em;
+}
+
+.newsletter-doc-editor .tiptap ul,
+.newsletter-preview-rich ul {
+  list-style: disc;
+}
+
+.newsletter-doc-editor .tiptap ol,
+.newsletter-preview-rich ol {
+  list-style: decimal;
+}
+
+.newsletter-doc-editor .tiptap blockquote,
+.newsletter-preview-rich blockquote {
+  background: #f8f0e2;
+  border-left: 3px solid #a77f39;
+  color: #5b5247;
+  margin: 1.25em 0;
+  padding: 0.75em 1em;
+}
+
+.newsletter-doc-editor .tiptap a,
+.newsletter-preview-rich a {
+  color: #1f3a31;
+  text-decoration: underline;
+  text-decoration-color: #b5904e;
+  text-underline-offset: 3px;
+}
+
+@source "./mailing";
+@source "./mailing-browser.tsx";
+
+:host {
+  display: block;
+  --font-geist-sans: system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+.crm-mailing {
+  min-height: calc(100vh - 92px);
+  padding: clamp(12px, 2.2vw, 32px);
+  border-radius: 12px;
+}
+
+.crm-mailing button:not(:disabled) { cursor: pointer; }
+.crm-mailing [hidden] { display: none !important; }
+.crm-mailing input[type='month'], .crm-mailing input[type='date'] { color-scheme: dark; }

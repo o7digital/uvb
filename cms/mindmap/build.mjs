@@ -1,8 +1,9 @@
 import { build } from 'esbuild';
 import { copyFile } from 'node:fs/promises';
+import { execFileSync } from 'node:child_process';
 
 await build({
-  entryPoints: { mindmap: 'browser.tsx', 'channel-manager': 'channel-browser.tsx' },
+  entryPoints: { mindmap: 'browser.tsx', 'channel-manager': 'channel-browser.tsx', mailing: 'mailing-browser.tsx' },
   bundle: true,
   format: 'esm',
   platform: 'browser',
@@ -14,3 +15,4 @@ await build({
   outdir: '../public',
 });
 await copyFile('mindmap.css', '../public/mindmap.css');
+execFileSync(process.execPath, ['node_modules/@tailwindcss/cli/dist/index.mjs', '-i', 'mailing.css', '-o', '../public/mailing.css', '--minify'], { stdio: 'inherit' });

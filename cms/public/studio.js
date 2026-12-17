@@ -9,6 +9,10 @@ let unmount;
 let dirty = false;
 let noticeTimer;
 const isInbox = () => location.pathname === '/inbox/' || location.pathname === '/inbox';
+const mailingPaths = ['/admin/mail', '/admin/calendar', '/admin/buffer'];
+const initialView = () => isInbox() ? 'inbox' : ({
+  '/admin/mail': 'newsletter', '/admin/calendar': 'calendar', '/admin/buffer': 'social',
+})[location.pathname] ?? 'editor';
 const setStatus = (message, error = false) => {
   clearTimeout(noticeTimer);
   notice.textContent = message;
@@ -63,7 +67,7 @@ byId('sign-in').addEventListener('submit', async event => {
     await request('/api/login', Object.fromEntries(new FormData(form)));
     form.reset();
     showSession(await request('/api/session'));
-    await show(isInbox() ? 'inbox' : 'editor');
+    await show(initialView(), new URLSearchParams(location.search).get('campaign') || undefined);
   } catch (error) {
     byId('login-status').textContent = error.message;
   } finally { button.disabled = false; }
@@ -81,6 +85,12 @@ window.addEventListener('uvb:session-expired', () => showSession(null));
 async function show(view, draftId) {
   if (!profile) return;
   if (dirty && !confirm('¿Descartar los cambios sin guardar?')) return;
+  const route = { newsletter: '/admin/mail', social: '/admin/buffer', calendar: '/admin/calendar' }[view];
+  if (route && !(view === 'social' && draftId) && !mailingPaths.includes(location.pathname)) {
+    dirty = false;
+    location.assign(route + (draftId ? '?campaign=' + encodeURIComponent(draftId) : ''));
+    return;
+  }
   unmount?.();
   unmount = undefined;
   dirty = false;
@@ -88,7 +98,8 @@ async function show(view, draftId) {
   byId('workspace').classList.toggle('channel-fullscreen', view === 'inbox');
   screen.classList.toggle('nd-admin', view === 'inbox');
   if (view === 'inbox' && !isInbox()) history.replaceState(null, '', '/inbox/');
-  else if (view !== 'inbox' && isInbox()) history.replaceState(null, '', '/');
+  else if (route && mailingPaths.includes(location.pathname)) history.replaceState(null, '', route + (draftId ? '?campaign=' + encodeURIComponent(draftId) : ''));
+  else if (view !== 'inbox' && (isInbox() || mailingPaths.includes(location.pathname))) history.replaceState(null, '', '/');
   for (const button of document.querySelectorAll('[data-view]')) {
     if (button.dataset.view === view) button.setAttribute('aria-current', 'page');
     else button.removeAttribute('aria-current');
@@ -107,8 +118,18 @@ async function show(view, draftId) {
     });
     return;
   }
-  if (view === 'newsletter') return newsletter(draftId);
-  if (view === 'social') return social(draftId);
+  if (view === 'newsletter-list') return newsletter(draftId);
+  if (view === 'social' && draftId) return social(draftId);
+  if (route) {
+    const { mountMailing } = await import('/mailing.js');
+    if (!profile || view !== current) return;
+    unmount = mountMailing(screen, {
+      campaignId: draftId,
+      view: view === 'social' ? 'buffer' : view === 'calendar' ? 'calendar' : 'mail',
+      onDirty: changed => { dirty = changed; },
+    });
+    return;
+  }
   if (view === 'connections') return connectionsView();
   const { mountMindMap } = await import('/mindmap.js');
   if (current !== 'map') return;
@@ -322,5 +343,5 @@ async function social(draftId) {
 
 try {
   showSession(await request('/api/session'));
-  await task(() => show(isInbox() ? 'inbox' : 'editor'));
+  await task(() => show(initialView(), new URLSearchParams(location.search).get('campaign') || undefined));
 } catch { showSession(null); }
