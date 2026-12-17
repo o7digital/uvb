@@ -1,5 +1,4 @@
 import { mountVisualEditor } from './visual-editor.js';
-import { mountInbox } from './inbox.js';
 
 const byId = id => document.getElementById(id);
 const screen = byId('screen');
@@ -8,6 +7,7 @@ let profile;
 let current;
 let unmount;
 let dirty = false;
+const isInbox = () => location.pathname === '/inbox/' || location.pathname === '/inbox';
 const setStatus = (message, error = false) => {
   notice.textContent = message;
   notice.toggleAttribute('data-error', error);
@@ -60,7 +60,7 @@ byId('sign-in').addEventListener('submit', async event => {
     await request('/api/login', Object.fromEntries(new FormData(form)));
     form.reset();
     showSession(await request('/api/session'));
-    await show('editor');
+    await show(isInbox() ? 'inbox' : 'editor');
   } catch (error) {
     byId('login-status').textContent = error.message;
   } finally { button.disabled = false; }
@@ -73,6 +73,7 @@ byId('logout').addEventListener('click', () => {
 window.addEventListener('beforeunload', event => {
   if (dirty) { event.preventDefault(); event.returnValue = ''; }
 });
+window.addEventListener('uvb:session-expired', () => showSession(null));
 
 async function show(view, draftId) {
   if (!profile) return;
@@ -81,6 +82,10 @@ async function show(view, draftId) {
   unmount = undefined;
   dirty = false;
   current = view;
+  byId('workspace').classList.toggle('channel-fullscreen', view === 'inbox');
+  screen.classList.toggle('nd-admin', view === 'inbox');
+  if (view === 'inbox' && !isInbox()) history.replaceState(null, '', '/inbox/');
+  else if (view !== 'inbox' && isInbox()) history.replaceState(null, '', '/');
   for (const button of document.querySelectorAll('[data-view]')) {
     if (button.dataset.view === view) button.setAttribute('aria-current', 'page');
     else button.removeAttribute('aria-current');
@@ -88,7 +93,17 @@ async function show(view, draftId) {
   setStatus('');
   screen.replaceChildren();
   if (view === 'editor') return editor();
-  if (view === 'inbox') { unmount = mountInbox(screen, { request, notice: setStatus }); return; }
+  if (view === 'inbox') {
+    const { mountChannelManager } = await import('/channel-manager.js');
+    if (!profile || current !== 'inbox') return;
+    unmount = mountChannelManager(screen, {
+      user: profile.user,
+      notify: setStatus,
+      onBack: () => void task(() => show('editor')),
+      onConnections: () => void task(() => show('connections')),
+    });
+    return;
+  }
   if (view === 'newsletter') return newsletter(draftId);
   if (view === 'social') return social(draftId);
   if (view === 'connections') return connectionsView();
@@ -304,5 +319,5 @@ async function social(draftId) {
 
 try {
   showSession(await request('/api/session'));
-  await task(() => show('editor'));
+  await task(() => show(isInbox() ? 'inbox' : 'editor'));
 } catch { showSession(null); }

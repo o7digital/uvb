@@ -3,6 +3,7 @@ import { createHash, randomBytes, randomUUID, timingSafeEqual } from 'node:crypt
 import { readFile } from 'node:fs/promises';
 import { Readable } from 'node:stream';
 import { pipeline } from 'node:stream/promises';
+import sharp from 'sharp';
 import { directusClient } from './directus.mjs';
 import { marketingRoute, unsubscribe } from './marketing.mjs';
 import { cleanLink, cleanRichText, inspectPage, pageId, imageTypes, videoTypes, mediaFields, maxVideo } from './content.mjs';
@@ -18,10 +19,12 @@ const guid = /^[a-f\d-]{36}$/i;
 const pageKey = /^[a-f\d]{32}$/;
 const assets = new Map([
   ['/', ['index.html', 'text/html']], ['/studio.js', ['studio.js', 'text/javascript']],
+  ['/inbox', ['index.html', 'text/html']], ['/inbox/', ['index.html', 'text/html']],
   ['/visual-editor.js', ['visual-editor.js', 'text/javascript']],
   ['/style.css', ['style.css', 'text/css']], ['/mindmap.js', ['mindmap.js', 'text/javascript']],
   ['/mindmap.css', ['mindmap.css', 'text/css']],
-  ['/inbox.js', ['inbox.js', 'text/javascript']],
+  ['/channel-manager.js', ['channel-manager.js', 'text/javascript']],
+  ['/channel-manager.css', ['channel-manager.css', 'text/css']],
 ]);
 const socialSites = {
   facebook: ['facebook.com', 'www.facebook.com'], instagram: ['instagram.com', 'www.instagram.com'],
@@ -68,9 +71,9 @@ async function read(req, max) {
   }
   return Buffer.concat(chunks);
 }
-async function json(req) {
+async function json(req, max = 1000000) {
   allow(/^application\/json(?:;|$)/i.test(req.headers['content-type'] ?? ''), 415);
-  return JSON.parse(await read(req, 1000000));
+  return JSON.parse(await read(req, max));
 }
 async function companion(id) {
   allow(pageKey.test(id));
@@ -147,20 +150,54 @@ async function intake(req, res) {
   return send(res, { ok: true });
 }
 
-async function oliviaInbox(url, method, body) {
+function channelUser() {
+  return { id: sha(editorEmail), email: editorEmail, name: 'Equipo UVB', role: 'owner' };
+}
+
+async function prepareChannelAttachment(body) {
+  allow(typeof body?.name === 'string' && typeof body.base64 === 'string' && /^[A-Za-z0-9+/]+={0,2}$/.test(body.base64), 400, 'Archivo inválido.');
+  if (!/\.(jpe?g|png|webp)$/i.test(body.name)) return body;
+  const bytes = Buffer.from(body.base64, 'base64');
+  allow(bytes.length <= 2000000, 413, 'El archivo supera los 2 MB.');
+  try {
+    const image = sharp(bytes, { limitInputPixels: 16000000 });
+    if (!['jpeg', 'png', 'webp'].includes((await image.metadata()).format)) throw new Error();
+    const normalized = await image.rotate().resize({ width: 1800, height: 1800, fit: 'inside', withoutEnlargement: true })
+      .jpeg({ quality: 87 }).toBuffer();
+    return { name: body.name.replace(/\.[^.]+$/, '.jpg'), base64: normalized.toString('base64') };
+  } catch {
+    allow(false, 400, 'Usa una imagen JPG, PNG o WebP válida.');
+  }
+}
+
+async function oliviaChannel(url, req, res) {
   const base = process.env.UVB_OLIVIA_URL;
   const token = process.env.UVB_OLIVIA_INBOX_KEY;
   allow(base?.startsWith('https://') && token, 503, 'Falta la conexión privada con Olivia IA.');
-  const id = url.pathname.split('/')[3];
-  allow(!id || /^[a-f\d]{48}$/.test(id), 404);
-  const filter = new URLSearchParams();
-  for (const key of ['site', 'channel']) if (url.searchParams.has(key)) filter.set(key, url.searchParams.get(key));
-  const response = await fetch(base.replace(/\/$/, '') + '/inbox' + (id ? '/' + id : '?' + filter), {
-    method, headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json' },
-    body: body === undefined ? undefined : JSON.stringify(body), redirect: 'error', signal: AbortSignal.timeout(15000),
+  const path = url.pathname.slice('/api/admin/channel/'.length);
+  allow(/^(?:settings|conversations(?:\/[a-f\d]{48}(?:\/(?:status|read|tags|profile|notes|attachments|reply|suggestion))?)?|files\/[a-f\d-]{36})$/.test(path), 404);
+  const user = channelUser();
+  if (path.endsWith('/attachments')) rate('olivia-files:' + user.id, 30, 3600000);
+  if (path.endsWith('/suggestion')) rate('olivia-assist:' + user.id, 10, 3600000);
+  const attachment = path.endsWith('/attachments');
+  const input = ['POST', 'PATCH', 'PUT'].includes(req.method) ? await json(req, attachment ? 2900000 : 100000) : undefined;
+  const body = attachment && req.method === 'POST' ? await prepareChannelAttachment(input) : input;
+  const response = await fetch(base.replace(/\/$/, '') + '/admin/channel/' + path + url.search, {
+    method: req.method, headers: { Authorization: 'Bearer ' + token, 'Content-Type': 'application/json', 'X-UVB-Actor': user.id },
+    body: body === undefined ? undefined : JSON.stringify(body), redirect: 'error', signal: AbortSignal.timeout(path.endsWith('/suggestion') ? 55000 : 20000),
   });
-  allow(response.ok, response.status === 404 ? 404 : 502, 'Olivia IA no pudo completar la consulta del inbox.');
-  return response.json();
+  if (response.ok && path.startsWith('files/')) {
+    res.writeHead(response.status, {
+      'Content-Type': response.headers.get('content-type') ?? 'application/octet-stream',
+      'Content-Disposition': response.headers.get('content-disposition') ?? 'attachment',
+      'Content-Security-Policy': "sandbox; default-src 'none'",
+    });
+    return await pipeline(Readable.fromWeb(response.body), res);
+  }
+  const data = await response.json().catch(() => ({}));
+  if (response.ok) return send(res, data);
+  const status = response.status >= 500 || response.status === 401 ? 502 : response.status;
+  return send(res, { error: typeof data.detail === 'string' && status < 500 ? data.detail : 'Olivia IA no pudo completar la operación.' }, status);
 }
 
 const server = createServer(async (req, res) => {
@@ -209,15 +246,13 @@ const server = createServer(async (req, res) => {
 
     allow(session?.expires > Date.now(), 401, 'Inicia sesión en UVB Studio.');
     const call = (endpoint, options) => api(endpoint, { ...options, token: session.token });
-    if (path === '/api/session' && method === 'GET') return send(res, { email: editorEmail, preview: preview.origin });
+    if (path === '/api/session' && method === 'GET') return send(res, { email: editorEmail, preview: preview.origin, user: channelUser() });
     if (path === '/api/logout' && method === 'POST') {
       sessions.delete(sessionId);
       res.setHeader('Set-Cookie', cookie('', 0));
       return send(res, { ok: true });
     }
-    if ((path === '/api/inbox' && method === 'GET') || (path.startsWith('/api/inbox/') && ['GET', 'PATCH'].includes(method))) {
-      return send(res, await oliviaInbox(url, method, method === 'PATCH' ? await json(req) : undefined));
-    }
+    if (path.startsWith('/api/admin/channel/')) return await oliviaChannel(url, req, res);
     if (path.startsWith('/api/marketing/')) return send(res, await marketingRoute(path, method, call, method === 'POST' ? await json(req) : undefined));
     if (path === '/api/pages' && method === 'GET') return send(res, await call(items('pages') + '?fields=id,path,title,revision&limit=100'));
     if (path === '/api/seo/access' && method === 'POST') {

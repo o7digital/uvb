@@ -17,6 +17,7 @@ from fastapi import FastAPI, Header, HTTPException
 from pydantic import BaseModel, ConfigDict, Field
 from sqlalchemy import select, text
 from .chat_engine import generate
+from . import channel_admin
 from .db import engine, tenant_session
 from .embeddings import get_provider
 from .models import Audit, Conversation, Message
@@ -41,6 +42,7 @@ def seed():
         connection.execute(text("ALTER TABLE website_threads ADD COLUMN IF NOT EXISTS site TEXT, ADD COLUMN IF NOT EXISTS page TEXT, ADD COLUMN IF NOT EXISTS channel TEXT, ADD COLUMN IF NOT EXISTS language TEXT, ADD COLUMN IF NOT EXISTS note TEXT NOT NULL DEFAULT ''"))
         connection.execute(text("CREATE TABLE IF NOT EXISTS website_visitor_messages (id TEXT PRIMARY KEY, thread_id TEXT NOT NULL, content TEXT NOT NULL, language TEXT NOT NULL)"))
         connection.execute(text("CREATE TABLE IF NOT EXISTS website_operator_messages (id TEXT PRIMARY KEY, thread_id TEXT NOT NULL, content TEXT NOT NULL)"))
+        channel_admin.install(connection)
 
 
 @asynccontextmanager
@@ -65,8 +67,9 @@ class Body(BaseModel):
 class Chat(Body):
     message:str=Field(min_length=1,max_length=4000)
     site:str|None=Field(default=None,pattern=r'^(institutional|reynosa|tampico)$')
-    page:str|None=Field(default=None,pattern=r'^/[a-zA-Z0-9/_%.-]{0,399}$')
+    page:str|None=Field(default=None,pattern=r'^/(?:[a-zA-Z0-9_%.-][a-zA-Z0-9/_%.-]{0,398})?$')
     channel:str|None=Field(default=None,pattern=r'^(production|preview)$')
+    title:str|None=Field(default=None,max_length=240)
 
 
 class FollowUp(BaseModel):
@@ -91,6 +94,9 @@ def authorize_inbox(authorization):
     expected=os.getenv('UVB_OLIVIA_INBOX_KEY','')
     if not expected or not hmac.compare_digest(authorization or '', 'Bearer '+expected):
         raise HTTPException(401,'Authentication required')
+
+
+app.include_router(channel_admin.create_router(TENANT, authorize_inbox))
 
 
 def thread_status(identifier):
@@ -144,8 +150,16 @@ def conversations(identifier:str,authorization:str|None=Header(None)):
     if len(identifier)!=48 or any(x not in '0123456789abcdef' for x in identifier):
         raise HTTPException(400,'Invalid conversation')
     with tenant_session(TENANT) as db:
-        operators=[{'id':str(m.id),'role':'operator','content':m.content} for m in db.scalars(select(Message).where(Message.tenant_id==TENANT,Message.conversation_id==identifier,Message.role=='operator').order_by(Message.id.desc()).limit(50))][::-1]
+        operators=channel_admin.channel_messages(db,TENANT,identifier,visitor=True)
     return {'configured':True,'status':thread_status(identifier),'messages':operators}
+
+
+@app.get('/conversations/{identifier}/files/{file_id}')
+def visitor_file(identifier:str,file_id:uuid.UUID,authorization:str|None=Header(None)):
+    authorize(authorization)
+    with tenant_session(TENANT) as db:
+        channel_admin.require_thread(db,TENANT,identifier)
+        return channel_admin.file_response(db,TENANT,file_id,identifier)
 
 
 @app.get('/inbox')
@@ -215,18 +229,28 @@ def chat(body:Chat,authorization:str|None=Header(None)):
     reserve(body)
     try:
         with tenant_session(TENANT) as db:
-            mode=thread_status(body.conversation_id)
-            if mode=='closed':
-                raise HTTPException(409,'This conversation is closed')
             if not db.get(Conversation,body.conversation_id):
                 db.add(Conversation(id=body.conversation_id,tenant_id=TENANT));db.flush()
-            db.execute(text("""
-                INSERT INTO website_threads (id,site,page,channel,language) VALUES (:id,:site,:page,:channel,:language)
+            state=db.execute(text("""
+                INSERT INTO website_threads (id,site,page,channel,language,consent_at) VALUES (:id,:site,:page,:channel,:language,NOW())
                 ON CONFLICT (id) DO UPDATE SET site=COALESCE(website_threads.site,EXCLUDED.site),
                     page=COALESCE(EXCLUDED.page,website_threads.page),channel=COALESCE(website_threads.channel,EXCLUDED.channel),
-                    language=COALESCE(EXCLUDED.language,website_threads.language)
-            """),{'id':body.conversation_id,'site':body.site,'page':body.page,'channel':body.channel,'language':body.language})
-            db.add(Message(tenant_id=TENANT,conversation_id=body.conversation_id,role='user',content=body.message))
+                    language=COALESCE(EXCLUDED.language,website_threads.language),consent_at=COALESCE(website_threads.consent_at,EXCLUDED.consent_at)
+                RETURNING status
+            """),{'id':body.conversation_id,'site':body.site,'page':body.page,'channel':body.channel,'language':body.language}).mappings().one()
+            automation=channel_admin.automation_settings(db,TENANT)
+            mode=state['status']
+            if mode!='manual':
+                next_mode='manual' if (not automation['autoReply'] or (automation['humanHandoff'] and channel_admin.HANDOFF.search(body.message))) else 'ai'
+                if next_mode!=mode:
+                    db.execute(text('UPDATE website_threads SET status=:mode,assignee_id=NULL,version=version+1 WHERE id=:id'),
+                               {'mode':next_mode,'id':body.conversation_id})
+                    mode=next_mode
+            channel_admin.record_visit(db,body.conversation_id,body.page,body.title)
+            incoming=Message(tenant_id=TENANT,conversation_id=body.conversation_id,role='user',content=body.message)
+            db.add(incoming)
+            db.flush()
+            incoming_id=incoming.id
             db.commit()
             if mode=='manual':
                 return {'clientCode':'uvb','reply':'','status':'manual','version':'3.6.0','sources':[]}
@@ -242,8 +266,10 @@ def chat(body:Chat,authorization:str|None=Header(None)):
                     'keep the language of the visitor’s most recent substantive message in the conversation; '
                     'use the interface locale only if there is no language evidence.\nVisitor message:\n'+body.message)
             answer,model,response_id,duration=generate('BALANCED',prompt,history,context,tenant=TENANT)
-            if thread_status(body.conversation_id)!='ai':
-                return {'clientCode':'uvb','reply':'','status':'manual','version':'3.6.0','sources':[]}
+            latest=db.execute(text('SELECT status FROM website_threads WHERE id=:id FOR UPDATE'),{'id':body.conversation_id}).mappings().one()
+            operator_replied=db.scalar(select(Message.id).where(Message.tenant_id==TENANT,Message.conversation_id==body.conversation_id,Message.role=='operator',Message.id>incoming_id).limit(1))
+            if latest['status']!='ai' or operator_replied:
+                return {'clientCode':'uvb','reply':'','status':latest['status'],'version':'3.6.0','sources':[]}
             db.add(Message(tenant_id=TENANT,conversation_id=body.conversation_id,role='assistant',content=answer))
             db.add(Audit(tenant_id=TENANT,action='uvb.chat',metadata_json=json.dumps({'model':model,'conversation_id':body.conversation_id,'provider_response_id':response_id,'duration_ms':duration})))
             db.commit()

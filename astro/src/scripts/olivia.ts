@@ -13,7 +13,7 @@ if (root) {
   let visitor = crypto.randomUUID();
   let started = false;
   const seen = new Set<string>();
-  type Message = { role: 'user' | 'assistant'; text: string; sources?: string[] };
+  type Message = { role: 'user' | 'assistant'; text: string; sources?: string[]; attachment?: { id: string; name: string } };
   let messages: Message[] = [];
 
   function render() {
@@ -23,6 +23,13 @@ if (root) {
       line.dir = 'auto';
       line.className = 'olivia-' + message.role;
       line.textContent = message.text;
+      if (message.attachment) {
+        const link = document.createElement('a');
+        link.href = `${url}?${new URLSearchParams({ visitor, attachment: message.attachment.id })}`;
+        link.download = link.textContent = message.attachment.name;
+        if (message.text) line.append(document.createElement('br'));
+        line.append(link);
+      }
       log.append(line);
       if (message.sources?.length) {
         const links = document.createElement('div');
@@ -65,7 +72,10 @@ if (root) {
       for (const message of thread.messages ?? []) {
         if (typeof message.id !== 'string' || typeof message.content !== 'string' || seen.has(message.id)) continue;
         seen.add(message.id);
-        messages.push({ role: 'assistant', text: message.content });
+        const file = message.attachment;
+        const attachment = typeof file?.id === 'string' && /^[a-f0-9-]{36}$/i.test(file.id) && typeof file.name === 'string'
+          ? { id: file.id, name: file.name } : undefined;
+        messages.push({ role: 'assistant', text: message.content, attachment });
         changed = true;
       }
       if (changed) render();
@@ -107,7 +117,7 @@ if (root) {
     try {
       const response = await fetch(url, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message, consent: true, language: root.dataset.language, visitor, page: location.pathname }),
+        body: JSON.stringify({ message, consent: true, language: root.dataset.language, visitor, page: location.pathname, title: document.title }),
         signal: AbortSignal.timeout(58000),
       });
       const data = await response.json();

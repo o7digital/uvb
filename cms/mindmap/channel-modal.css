@@ -1,0 +1,59 @@
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  border-radius: 6px;
+}
+.icon-button:hover {
+  background: #ffffff16;
+}
+
+.nd-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  border: 1px solid #e0e5ed;
+  border-radius: 13px;
+  padding: 0;
+  background: #f8f9fc;
+  color: #344157;
+  width: min(540px, calc(100vw - 34px));
+  max-height: calc(100dvh - 42px);
+  box-shadow: 0 40px 130px #03142c66;
+}
+.nd-dialog.wide {
+  width: min(1050px, calc(100vw - 48px));
+}
+.nd-dialog::backdrop {
+  background: #091324b0;
+  backdrop-filter: blur(5px);
+}
+.nd-dialog > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 23px 27px;
+  border-bottom: 1px solid #e1e5ed;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+.nd-dialog > header .eyebrow {
+  font-size: 8px;
+  color: #a38e79;
+  margin-bottom: 7px;
+}
+.nd-dialog > header h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+.dialog-body {
+  padding: 26px;
+  overflow: auto;
+}

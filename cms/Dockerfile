@@ -10,5 +10,6 @@ RUN npm ci --omit=dev
 COPY server.mjs content.mjs directus.mjs marketing.mjs ./
 COPY public/ public/
 COPY --from=build /app/public/mindmap.js /app/public/mindmap.css ./public/
+COPY --from=build /app/public/channel-manager.js /app/public/channel-manager.css ./public/
 USER node
 CMD ["node", "server.mjs"]

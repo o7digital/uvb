@@ -12,7 +12,7 @@ function result(data, status = 200, headers = {}) {
   return Response.json(data, { status, headers: { 'Cache-Control': 'no-store', ...headers } });
 }
 
-async function call(path, body) {
+async function call(path, body, raw = false) {
   const base = process.env.UVB_OLIVIA_URL;
   if (!base?.startsWith('https://') || !key()) throw new Error('Olivia is unavailable');
   const response = await fetch(base.replace(/\/$/, '') + path, {
@@ -22,7 +22,7 @@ async function call(path, body) {
     signal: AbortSignal.timeout(body ? 55000 : 7000),
     redirect: 'error',
   });
-  return { ok: response.ok, status: response.status, data: response.ok ? await response.json() : null };
+  return raw ? response : { ok: response.ok, status: response.status, data: response.ok ? await response.json() : null };
 }
 
 function readSession(request) {
@@ -38,10 +38,24 @@ const conversation = (request, sessionId, visitor) => sign('conversation:' + ses
 
 export async function GET(request) {
   try {
-    const visitor = request && new URL(request.url).searchParams.get('visitor');
+    const params = request && new URL(request.url).searchParams;
+    const visitor = params?.get('visitor');
     if (visitor) {
       if (!visitorId.test(visitor) || !key()) return result({ error: 'invalid' }, 400);
       const sessionId = readSession(request);
+      const file = params.get('attachment');
+      if (file) {
+        if (!sessionId || !visitorId.test(file)) return result({ error: 'not_found' }, 404);
+        const upstream = await call('/conversations/' + conversation(request, sessionId, visitor) + '/files/' + file, undefined, true);
+        if (!upstream.ok) return result({ error: 'not_found' }, 404);
+        return new Response(upstream.body, { headers: {
+          'Content-Type': upstream.headers.get('content-type') ?? 'application/octet-stream',
+          'Content-Disposition': upstream.headers.get('content-disposition') ?? 'attachment',
+          'X-Content-Type-Options': 'nosniff',
+          'Content-Security-Policy': "sandbox; default-src 'none'",
+          'Cache-Control': 'private, no-store',
+        } });
+      }
       if (!sessionId) return result({ messages: [] });
       const { ok, data } = await call('/conversations/' + conversation(request, sessionId, visitor));
       return ok ? result(data) : result({ error: 'unavailable' }, 502);
@@ -77,7 +91,7 @@ export async function POST(request) {
     const sessionId = readSession(request) ?? randomBytes(16).toString('hex');
     const expiry = Date.now() + sessionLifetime * 1000;
     const cookie = `${cookieName}=${sessionId}.${expiry}.${sign(sessionId + '.' + expiry)}; Path=/api/olivia; HttpOnly; Secure; SameSite=Strict; Max-Age=${sessionLifetime}`;
-    const page = typeof payload.page === 'string' && /^\/[a-z0-9/_%.-]{0,399}$/i.test(payload.page) ? payload.page : '/';
+    const page = typeof payload.page === 'string' && /^\/(?!\/)[a-z0-9/_%.-]{0,399}$/i.test(payload.page) ? payload.page : '/';
     const campus = page.replace(/^\/en(?=\/)/, '').split('/')[1];
     const { ok, status, data } = await call('/chat', {
       conversation_id: conversation(request, sessionId, visitor),
@@ -87,6 +101,7 @@ export async function POST(request) {
       message: message.trim(),
       language,
       page,
+      title: typeof payload.title === 'string' ? payload.title.slice(0, 240) : undefined,
       site: ['reynosa', 'tampico'].includes(campus) ? campus : 'institutional',
       channel: 'preview',
     });
