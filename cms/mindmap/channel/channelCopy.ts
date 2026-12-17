@@ -4,7 +4,7 @@ export const channelCopy = {
     nav: [
       "Boîte de réception",
       "Automatisations IA",
-      "Patients",
+      "Contacts",
       "Statistiques",
       "Copilote IA",
     ],
@@ -17,7 +17,7 @@ export const channelCopy = {
     open: "Ouvertes",
     aiManaged: "Gérées par l’IA",
     manualManaged: "Reprises manuellement",
-    visitors: "patients et visiteurs",
+    visitors: "contacts et visiteurs",
     analyticsText:
       "Reliez la propriété GA4 de chaque site pour comparer trafic, ouvertures du chat et demandes de information.",
     connected: "Connecté",
@@ -32,8 +32,8 @@ export const channelCopy = {
         "L’IA répond aux nouvelles conversations tant qu’un opérateur ne prend pas la main.",
       ],
       [
-        "Collecte de information",
-        "Dates, nombre de voyageurs, catégorie, nom, email et téléphone.",
+        "Coordonnées du contact",
+        "Nom, e-mail et téléphone renseignés dans la fiche.",
       ],
       [
         "Escalade humaine",
@@ -49,7 +49,7 @@ export const channelCopy = {
       "Résume les conversations récentes, intentions, urgence et informations manquantes.",
     aiProvider: "Moteur IA",
     aiProviderText:
-      "Copilot utilise Olivia 3.6 pour analyser les conversations de tous les clients Olivia AI.",
+      "Copilot utilise Olivia 3.6 pour analyser les conversations de l’UVB.",
     suggestedReply: "Réponse suggérée",
     missingInformation: "Informations manquantes",
     intent: "Intention",
@@ -61,7 +61,7 @@ export const channelCopy = {
     analyze: "Analyser maintenant",
     accountSecurity: "Compte et sécurité",
     accountText:
-      "Gérez votre email, vos sessions et activez l’authentification à deux facteurs dans votre profil Clerk.",
+      "Accès authentifié avec votre compte UVB Studio.",
     openProfile: "Ouvrir mon profil sécurisé",
     primaryNav: "Navigation principale",
     allClients: "tous-les-clients",
@@ -140,7 +140,7 @@ export const channelCopy = {
     logout: "Se déconnecter",
   },
   en: {
-    nav: ["Inbox", "AI automations", "Patients", "Analytics", "AI copilot"],
+    nav: ["Inbox", "AI automations", "Contacts", "Analytics", "AI copilot"],
     settings: "Settings and security",
     views: ["Unassigned", "Open", "Solved"],
     statuses: { manual: "Manual", ai: "AI", solved: "Solved" },
@@ -150,7 +150,7 @@ export const channelCopy = {
     open: "Open",
     aiManaged: "Handled by AI",
     manualManaged: "Handled manually",
-    visitors: "patients and visitors",
+    visitors: "contacts and visitors",
     analyticsText:
       "Connect each website’s GA4 property to compare traffic, chat opens and information requests.",
     connected: "Connected",
@@ -164,7 +164,7 @@ export const channelCopy = {
         "Automatic replies",
         "AI answers new conversations until an operator takes over.",
       ],
-      ["Booking details", "Dates, guests, category, name, email and phone."],
+      ["Contact details", "Name, email and phone saved in the contact profile."],
       [
         "Human escalation",
         "Immediate transfer when a visitor explicitly asks for a person.",
@@ -179,7 +179,7 @@ export const channelCopy = {
       "Summarizes recent conversations, intent, urgency and missing information.",
     aiProvider: "AI engine",
     aiProviderText:
-      "Copilot uses Olivia 3.6 to analyze conversations across all Olivia AI clients.",
+      "Copilot uses Olivia 3.6 to analyze UVB conversations.",
     suggestedReply: "Suggested reply",
     missingInformation: "Missing information",
     intent: "Intent",
@@ -191,7 +191,7 @@ export const channelCopy = {
     analyze: "Analyze now",
     accountSecurity: "Account and security",
     accountText:
-      "Manage your email and sessions, and enable two-factor authentication in your Clerk profile.",
+      "Authenticated access through your UVB Studio account.",
     openProfile: "Open secure profile",
     primaryNav: "Main navigation",
     allClients: "all-clients",
@@ -270,7 +270,7 @@ export const channelCopy = {
     nav: [
       "Bandeja de entrada",
       "Automatizaciones IA",
-      "Pacientes",
+      "Contactos",
       "Estadísticas",
       "Copiloto IA",
     ],
@@ -283,7 +283,7 @@ export const channelCopy = {
     open: "Abiertas",
     aiManaged: "Gestionadas por IA",
     manualManaged: "Gestionadas manualmente",
-    visitors: "pacientes y visitantes",
+    visitors: "contactos y visitantes",
     analyticsText:
       "Conecta la propiedad GA4 de cada sitio para comparar tráfico, aperturas del chat y solicitudes de reserva.",
     connected: "Conectado",
@@ -298,8 +298,8 @@ export const channelCopy = {
         "La IA responde las conversaciones nuevas hasta que interviene un operador.",
       ],
       [
-        "Datos de reserva",
-        "Fechas, huéspedes, categoría, nombre, email y teléfono.",
+        "Datos del contacto",
+        "Nombre, correo y teléfono guardados en la ficha.",
       ],
       [
         "Escalación humana",
@@ -315,7 +315,7 @@ export const channelCopy = {
       "Resume conversaciones recientes, intenciones, urgencia e información faltante.",
     aiProvider: "Motor IA",
     aiProviderText:
-      "Copilot usa Olivia 3.6 para analizar conversaciones de todos los clientes Olivia AI.",
+      "Copilot usa Olivia 3.6 para analizar las conversaciones de la UVB.",
     suggestedReply: "Respuesta sugerida",
     missingInformation: "Información faltante",
     intent: "Intención",
@@ -327,7 +327,7 @@ export const channelCopy = {
     analyze: "Analizar ahora",
     accountSecurity: "Cuenta y seguridad",
     accountText:
-      "Gestiona tu email y sesiones, y activa la autenticación de dos factores en tu perfil de Clerk.",
+      "Acceso autenticado con tu cuenta de UVB Studio.",
     openProfile: "Abrir perfil seguro",
     primaryNav: "Navegación principal",
     allClients: "todos-los-clientes",
