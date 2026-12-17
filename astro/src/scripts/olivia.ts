@@ -61,7 +61,16 @@ if (root) {
       for (const message of thread.messages ?? []) {
         if (typeof message.id !== 'string' || typeof message.content !== 'string' || seen.has(message.id)) continue;
         seen.add(message.id);
-        addMessage(message.content);
+        const line = addMessage(message.content);
+        const attachment = message.attachment;
+        if (typeof attachment?.id === 'string' && /^[a-f0-9-]{36}$/i.test(attachment.id) && typeof attachment.name === 'string') {
+          const link = document.createElement('a');
+          link.href = `${api}?${new URLSearchParams({ visitor: activeVisitor, attachment: attachment.id })}`;
+          link.textContent = attachment.name;
+          link.download = attachment.name;
+          if (message.content) line.append(document.createElement('br'));
+          line.append(link);
+        }
       }
     } catch { /* The next poll can recover from a connection interruption. */ }
   }
@@ -137,7 +146,7 @@ if (root) {
       const response = await fetch(api, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ message, consent: true, language: root.dataset.language, visitor, page: location.pathname }),
+        body: JSON.stringify({ message, consent: true, language: root.dataset.language, visitor, page: location.pathname, title: document.title }),
         signal: AbortSignal.timeout(58000),
       });
       if (response.status === 429) {
