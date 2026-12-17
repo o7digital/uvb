@@ -7,10 +7,13 @@ let profile;
 let current;
 let unmount;
 let dirty = false;
+let noticeTimer;
 const isInbox = () => location.pathname === '/inbox/' || location.pathname === '/inbox';
 const setStatus = (message, error = false) => {
+  clearTimeout(noticeTimer);
   notice.textContent = message;
   notice.toggleAttribute('data-error', error);
+  if (message && current === 'inbox') noticeTimer = setTimeout(() => setStatus(''), 9000);
 };
 const html = value => String(value ?? '').replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',

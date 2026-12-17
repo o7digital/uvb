@@ -75,7 +75,7 @@ th,td { padding:8px; text-align:left; border-bottom:1px solid var(--line); overf
 .workspace.channel-fullscreen { display:block; }
 .workspace.channel-fullscreen > aside { display:none; }
 .workspace.channel-fullscreen > .main { padding:0; }
-.workspace.channel-fullscreen .status:not(:empty) { position:fixed; z-index:10; bottom:1rem; left:50%; transform:translateX(-50%); max-width:calc(100vw - 2rem); padding:.6rem 1rem; background:white; border:1px solid var(--line); border-radius:8px; box-shadow:0 4px 20px #0e1d3626; margin:0; }
+.workspace.channel-fullscreen .status:not(:empty) { position:fixed; z-index:10; bottom:1rem; right:1rem; max-width:calc(100vw - 2rem); padding:.6rem 1rem; background:white; border:1px solid var(--line); border-radius:8px; box-shadow:0 4px 20px #0e1d3626; margin:0; pointer-events:none; }
 #oc-environment { margin-top:.1rem; }
 #oc-site + label { margin-top:.45rem; }
 .editor-workarea { display: flex; align-items: flex-start; gap: .75rem; }
